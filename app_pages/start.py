@@ -1,4 +1,4 @@
-"""Start screen: what the tool does, the three example plants, and the way in with your own workbook."""
+"""Start screen: what the tool does in one look, the three example plants, and the way in with your own workbook."""
 import streamlit as st
 
 import make_data
@@ -29,10 +29,19 @@ def open_example(sector):
 
 st.html(report.hero_html(
     "Cost Intelligence",
-    "Where a factory loses money, and what to do first. Five checks read a year of the plant's own tables and "
-    "return one list of savings, largest first, with an owner and a first step for each.",
-    ["Any sector: the checks do not care what the plant makes", "Every dollar counted once", "Arithmetic first, AI only writes",
-     f"Measured on {SUMMARY['cases']} plants it had never seen" if SUMMARY else "Measured on plants it had never seen"]))
+    "Where a factory loses money, and what to do first.",
+    ["Any sector", "Every dollar counted once", "Arithmetic first, AI only writes",
+     f"Tested on {SUMMARY['cases']} plants, {SUMMARY['found_share']:.0%} of planted problems found" if SUMMARY else "Tested on invented plants"]))
+
+# ---- how it works, in three steps ----
+steps = st.columns(3, border=True)
+for col, (icon, title, text) in zip(steps, [
+        (":material/upload_file:", "1 · A year of the plant's tables", "Standards, production, purchases, energy, overhead, stop log."),
+        (":material/fact_check:", "2 · Five checks run", "Plain arithmetic against references the plant already has. No forecast, no model."),
+        (":material/checklist:", "3 · One list of savings", "Largest first, each with an owner, a confidence and a first step.")]):
+    with col:
+        st.markdown(f"#### {icon} {title}")
+        st.caption(text)
 
 # ---- the examples ----
 st.subheader("See it on an example plant")
@@ -40,33 +49,33 @@ cols = st.columns(3, border=True)
 for col, (sector, label) in zip(cols, report.SECTORS.items()):
     review = report.example_review(sector)
     size = report.plant_size(review["case"])
+    totals = review["totals"]
     with col:
-        st.markdown(f"**{label}**")
-        st.caption(report.md(review["case"]["what"]).capitalize())
-        st.metric("Savings found", report.money(review["totals"]["total"]) + " / year",
-                  f"{review['totals']['cash_count']} actions", delta_color="off")
-        st.caption(f"Invented company · {size['products']} products · {size['lines']} lines · "
-                   f"{size['months']} months · direct cost {report.money(size['direct'])}")
+        st.markdown(f"**{label}** &nbsp; <span style='color:{report.MUTED};font-size:.85rem'>{report.md(review['case']['what']).capitalize()}</span>",
+                    unsafe_allow_html=True)
+        st.metric("Savings found", report.money(totals["total"]) + " / year",
+                  f"{totals['cash_count']} actions · {totals['total'] / size['direct']:.1%} of direct cost", delta_color="off", delta_arrow="off")
+        st.html(report.split_bar_html(totals["by_check"]))
         if st.button("Open the review", key=f"open_{sector}", type="primary", icon=":material/arrow_forward:",
                      icon_position="right", width="stretch"):
             open_example(sector)
+st.html(report.legend_html())
 
 # ---- the five checks ----
 st.subheader("The five checks")
-rows = [st.columns(3, border=True), st.columns(2, border=True)]
-cells = rows[0] + rows[1]
+cells = st.columns(5, border=True)
 for cell, check in zip(cells, report.CHECKS):
     with cell:
+        st.markdown(f"## {report.ICON[check]}")
         st.markdown(f"<span style='color:{report.COLOR[check]};font-weight:600'>{check}</span>", unsafe_allow_html=True)
-        st.write(report.ONE_LINE[check])
+        st.caption(report.QUESTION[check])
 
 # ---- your own plant ----
 st.subheader("Try it with your own plant")
 left, right = st.columns([3, 2], border=True)
 with left:
-    st.write("Upload one Excel workbook laid out like the template: one sheet per table (standards, production, "
-             "purchases, energy, machines, tariff, overhead, activity, log, lines). A sheet that is missing only switches "
-             "off the checks that need it. Nothing is stored: the file lives in this browser session and is gone when you close it.")
+    st.markdown("**Upload the workbook** · one sheet per table, like the template. A missing sheet only switches off its checks. "
+                "Nothing is stored.")
     files = st.file_uploader("Workbook (.xlsx) or CSV files", type=["xlsx", "xls", "csv"], accept_multiple_files=True,
                              label_visibility="collapsed")
     if files:
@@ -81,9 +90,8 @@ with left:
             if st.button("Run the checks", type="primary", icon=":material/play_arrow:"):
                 st.session_state["source"] = ("upload", case)
                 st.switch_page(REVIEW_PAGE)
-    st.caption("Real exports are rarely tidy. The reader copes with title rows above the header, renamed or Hebrew columns, "
-               "numbers typed as text, months in any shape, yes/no in any language, names that differ only by case, "
-               "duplicate rows and missing sheets, and reports every repair it made.")
+    st.caption("Messy exports are fine: title rows, renamed or Hebrew headers, numbers as text, any month format, "
+               "duplicates, missing sheets. Every repair is reported.")
     with st.container(horizontal=True, vertical_alignment="center"):
         variant = st.selectbox("Messy export", list(MESSY.keys()), label_visibility="collapsed", key="messy_variant")
         if st.button("Try a messy export", icon=":material/science:", key="messy_go"):
@@ -92,12 +100,11 @@ with left:
             st.session_state["source"] = ("upload", case)
             st.switch_page(REVIEW_PAGE)
 with right:
-    st.markdown("**The template**")
-    st.write("The example files are the template. Download one, replace the numbers with yours, keep the sheet and column names.")
+    st.markdown("**The template** · download an example, replace the numbers, keep the sheet and column names.")
     for sector, label in report.SECTORS.items():
         st.download_button(f"{label} example (.xlsx)", report.example_file(sector), file_name=f"cost_intelligence_{sector}_example.xlsx",
                            mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", icon=":material/download:",
-                           key=f"dl_{sector}")
+                           key=f"dl_{sector}", width="stretch")
 
 # ---- what the numbers rest on ----
 with st.expander("What the numbers rest on"):

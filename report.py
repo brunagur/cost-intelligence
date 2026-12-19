@@ -37,6 +37,14 @@ ONE_LINE = {
     "Hidden-loss products": "Margin per product once setups, tests and batches are charged to the products that cause them.",
     "Downtime and scrap": "Where the lines stop and why (the operators' notes, read by code), and the months when scrap jumps.",
 }
+QUESTION = {
+    "Cost vs standard": "Which products cost more than planned?",
+    "Purchases vs market": "Did we pay more than the market?",
+    "Energy by hour": "Are we running in the dear hours?",
+    "Hidden-loss products": "Which products really lose money?",
+    "Downtime and scrap": "Why do the lines stop?",
+}
+CONFIDENCE_DOTS = {"High": 3, "Medium": 2, "Low": 1}
 OWNER_ICON = {"Purchasing": ":material/shopping_cart:", "Production": ":material/precision_manufacturing:",
               "Plant engineering": ":material/bolt:", "Sales and pricing": ":material/sell:", "Finance": ":material/payments:"}
 INK, MUTED, RULE, CARD = "#E5E7EB", "#9AA6B8", "#2A3649", "#162032"
@@ -139,6 +147,55 @@ def finding_card_html(r, rank_label=True):
             f'<div style="margin-top:.4rem;font-size:.9rem"><span style="color:{MUTED}">Owner</span> {e(r.owner)} &nbsp;·&nbsp; '
             f'<span style="color:{MUTED}">Confidence</span> {e(r.confidence)} &nbsp;·&nbsp; <span style="color:{MUTED}">First step</span> {e(r.action)}</div>'
             f'{counted}</div>')
+
+
+def confidence_html(confidence):
+    """Three dots: filled for the confidence level, dim for the rest."""
+    n = CONFIDENCE_DOTS.get(confidence, 1)
+    dots = "".join(f'<span style="color:{INK if i < n else RULE}">&#9679;</span>' for i in range(3))
+    return f'<span style="letter-spacing:.1rem;font-size:.75rem">{dots}</span> <span style="color:{MUTED}">{e(confidence)}</span>'
+
+
+def chip(text, color=MUTED):
+    return (f'<span style="display:inline-block;padding:.1rem .55rem;border:1px solid {RULE};border-radius:999px;'
+            f'font-size:.8rem;color:{color};white-space:nowrap">{e(text)}</span>')
+
+
+def finding_row_html(r, rank_label=True):
+    """A finding in three short lines: what and how much, who and the next step, and the why behind a click."""
+    color = COLOR[r.check]
+    rank = f'<span style="color:{MUTED};font-size:.9rem;margin-right:.5rem">#{r["rank"]}</span>' if rank_label else ""
+    detail = f' <span style="color:{MUTED};font-weight:400">· {e(r.detail)}</span>' if r.detail and r.detail != r["item"] else ""
+    since = f' <span style="color:{MUTED};font-weight:400;font-size:.85rem">since {e(r.since)}</span>' if r.since else ""
+    not_added = "" if r.counted else f'<div style="margin-top:.3rem">{chip("Shown, not added: " + r.why_not, "#FBBF24")}</div>'
+    return (f'<div style="border-left:4px solid {color};padding:.55rem .9rem .5rem .9rem;margin:.3rem 0;background:{CARD};border-radius:10px">'
+            f'<div style="display:flex;justify-content:space-between;gap:1rem;align-items:baseline;flex-wrap:wrap">'
+            f'<div style="font-size:1.05rem;font-weight:600;min-width:0">{rank}{e(r["item"])}{detail}'
+            f'<span style="color:{color};font-weight:500;font-size:.9rem"> &nbsp;{e(r.kind)}</span> {since}</div>'
+            f'<div style="font-size:1.35rem;font-weight:700;white-space:nowrap">{money(r.amount_usd)}'
+            f'<span style="color:{MUTED};font-size:.8rem;font-weight:400"> /yr</span></div></div>'
+            f'<div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.35rem;font-size:.9rem">'
+            f'{chip(r.owner, INK)} {confidence_html(r.confidence)}'
+            f'<span style="color:{MUTED}">&#8594;</span><span>{e(r.action)}</span></div>'
+            f'<details style="margin-top:.3rem;font-size:.88rem;color:{MUTED}"><summary style="cursor:pointer;color:{MUTED}">Why</summary>'
+            f'<div style="padding:.3rem 0 0 .2rem;color:{INK}">{e(r.note)}</div></details>{not_added}</div>')
+
+
+def legend_html(keys=None):
+    """The colour of each check, as small chips."""
+    keys = keys or list(COLOR)
+    return '<div style="display:flex;gap:.9rem;flex-wrap:wrap;margin:.2rem 0 .4rem 0">' + "".join(
+        f'<span style="font-size:.82rem;color:{MUTED}"><span style="display:inline-block;width:.7rem;height:.7rem;'
+        f'border-radius:3px;background:{COLOR[k]};margin-right:.35rem;vertical-align:-1px"></span>{e(k)}</span>' for k in keys) + "</div>"
+
+
+def kpi(col, label, value, sub=None, delta=None, delta_color="off", help=None, icon=None, border=False):
+    """A KPI tile: a real delta shows an arrow and a colour; a plain sub-line shows neither."""
+    with col:
+        if delta is not None:
+            st.metric(label, value, delta, delta_color=delta_color, help=help, icon=icon, border=border)
+        else:
+            st.metric(label, value, sub, delta_color="off", delta_arrow="off", help=help, icon=icon, border=border)
 
 
 # ---------- charts ----------
@@ -313,3 +370,63 @@ def chart_scrap(scrap, product):
         tooltip=[alt.Tooltip("month:N"), alt.Tooltip("scrap_kg:Q", format=",.0f")])
     line = alt.Chart(pd.DataFrame({"y": [usual]})).mark_rule(color=MUTED, strokeDash=[4, 4]).encode(y="y:Q")
     return styled((bars + line).properties(height=220))
+
+
+def chart_findings(ranked):
+    """Every counted action as one bar, largest first, coloured by the check that found it."""
+    cash = ranked[ranked.counted].copy()
+    cash["label"] = [f"#{k}  {i}" for k, i in zip(cash["rank"], cash["item"])]
+    cash["text"] = cash.amount_usd.map(money)
+    order = cash.label.tolist()
+    bars = alt.Chart(cash).mark_bar(cornerRadiusEnd=4).encode(
+        y=alt.Y("label:N", sort=order, title=None, axis=alt.Axis(labelOverlap=False)),
+        x=alt.X("amount_usd:Q", title=None, axis=None),
+        color=alt.Color("check:N", scale=alt.Scale(domain=list(COLOR), range=list(COLOR.values())), legend=None),
+        tooltip=[alt.Tooltip("item:N", title="Item"), alt.Tooltip("kind:N", title="Found"), alt.Tooltip("check:N", title="Check"),
+                 alt.Tooltip("owner:N", title="Owner"), alt.Tooltip("amount_usd:Q", title="$ a year", format=",.0f")])
+    text = alt.Chart(cash).mark_text(align="left", dx=6, color=INK, fontSize=13, fontWeight="bold").encode(
+        y=alt.Y("label:N", sort=order), x="amount_usd:Q", text="text:N")
+    return styled((bars + text).properties(height=30 * len(cash) + 10)).configure_axis(domainOpacity=0, tickOpacity=0, labelLimit=0,
+                                                                                       labelColor=INK, labelFontSize=13)
+
+
+def chart_split_bar(by_check, height=26):
+    """One thin stacked bar: the share of the savings each check found."""
+    d = pd.DataFrame({"check": list(by_check), "usd": list(by_check.values())})
+    d = d[d.usd > 0]
+    d["order"] = d.check.map({c: i for i, c in enumerate(CHECKS)})
+    d["share"] = d.usd / d.usd.sum()
+    chart = alt.Chart(d).mark_bar(cornerRadius=4).encode(
+        x=alt.X("usd:Q", stack="normalize", axis=None, title=None),
+        color=alt.Color("check:N", scale=alt.Scale(domain=list(COLOR), range=list(COLOR.values())), legend=None),
+        order=alt.Order("order:Q"),
+        tooltip=[alt.Tooltip("check:N", title="Check"), alt.Tooltip("usd:Q", title="$ a year", format=",.0f"),
+                 alt.Tooltip("share:Q", title="Share", format=".0%")])
+    return styled(chart.properties(height=height, padding=0))
+
+
+def split_bar_html(by_check, height=12):
+    """One stacked bar in plain HTML: the share of the savings each check found. Hover a segment for the amount."""
+    total = sum(v for v in by_check.values() if v > 0) or 1
+    parts = "".join(f'<div title="{e(c)}: {money(by_check[c])} a year ({by_check[c] / total:.0%})" '
+                    f'style="width:{100 * by_check[c] / total:.2f}%;background:{COLOR[c]}"></div>'
+                    for c in CHECKS if by_check.get(c, 0) > 0)
+    return (f'<div style="display:flex;height:{height}px;border-radius:6px;overflow:hidden;gap:2px;margin:.2rem 0 .6rem 0">'
+            f'{parts}</div>')
+
+
+def chart_donut(by_check, total):
+    """The savings by check as a ring, the total in the middle."""
+    d = pd.DataFrame({"check": list(by_check), "usd": list(by_check.values())})
+    d = d[d.usd > 0]
+    d["order"] = d.check.map({c: i for i, c in enumerate(CHECKS)})
+    d["share"] = d.usd / d.usd.sum()
+    ring = alt.Chart(d).mark_arc(innerRadius=62, outerRadius=92, cornerRadius=3, padAngle=0.02).encode(
+        theta=alt.Theta("usd:Q", stack=True), order=alt.Order("order:Q"),
+        color=alt.Color("check:N", scale=alt.Scale(domain=list(COLOR), range=list(COLOR.values())), legend=None),
+        tooltip=[alt.Tooltip("check:N", title="Check"), alt.Tooltip("usd:Q", title="$ a year", format=",.0f"),
+                 alt.Tooltip("share:Q", title="Share", format=".0%")])
+    centre = pd.DataFrame({"t": [money(total)], "s": ["a year"]})
+    big = alt.Chart(centre).mark_text(fontSize=24, fontWeight="bold", color=INK, dy=-6).encode(text="t:N")
+    small = alt.Chart(centre).mark_text(fontSize=12, color=MUTED, dy=14).encode(text="s:N")
+    return styled((ring + big + small).properties(height=200, padding=0))
