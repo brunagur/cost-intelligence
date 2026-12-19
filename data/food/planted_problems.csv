@@ -1,0 +1,11 @@
+check,problem,item,detail,amount_usd
+Purchases vs market,price did not follow the index down,Maize,Maize,
+Purchases vs market,supplier above the others,Cartons,BoxLine,34586.0
+Cost vs standard,yield below standard,Frozen vegetable mix 1 kg,,
+Cost vs standard,energy per unit above standard,Frozen corn 1 kg,,
+Cost vs standard,labour hours per unit above standard,Corn snack 150 g,,
+Energy by hour,flexible load running in peak hours,Water treatment,,
+Energy by hour,equipment drawing power with no production,Cold storage,,
+Hidden-loss products,loses money once overhead follows activity,Fried snack 120 g,,
+Downtime and scrap,one cause dominates the downtime of a line,Sauce line,Waiting for material,
+Downtime and scrap,scrap far above the usual months,Tomato sauce 500 g,Aug-Sep,

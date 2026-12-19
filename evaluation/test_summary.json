@@ -1,0 +1,59 @@
+{
+  "cases": 300,
+  "seeds": "5001-5100",
+  "planted": 3000,
+  "found": 2948,
+  "found_share": 0.9827,
+  "false_alarms": 2,
+  "cases_with_a_false_alarm": 2,
+  "false_alarms_per_case": 0.007,
+  "by_check": {
+    "Cost vs standard": {
+      "found": 875,
+      "planted": 900,
+      "share": 0.9722
+    },
+    "Downtime and scrap": {
+      "found": 590,
+      "planted": 600,
+      "share": 0.9833
+    },
+    "Energy by hour": {
+      "found": 600,
+      "planted": 600,
+      "share": 1.0
+    },
+    "Hidden-loss products": {
+      "found": 300,
+      "planted": 300,
+      "share": 1.0
+    },
+    "Purchases vs market": {
+      "found": 583,
+      "planted": 600,
+      "share": 0.9717
+    }
+  },
+  "by_sector": {
+    "food": 0.973,
+    "pharma": 0.975,
+    "plastics": 1.0
+  },
+  "by_problem": {
+    "energy per unit above standard": 1.0,
+    "equipment drawing power with no production": 1.0,
+    "flexible load running in peak hours": 1.0,
+    "labour hours per unit above standard": 1.0,
+    "loses money once overhead follows activity": 1.0,
+    "one cause dominates the downtime of a line": 1.0,
+    "price did not follow the index down": 0.9433,
+    "scrap far above the usual months": 0.9667,
+    "supplier above the others": 1.0,
+    "yield below standard": 0.9167
+  },
+  "false_alarms_by_check": {
+    "Cost vs standard": 2
+  },
+  "note_classifier_accuracy": 0.9454,
+  "notes_scored": 130295
+}

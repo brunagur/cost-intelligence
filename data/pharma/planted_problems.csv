@@ -1,0 +1,11 @@
+check,problem,item,detail,amount_usd
+Purchases vs market,price did not follow the index down,Sugar,Sugar,
+Purchases vs market,supplier above the others,Blister foil,AluMed,29939.0
+Cost vs standard,yield below standard,Moisturiser medical 100 g,,
+Cost vs standard,energy per unit above standard,Pain relief tablets 500 mg x 20,,
+Cost vs standard,labour hours per unit above standard,Cough syrup 120 ml,,
+Energy by hour,flexible load running in peak hours,Purified water plant,,
+Energy by hour,equipment drawing power with no production,Cream mixers,,
+Hidden-loss products,loses money once overhead follows activity,Paediatric drops 20 ml,,
+Downtime and scrap,one cause dominates the downtime of a line,Tablet line,Waiting for material,
+Downtime and scrap,scrap far above the usual months,Allergy tablets 10 mg x 30,Aug-Sep,

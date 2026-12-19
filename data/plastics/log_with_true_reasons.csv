@@ -1,0 +1,546 @@
+date,line,product,event,minutes,scrap_kg,note,reason
+2025-02-23,Injection line,Storage box 20 L,Downtime,66,0,operator sick,No operator
+2025-02-14,Injection line,Storage box 20 L,Downtime,23,0,changeover to new SKU,Changeover
+2025-05-21,Injection line,Crate industrial,Downtime,38,0,BELT TORN,Breakdown
+2025-08-27,Injection line,Storage box 20 L,Downtime,62,0,תקלה במנוע,Breakdown
+2025-10-08,Injection line,Crate industrial,Downtime,45,0,tool change,Changeover
+2025-01-14,Injection line,Food container 1 L,Downtime,18,0,סט-אפ קו,Changeover
+2025-03-24,Injection line,Storage box 20 L,Downtime,33,0,החלפת מוצר,Changeover
+2025-05-14,Injection line,Food container 1 L,Downtime,31,0,אין חומר - מחסן,Waiting for material
+2025-09-09,Injection line,Storage box 20 L,Downtime,9,0,עצירה בדיקת איכות,Quality hold
+2025-01-27,Injection line,Storage box 20 L,Downtime,26,0,עצירה בדיקת איכות,Quality hold
+2025-11-19,Injection line,Food container 1 L,Downtime,84,0,filter change,Planned maintenance
+2025-10-16,Injection line,Storage box 20 L,Downtime,21,0,MOTOR FAILURE CONVEYOR 2,Breakdown
+2025-07-13,Injection line,Storage box 20 L,Downtime,37,0,"sensor fault, waiting technician",Breakdown
+2025-11-14,Injection line,Crate industrial,Downtime,58,0,WAITING FORKLIFT,Waiting for material
+2025-12-10,Injection line,Crate industrial,Downtime,31,0,ממתינים לחומר גלם,Waiting for material
+2025-05-26,Injection line,Crate industrial,Downtime,24,0,משקל לא תקין,Quality hold
+2025-10-05,Injection line,Crate industrial,Downtime,38,0,no film rolls,Waiting for material
+2025-12-19,Injection line,Storage box 20 L,Downtime,28,0,החלפת תבנית,Changeover
+2025-02-07,Injection line,Crate industrial,Downtime,46,0,טיפול מונע,Planned maintenance
+2025-01-19,Injection line,Storage box 20 L,Downtime,129,0,PLC error,Breakdown
+2025-06-24,Injection line,Crate industrial,Downtime,21,0,no cartons,Waiting for material
+2025-11-20,Injection line,Food container 1 L,Downtime,69,0,טיפול מונע,Planned maintenance
+2025-07-22,Injection line,Food container 1 L,Downtime,24,0,mterial not released by QC,Waiting for material
+2025-09-26,Injection line,Crate industrial,Downtime,25,0,קרע ברצועה,Breakdown
+2025-05-13,Injection line,Crate industrial,Downtime,76,0,calibration,Planned maintenance
+2025-02-02,Injection line,Crate industrial,Downtime,26,0,operator sick,No operator
+2025-06-26,Injection line,Food container 1 L,Downtime,77,0,תחזוקה מתוכננת,Planned maintenance
+2025-02-02,Injection line,Crate industrial,Downtime,16,0,מחסור בכוח אדם,No operator
+2025-01-27,Injection line,Crate industrial,Downtime,20,0,ניקוי בין מוצרים,Changeover
+2025-10-14,Injection line,Storage box 20 L,Downtime,41,0,format change,Changeover
+2025-12-30,Injection line,Storage box 20 L,Downtime,84,0,lubriction stop,Planned maintenance
+2025-11-19,Injection line,Storage box 20 L,Downtime,52,0,planned maintenance,Planned maintenance
+2025-01-16,Injection line,Crate industrial,Downtime,25,0,cleaning between products,Changeover
+2025-10-16,Injection line,Storage box 20 L,Downtime,33,0,CIP after Storage box 20 L,Changeover
+2025-06-01,Injection line,Storage box 20 L,Downtime,88,0,calibration,Planned maintenance
+2025-11-06,Injection line,Storage box 20 L,Downtime,24,0,label mismatch,Quality hold
+2025-10-17,Injection line,Food container 1 L,Downtime,32,0,ניקוי בין מוצרים,Changeover
+2025-02-26,Injection line,Storage box 20 L,Downtime,41,0,setup Storage box 20 L,Changeover
+2025-09-09,Injection line,Food container 1 L,Downtime,24,0,operator sick,No operator
+2025-06-25,Injection line,Crate industrial,Downtime,16,0,waiting forklift,Waiting for material
+2025-06-15,Injection line,Food container 1 L,Downtime,57,0,סט-אפ קו,Changeover
+2025-08-05,Injection line,Food container 1 L,Downtime,67,0,PLC error,Breakdown
+2025-03-04,Injection line,Food container 1 L,Downtime,61,0,PM weekly,Planned maintenance
+2025-01-27,Injection line,Crate industrial,Downtime,9,0,אין חומר - מחסן,Waiting for material
+2025-06-15,Injection line,Food container 1 L,Downtime,35,0,סט-אפ קו,Changeover
+2025-08-27,Injection line,Crate industrial,Downtime,63,0,ניקוי בין מוצרים,Changeover
+2025-05-14,Injection line,Food container 1 L,Downtime,30,0,opertor sick,No operator
+2025-05-19,Injection line,Food container 1 L,Downtime,57,0,label mismatch,Quality hold
+2025-10-01,Injection line,Crate industrial,Downtime,36,0,תקלה חשמלית,Breakdown
+2025-06-02,Injection line,Crate industrial,Downtime,13,0,החלפת תבנית,Changeover
+2025-11-18,Injection line,Crate industrial,Downtime,27,0,opertor sick,No operator
+2025-11-30,Injection line,Storage box 20 L,Downtime,18,0,אין חומר - מחסן,Waiting for material
+2025-03-04,Injection line,Food container 1 L,Downtime,54,0,QC hold - sample,Quality hold
+2025-10-29,Injection line,Crate industrial,Downtime,68,0,תחזוקה מתוכננת,Planned maintenance
+2025-06-22,Injection line,Food container 1 L,Downtime,74,0,תחזוקה מתוכננת,Planned maintenance
+2025-03-14,Injection line,Storage box 20 L,Downtime,37,0,תקלה במנוע,Breakdown
+2025-08-03,Injection line,Food container 1 L,Downtime,51,0,operator sick,No operator
+2025-02-13,Injection line,Storage box 20 L,Downtime,22,0,pallet late,Waiting for material
+2025-08-19,Injection line,Crate industrial,Downtime,39,0,tool change,Changeover
+2025-07-30,Injection line,Storage box 20 L,Downtime,27,0,חסר עובד,No operator
+2025-03-24,Injection line,Food container 1 L,Downtime,53,0,החלפת תבנית,Changeover
+2025-08-05,Injection line,Storage box 20 L,Downtime,13,0,setup Crte industrial,Changeover
+2025-09-21,Injection line,Crate industrial,Downtime,10,0,חסר עובד,No operator
+2025-03-06,Injection line,Food container 1 L,Downtime,59,0,setup Storage box 20 L,Changeover
+2025-02-09,Injection line,Storage box 20 L,Downtime,70,0,PM weekly,Planned maintenance
+2025-10-27,Injection line,Storage box 20 L,Downtime,54,0,plnned maintenance,Planned maintenance
+2025-03-26,Injection line,Crate industrial,Downtime,36,0,belt torn,Breakdown
+2025-06-06,Injection line,Storage box 20 L,Downtime,21,0,no cartons,Waiting for material
+2025-09-30,Injection line,Food container 1 L,Downtime,27,0,belt torn,Breakdown
+2025-06-02,Injection line,Storage box 20 L,Downtime,24,0,OUT OF SPEC WEIGHT,Quality hold
+2025-04-17,Injection line,Food container 1 L,Downtime,17,0,החלפת מוצר,Changeover
+2025-05-11,Injection line,Storage box 20 L,Downtime,22,0,סט-אפ קו,Changeover
+2025-12-17,Injection line,Crate industrial,Downtime,77,0,כיול,Planned maintenance
+2025-11-19,Injection line,Storage box 20 L,Downtime,42,0,החלפת מוצר,Changeover
+2025-02-14,Injection line,Crate industrial,Downtime,45,0,החלפת מוצר,Changeover
+2025-06-29,Injection line,Storage box 20 L,Downtime,21,0,החלפת תבנית,Changeover
+2025-06-03,Injection line,Food container 1 L,Downtime,31,0,setup Food container 1 L,Changeover
+2025-08-01,Injection line,Food container 1 L,Downtime,48,0,setup Crate industrial,Changeover
+2025-10-07,Injection line,Storage box 20 L,Downtime,52,0,PLC error,Breakdown
+2025-04-30,Injection line,Food container 1 L,Downtime,25,0,BELT TORN,Breakdown
+2025-11-10,Injection line,Food container 1 L,Downtime,9,0,משקל לא תקין,Quality hold
+2025-02-11,Injection line,Storage box 20 L,Downtime,29,0,MOTOR FAILURE CONVEYOR 2,Breakdown
+2025-07-10,Injection line,Crate industrial,Downtime,46,0,filter change,Planned maintenance
+2025-12-11,Injection line,Storage box 20 L,Downtime,63,0,calibration,Planned maintenance
+2025-02-12,Injection line,Storage box 20 L,Downtime,64,0,operator sick,No operator
+2025-09-28,Injection line,Storage box 20 L,Downtime,35,0,short staff,No operator
+2025-05-23,Injection line,Food container 1 L,Downtime,159,0,motor failure conveyor 2,Breakdown
+2025-02-20,Injection line,Food container 1 L,Downtime,20,0,changeover to new SKU,Changeover
+2025-12-08,Injection line,Storage box 20 L,Downtime,47,0,"sensor fault, waiting technician",Breakdown
+2025-12-26,Injection line,Food container 1 L,Downtime,35,0,cleaning between products,Changeover
+2025-07-27,Injection line,Crate industrial,Downtime,16,0,אין חומר - מחסן,Waiting for material
+2025-07-14,Injection line,Food container 1 L,Downtime,58,0,cleaning between products,Changeover
+2025-02-12,Injection line,Storage box 20 L,Downtime,31,0,out of spec weight,Quality hold
+2025-12-01,Injection line,Food container 1 L,Downtime,60,0,"SENSOR FAULT, WAITING TECHNICIAN",Breakdown
+2025-03-12,Injection line,Storage box 20 L,Downtime,57,0,planned maintenance,Planned maintenance
+2025-02-06,Injection line,Food container 1 L,Downtime,35,0,foreign body check,Quality hold
+2025-05-05,Injection line,Crate industrial,Downtime,21,0,"sensor fault, waiting technician",Breakdown
+2025-03-17,Injection line,Crate industrial,Downtime,53,0,lubrication stop,Planned maintenance
+2025-03-17,Injection line,Storage box 20 L,Downtime,27,0,PLC error,Breakdown
+2025-06-18,Injection line,Storage box 20 L,Downtime,16,0,החלפת תבנית,Changeover
+2025-03-18,Injection line,Crate industrial,Downtime,19,0,setup Crate industrial,Changeover
+2025-12-31,Injection line,Storage box 20 L,Downtime,43,0,ניקוי בין מוצרים,Changeover
+2025-02-11,Injection line,Crate industrial,Downtime,47,0,cleaning between products,Changeover
+2025-10-14,Injection line,Storage box 20 L,Downtime,30,0,no cartons,Waiting for material
+2025-09-28,Injection line,Food container 1 L,Downtime,27,0,motor failure conveyor 2,Breakdown
+2025-11-07,Injection line,Storage box 20 L,Downtime,49,0,belt torn,Breakdown
+2025-05-07,Injection line,Storage box 20 L,Downtime,47,0,no operator shift B,No operator
+2025-10-07,Injection line,Food container 1 L,Downtime,54,0,out of spec weight,Quality hold
+2025-05-14,Injection line,Food container 1 L,Downtime,44,0,תקלה במנוע,Breakdown
+2025-07-10,Injection line,Food container 1 L,Downtime,67,0,PM weekly,Planned maintenance
+2025-07-22,Injection line,Storage box 20 L,Downtime,22,0,cleaning between products,Changeover
+2025-09-11,Injection line,Food container 1 L,Downtime,49,0,re-inspection,Quality hold
+2025-04-10,Injection line,Storage box 20 L,Downtime,24,0,אין חומר - מחסן,Waiting for material
+2025-10-15,Injection line,Storage box 20 L,Downtime,79,0,תקלה חשמלית,Breakdown
+2025-04-25,Injection line,Food container 1 L,Downtime,12,0,out of spec weight,Quality hold
+2025-04-07,Injection line,Crate industrial,Downtime,67,0,CIP after Food container 1 L,Changeover
+2025-10-10,Injection line,Food container 1 L,Downtime,39,0,belt torn,Breakdown
+2025-02-28,Injection line,Food container 1 L,Downtime,46,0,lubrication stop,Planned maintenance
+2025-12-29,Injection line,Crate industrial,Downtime,46,0,tool change,Changeover
+2025-10-06,Injection line,Crate industrial,Downtime,25,0,cleaning between products,Changeover
+2025-11-05,Injection line,Storage box 20 L,Downtime,24,0,tool change,Changeover
+2025-04-08,Injection line,Crate industrial,Downtime,24,0,setup Storage box 20 L,Changeover
+2025-05-21,Injection line,Food container 1 L,Downtime,38,0,no cartons,Waiting for material
+2025-01-19,Injection line,Storage box 20 L,Downtime,11,0,tool change,Changeover
+2025-06-27,Injection line,Crate industrial,Downtime,21,0,bearing noise - stopped,Breakdown
+2025-09-09,Injection line,Food container 1 L,Downtime,34,0,pump down,Breakdown
+2025-11-02,Injection line,Crate industrial,Downtime,24,0,tool change,Changeover
+2025-09-02,Injection line,Crate industrial,Downtime,26,0,belt torn,Breakdown
+2025-04-27,Injection line,Food container 1 L,Downtime,10,0,tool change,Changeover
+2025-11-17,Injection line,Crate industrial,Downtime,49,0,pump down,Breakdown
+2025-01-14,Injection line,Storage box 20 L,Downtime,39,0,label mismatch,Quality hold
+2025-05-19,Injection line,Storage box 20 L,Downtime,24,0,material not released by QC,Waiting for material
+2025-07-09,Injection line,Crate industrial,Downtime,28,0,"sensor fault, waiting technician",Breakdown
+2025-03-09,Injection line,Storage box 20 L,Downtime,51,0,calibration,Planned maintenance
+2025-07-03,Injection line,Food container 1 L,Downtime,36,0,waiting forklift,Waiting for material
+2025-07-15,Injection line,Crate industrial,Downtime,34,0,belt torn,Breakdown
+2025-12-28,Injection line,Storage box 20 L,Downtime,35,0,תקלה במנוע,Breakdown
+2025-06-30,Injection line,Storage box 20 L,Downtime,26,0,חריגה בטמפרטורה,Quality hold
+2025-03-04,Injection line,Food container 1 L,Downtime,60,0,עצירה בדיקת איכות,Quality hold
+2025-07-15,Injection line,Food container 1 L,Downtime,22,0,changeover to new SKU,Changeover
+2025-06-04,Injection line,Food container 1 L,Downtime,40,0,חסר אריזות,Waiting for material
+2025-02-16,Injection line,Crate industrial,Downtime,22,0,formt change,Changeover
+2025-11-21,Injection line,Crate industrial,Downtime,47,0,משקל לא תקין,Quality hold
+2025-05-07,Injection line,Food container 1 L,Downtime,39,0,material not released by QC,Waiting for material
+2025-02-20,Injection line,Storage box 20 L,Downtime,21,0,pallet late,Waiting for material
+2025-04-21,Injection line,Food container 1 L,Downtime,14,0,cleaning between products,Changeover
+2025-01-01,Injection line,Storage box 20 L,Downtime,27,0,PLC error,Breakdown
+2025-10-29,Injection line,Food container 1 L,Downtime,81,0,label mismatch,Quality hold
+2025-10-05,Injection line,Crate industrial,Downtime,45,0,lubrication stop,Planned maintenance
+2025-03-27,Injection line,Food container 1 L,Downtime,26,0,no film rolls,Waiting for material
+2025-05-22,Injection line,Food container 1 L,Downtime,54,0,material not released by QC,Waiting for material
+2025-08-25,Injection line,Crate industrial,Downtime,23,0,cleaning between products,Changeover
+2025-10-09,Injection line,Food container 1 L,Downtime,44,0,ניקוי בין מוצרים,Changeover
+2025-08-06,Injection line,Food container 1 L,Downtime,31,0,החלפת מוצר,Changeover
+2025-01-09,Injection line,Food container 1 L,Scrap,0,518,monthly scrap record,
+2025-02-10,Injection line,Food container 1 L,Scrap,0,631,monthly scrap record,
+2025-03-17,Injection line,Food container 1 L,Scrap,0,845,monthly scrap record,
+2025-04-11,Injection line,Food container 1 L,Scrap,0,771,monthly scrap record,
+2025-05-01,Injection line,Food container 1 L,Scrap,0,568,monthly scrap record,
+2025-06-14,Injection line,Food container 1 L,Scrap,0,562,monthly scrap record,
+2025-07-10,Injection line,Food container 1 L,Scrap,0,985,monthly scrap record,
+2025-08-26,Injection line,Food container 1 L,Scrap,0,840,monthly scrap record,
+2025-09-26,Injection line,Food container 1 L,Scrap,0,899,monthly scrap record,
+2025-10-04,Injection line,Food container 1 L,Scrap,0,763,monthly scrap record,
+2025-11-12,Injection line,Food container 1 L,Scrap,0,984,monthly scrap record,
+2025-12-25,Injection line,Food container 1 L,Scrap,0,760,monthly scrap record,
+2025-01-22,Injection line,Storage box 20 L,Scrap,0,1210,monthly scrap record,
+2025-02-12,Injection line,Storage box 20 L,Scrap,0,1232,monthly scrap record,
+2025-03-09,Injection line,Storage box 20 L,Scrap,0,1097,monthly scrap record,
+2025-04-01,Injection line,Storage box 20 L,Scrap,0,1054,monthly scrap record,
+2025-05-04,Injection line,Storage box 20 L,Scrap,0,947,monthly scrap record,
+2025-06-26,Injection line,Storage box 20 L,Scrap,0,1292,monthly scrap record,
+2025-07-09,Injection line,Storage box 20 L,Scrap,0,897,monthly scrap record,
+2025-08-22,Injection line,Storage box 20 L,Scrap,0,1375,monthly scrap record,
+2025-09-23,Injection line,Storage box 20 L,Scrap,0,1351,monthly scrap record,
+2025-10-14,Injection line,Storage box 20 L,Scrap,0,1237,monthly scrap record,
+2025-11-03,Injection line,Storage box 20 L,Scrap,0,1091,monthly scrap record,
+2025-12-09,Injection line,Storage box 20 L,Scrap,0,970,monthly scrap record,
+2025-01-19,Injection line,Crate industrial,Scrap,0,805,monthly scrap record,
+2025-02-18,Injection line,Crate industrial,Scrap,0,973,monthly scrap record,
+2025-03-26,Injection line,Crate industrial,Scrap,0,932,monthly scrap record,
+2025-04-11,Injection line,Crate industrial,Scrap,0,1447,monthly scrap record,
+2025-05-20,Injection line,Crate industrial,Scrap,0,1210,monthly scrap record,
+2025-06-26,Injection line,Crate industrial,Scrap,0,1163,monthly scrap record,
+2025-07-10,Injection line,Crate industrial,Scrap,0,1447,monthly scrap record,
+2025-08-06,Injection line,Crate industrial,Scrap,0,912,monthly scrap record,
+2025-09-27,Injection line,Crate industrial,Scrap,0,1427,monthly scrap record,
+2025-10-03,Injection line,Crate industrial,Scrap,0,1298,monthly scrap record,
+2025-11-20,Injection line,Crate industrial,Scrap,0,930,monthly scrap record,
+2025-12-15,Injection line,Crate industrial,Scrap,0,774,monthly scrap record,
+2025-01-16,Film line,Shrink film roll 15 kg,Downtime,62,0,lubrication stop,Planned maintenance
+2025-05-12,Film line,Stretch film 2 kg,Downtime,45,0,mterial not released by QC,Waiting for material
+2025-12-04,Film line,Stretch film 2 kg,Downtime,60,0,PM weekly,Planned maintenance
+2025-02-27,Film line,Stretch film 2 kg,Downtime,88,0,משקל לא תקין,Quality hold
+2025-10-12,Film line,Shrink film roll 15 kg,Downtime,45,0,filter change,Planned maintenance
+2025-03-12,Film line,Stretch film 2 kg,Downtime,36,0,PALLET LATE,Waiting for material
+2025-08-17,Film line,Shrink film roll 15 kg,Downtime,67,0,טיפול מונע,Planned maintenance
+2025-06-26,Film line,Stretch film 2 kg,Downtime,75,0,החלפת תבנית,Changeover
+2025-02-07,Film line,Stretch film 2 kg,Downtime,80,0,filter change,Planned maintenance
+2025-11-05,Film line,Stretch film 2 kg,Downtime,12,0,belt torn,Breakdown
+2025-01-23,Film line,Stretch film 2 kg,Downtime,74,0,pump down,Breakdown
+2025-09-28,Film line,Stretch film 2 kg,Downtime,12,0,חסר אריזות,Waiting for material
+2025-12-25,Film line,Stretch film 2 kg,Downtime,37,0,ניקוי בין מוצרים,Changeover
+2025-08-17,Film line,Stretch film 2 kg,Downtime,19,0,תקלה במנוע,Breakdown
+2025-01-21,Film line,Shrink film roll 15 kg,Downtime,28,0,foreign body check,Quality hold
+2025-11-27,Film line,Shrink film roll 15 kg,Downtime,29,0,pallet late,Waiting for material
+2025-11-21,Film line,Shrink film roll 15 kg,Downtime,55,0,סט-אפ קו,Changeover
+2025-08-10,Film line,Shrink film roll 15 kg,Downtime,18,0,קרע ברצועה,Breakdown
+2025-06-08,Film line,Stretch film 2 kg,Downtime,36,0,ממתינים לחומר גלם,Waiting for material
+2025-04-01,Film line,Stretch film 2 kg,Downtime,39,0,tool change,Changeover
+2025-09-01,Film line,Shrink film roll 15 kg,Downtime,33,0,operator sick,No operator
+2025-01-02,Film line,Stretch film 2 kg,Downtime,10,0,bering noise - stopped,Breakdown
+2025-12-03,Film line,Shrink film roll 15 kg,Downtime,52,0,QC hold - sample,Quality hold
+2025-03-30,Film line,Stretch film 2 kg,Downtime,33,0,ניקוי בין מוצרים,Changeover
+2025-10-15,Film line,Stretch film 2 kg,Downtime,75,0,FILTER CHANGE,Planned maintenance
+2025-11-09,Film line,Stretch film 2 kg,Downtime,43,0,tool change,Changeover
+2025-07-31,Film line,Shrink film roll 15 kg,Downtime,27,0,PLC error,Breakdown
+2025-01-14,Film line,Shrink film roll 15 kg,Downtime,86,0,lubrication stop,Planned maintenance
+2025-09-08,Film line,Stretch film 2 kg,Downtime,57,0,CIP after Shrink film roll 15 kg,Changeover
+2025-08-29,Film line,Shrink film roll 15 kg,Downtime,28,0,מחסור בכוח אדם,No operator
+2025-09-24,Film line,Shrink film roll 15 kg,Downtime,55,0,החלפת תבנית,Changeover
+2025-04-24,Film line,Shrink film roll 15 kg,Downtime,51,0,tool change,Changeover
+2025-04-09,Film line,Stretch film 2 kg,Downtime,26,0,break overlap,No operator
+2025-10-01,Film line,Shrink film roll 15 kg,Downtime,25,0,jam at infeed,Breakdown
+2025-07-03,Film line,Stretch film 2 kg,Downtime,19,0,format change,Changeover
+2025-11-20,Film line,Shrink film roll 15 kg,Downtime,8,0,סט-אפ קו,Changeover
+2025-06-24,Film line,Shrink film roll 15 kg,Downtime,29,0,jam at infeed,Breakdown
+2025-10-24,Film line,Stretch film 2 kg,Downtime,26,0,ממתינים לחומר גלם,Waiting for material
+2025-03-30,Film line,Shrink film roll 15 kg,Downtime,50,0,format change,Changeover
+2025-06-11,Film line,Stretch film 2 kg,Downtime,52,0,סט-אפ קו,Changeover
+2025-06-29,Film line,Shrink film roll 15 kg,Downtime,15,0,metal detector alarm,Quality hold
+2025-06-12,Film line,Shrink film roll 15 kg,Downtime,23,0,no operator shift B,No operator
+2025-07-22,Film line,Stretch film 2 kg,Downtime,26,0,tool change,Changeover
+2025-05-23,Film line,Shrink film roll 15 kg,Downtime,45,0,סט-אפ קו,Changeover
+2025-05-19,Film line,Stretch film 2 kg,Downtime,46,0,format change,Changeover
+2025-07-08,Film line,Stretch film 2 kg,Downtime,10,0,תקלה חשמלית,Breakdown
+2025-07-08,Film line,Stretch film 2 kg,Downtime,12,0,no film rolls,Waiting for material
+2025-03-09,Film line,Shrink film roll 15 kg,Downtime,19,0,ניקוי בין מוצרים,Changeover
+2025-12-23,Film line,Shrink film roll 15 kg,Downtime,23,0,no operator shift B,No operator
+2025-03-14,Film line,Stretch film 2 kg,Downtime,30,0,קרע ברצועה,Breakdown
+2025-01-24,Film line,Shrink film roll 15 kg,Downtime,21,0,chngeover to new SKU,Changeover
+2025-02-12,Film line,Stretch film 2 kg,Downtime,9,0,OUT OF SPEC WEIGHT,Quality hold
+2025-11-13,Film line,Stretch film 2 kg,Downtime,24,0,pump down,Breakdown
+2025-10-22,Film line,Shrink film roll 15 kg,Downtime,24,0,waiting for raw mat from warehouse,Waiting for material
+2025-04-29,Film line,Stretch film 2 kg,Downtime,24,0,תקלה חשמלית,Breakdown
+2025-12-05,Film line,Stretch film 2 kg,Downtime,51,0,lubrication stop,Planned maintenance
+2025-07-25,Film line,Shrink film roll 15 kg,Downtime,24,0,re-inspection,Quality hold
+2025-04-22,Film line,Shrink film roll 15 kg,Downtime,29,0,break overlap,No operator
+2025-11-28,Film line,Shrink film roll 15 kg,Downtime,90,0,no cartons,Waiting for material
+2025-06-12,Film line,Shrink film roll 15 kg,Downtime,15,0,label mismatch,Quality hold
+2025-05-26,Film line,Shrink film roll 15 kg,Downtime,37,0,waiting for raw mat from warehouse,Waiting for material
+2025-08-15,Film line,Shrink film roll 15 kg,Downtime,52,0,no film rolls,Waiting for material
+2025-12-10,Film line,Shrink film roll 15 kg,Downtime,63,0,חסר אריזות,Waiting for material
+2025-11-27,Film line,Shrink film roll 15 kg,Downtime,34,0,אין חומר - מחסן,Waiting for material
+2025-01-03,Film line,Shrink film roll 15 kg,Downtime,26,0,cleaning between products,Changeover
+2025-12-09,Film line,Stretch film 2 kg,Downtime,45,0,JAM AT INFEED,Breakdown
+2025-01-20,Film line,Shrink film roll 15 kg,Downtime,68,0,out of spec weight,Quality hold
+2025-07-17,Film line,Stretch film 2 kg,Downtime,55,0,ניקוי בין מוצרים,Changeover
+2025-02-28,Film line,Shrink film roll 15 kg,Downtime,63,0,clening between products,Changeover
+2025-12-23,Film line,Shrink film roll 15 kg,Downtime,16,0,format change,Changeover
+2025-07-09,Film line,Stretch film 2 kg,Downtime,49,0,PM weekly,Planned maintenance
+2025-02-12,Film line,Stretch film 2 kg,Downtime,75,0,תחזוקה מתוכננת,Planned maintenance
+2025-01-24,Film line,Shrink film roll 15 kg,Downtime,30,0,סט-אפ קו,Changeover
+2025-09-22,Film line,Shrink film roll 15 kg,Downtime,27,0,תקלה חשמלית,Breakdown
+2025-03-31,Film line,Shrink film roll 15 kg,Downtime,34,0,ממתינים לחומר גלם,Waiting for material
+2025-03-18,Film line,Stretch film 2 kg,Downtime,33,0,short staff,No operator
+2025-07-22,Film line,Shrink film roll 15 kg,Downtime,74,0,filter change,Planned maintenance
+2025-06-13,Film line,Stretch film 2 kg,Downtime,58,0,קרע ברצועה,Breakdown
+2025-07-22,Film line,Stretch film 2 kg,Downtime,69,0,PM weekly,Planned maintenance
+2025-12-30,Film line,Stretch film 2 kg,Downtime,61,0,"sensor fault, waiting technician",Breakdown
+2025-03-11,Film line,Stretch film 2 kg,Downtime,21,0,bearing noise - stopped,Breakdown
+2025-06-02,Film line,Stretch film 2 kg,Downtime,78,0,כיול,Planned maintenance
+2025-10-16,Film line,Stretch film 2 kg,Downtime,32,0,ניקוי בין מוצרים,Changeover
+2025-11-14,Film line,Shrink film roll 15 kg,Downtime,64,0,filter change,Planned maintenance
+2025-04-13,Film line,Shrink film roll 15 kg,Downtime,84,0,PM weekly,Planned maintenance
+2025-12-02,Film line,Shrink film roll 15 kg,Downtime,10,0,חריגה בטמפרטורה,Quality hold
+2025-10-31,Film line,Stretch film 2 kg,Downtime,26,0,no film rolls,Waiting for material
+2025-10-06,Film line,Stretch film 2 kg,Downtime,39,0,bearing noise - stopped,Breakdown
+2025-10-12,Film line,Shrink film roll 15 kg,Downtime,12,0,motor failure conveyor 2,Breakdown
+2025-09-19,Film line,Stretch film 2 kg,Downtime,73,0,pump down,Breakdown
+2025-03-23,Film line,Shrink film roll 15 kg,Downtime,10,0,pump down,Breakdown
+2025-07-27,Film line,Stretch film 2 kg,Downtime,23,0,WAITING FOR RAW MAT FROM WAREHOUSE,Waiting for material
+2025-04-29,Film line,Stretch film 2 kg,Downtime,13,0,סט-אפ קו,Changeover
+2025-09-25,Film line,Stretch film 2 kg,Downtime,28,0,החלפת מוצר,Changeover
+2025-12-11,Film line,Stretch film 2 kg,Downtime,43,0,witing forklift,Waiting for material
+2025-12-28,Film line,Stretch film 2 kg,Downtime,27,0,משקל לא תקין,Quality hold
+2025-11-02,Film line,Shrink film roll 15 kg,Downtime,16,0,metal detector alarm,Quality hold
+2025-08-17,Film line,Stretch film 2 kg,Downtime,24,0,pump down,Breakdown
+2025-06-30,Film line,Stretch film 2 kg,Downtime,66,0,תחזוקה מתוכננת,Planned maintenance
+2025-11-20,Film line,Shrink film roll 15 kg,Downtime,56,0,pallet late,Waiting for material
+2025-12-21,Film line,Stretch film 2 kg,Downtime,63,0,planned maintenance,Planned maintenance
+2025-10-29,Film line,Shrink film roll 15 kg,Downtime,56,0,תחזוקה מתוכננת,Planned maintenance
+2025-06-01,Film line,Stretch film 2 kg,Downtime,37,0,ניקוי בין מוצרים,Changeover
+2025-02-13,Film line,Stretch film 2 kg,Downtime,51,0,חסר אריזות,Waiting for material
+2025-11-30,Film line,Shrink film roll 15 kg,Downtime,89,0,calibration,Planned maintenance
+2025-04-10,Film line,Stretch film 2 kg,Downtime,42,0,החלפת מוצר,Changeover
+2025-04-11,Film line,Shrink film roll 15 kg,Downtime,23,0,motor failure conveyor 2,Breakdown
+2025-09-16,Film line,Shrink film roll 15 kg,Downtime,72,0,CIP fter Shrink film roll 15 kg,Changeover
+2025-01-05,Film line,Shrink film roll 15 kg,Downtime,46,0,סט-אפ קו,Changeover
+2025-01-01,Film line,Stretch film 2 kg,Downtime,18,0,setup Shrink film roll 15 kg,Changeover
+2025-06-12,Film line,Shrink film roll 15 kg,Downtime,25,0,עצירה בדיקת איכות,Quality hold
+2025-11-14,Film line,Shrink film roll 15 kg,Downtime,36,0,no cartons,Waiting for material
+2025-12-14,Film line,Shrink film roll 15 kg,Downtime,21,0,bearing noise - stopped,Breakdown
+2025-09-05,Film line,Shrink film roll 15 kg,Downtime,38,0,תקלה חשמלית,Breakdown
+2025-08-15,Film line,Stretch film 2 kg,Downtime,48,0,החלפת מוצר,Changeover
+2025-08-14,Film line,Stretch film 2 kg,Downtime,22,0,changeover to new SKU,Changeover
+2025-01-28,Film line,Stretch film 2 kg,Downtime,88,0,tool change,Changeover
+2025-09-07,Film line,Stretch film 2 kg,Downtime,24,0,CIP after Stretch film 2 kg,Changeover
+2025-06-11,Film line,Shrink film roll 15 kg,Downtime,30,0,החלפת תבנית,Changeover
+2025-11-20,Film line,Shrink film roll 15 kg,Downtime,57,0,כיול,Planned maintenance
+2025-11-24,Film line,Stretch film 2 kg,Downtime,18,0,setup Shrink film roll 15 kg,Changeover
+2025-09-26,Film line,Shrink film roll 15 kg,Downtime,46,0,ממתינים לחומר גלם,Waiting for material
+2025-07-01,Film line,Stretch film 2 kg,Downtime,21,0,setup Stretch film 2 kg,Changeover
+2025-01-21,Film line,Stretch film 2 kg,Downtime,23,0,short staff,No operator
+2025-04-30,Film line,Shrink film roll 15 kg,Downtime,19,0,קרע ברצועה,Breakdown
+2025-10-06,Film line,Shrink film roll 15 kg,Downtime,67,0,PM weekly,Planned maintenance
+2025-11-18,Film line,Stretch film 2 kg,Downtime,19,0,ניקוי בין מוצרים,Changeover
+2025-12-02,Film line,Stretch film 2 kg,Downtime,21,0,תקלה במנוע,Breakdown
+2025-12-11,Film line,Stretch film 2 kg,Downtime,15,0,pump down,Breakdown
+2025-10-07,Film line,Stretch film 2 kg,Downtime,13,0,תקלה חשמלית,Breakdown
+2025-02-21,Film line,Stretch film 2 kg,Downtime,33,0,עצירה בדיקת איכות,Quality hold
+2025-02-06,Film line,Stretch film 2 kg,Downtime,47,0,תקלה במנוע,Breakdown
+2025-02-25,Film line,Shrink film roll 15 kg,Downtime,89,0,PM weekly,Planned maintenance
+2025-12-25,Film line,Stretch film 2 kg,Downtime,49,0,material not released by QC,Waiting for material
+2025-01-13,Film line,Shrink film roll 15 kg,Downtime,29,0,תקלה במנוע,Breakdown
+2025-04-20,Film line,Stretch film 2 kg,Downtime,28,0,operator sick,No operator
+2025-12-04,Film line,Stretch film 2 kg,Downtime,14,0,formt change,Changeover
+2025-08-18,Film line,Stretch film 2 kg,Downtime,54,0,CIP AFTER SHRINK FILM ROLL 15 KG,Changeover
+2025-11-28,Film line,Stretch film 2 kg,Downtime,19,0,tool change,Changeover
+2025-07-17,Film line,Shrink film roll 15 kg,Downtime,23,0,מחסור בכוח אדם,No operator
+2025-01-19,Film line,Stretch film 2 kg,Scrap,0,6449,monthly scrap record,
+2025-02-18,Film line,Stretch film 2 kg,Scrap,0,6525,monthly scrap record,
+2025-03-10,Film line,Stretch film 2 kg,Scrap,0,6220,monthly scrap record,
+2025-04-24,Film line,Stretch film 2 kg,Scrap,0,5991,monthly scrap record,
+2025-05-10,Film line,Stretch film 2 kg,Scrap,0,8191,monthly scrap record,
+2025-06-10,Film line,Stretch film 2 kg,Scrap,0,8198,monthly scrap record,
+2025-07-05,Film line,Stretch film 2 kg,Scrap,0,5121,monthly scrap record,
+2025-08-17,Film line,Stretch film 2 kg,Scrap,0,7738,monthly scrap record,
+2025-09-25,Film line,Stretch film 2 kg,Scrap,0,7485,monthly scrap record,
+2025-10-25,Film line,Stretch film 2 kg,Scrap,0,6418,monthly scrap record,
+2025-11-11,Film line,Stretch film 2 kg,Scrap,0,7370,monthly scrap record,
+2025-12-13,Film line,Stretch film 2 kg,Scrap,0,8405,monthly scrap record,
+2025-01-14,Film line,Shrink film roll 15 kg,Scrap,0,5134,monthly scrap record,
+2025-02-22,Film line,Shrink film roll 15 kg,Scrap,0,4646,monthly scrap record,
+2025-03-06,Film line,Shrink film roll 15 kg,Scrap,0,5086,monthly scrap record,
+2025-04-10,Film line,Shrink film roll 15 kg,Scrap,0,5809,monthly scrap record,
+2025-05-16,Film line,Shrink film roll 15 kg,Scrap,0,4482,monthly scrap record,
+2025-06-08,Film line,Shrink film roll 15 kg,Scrap,0,6677,monthly scrap record,
+2025-07-13,Film line,Shrink film roll 15 kg,Scrap,0,6968,monthly scrap record,
+2025-08-06,Film line,Shrink film roll 15 kg,Scrap,0,5260,monthly scrap record,
+2025-09-10,Film line,Shrink film roll 15 kg,Scrap,0,4731,monthly scrap record,
+2025-10-21,Film line,Shrink film roll 15 kg,Scrap,0,6909,monthly scrap record,
+2025-11-09,Film line,Shrink film roll 15 kg,Scrap,0,5798,monthly scrap record,
+2025-12-13,Film line,Shrink film roll 15 kg,Scrap,0,4758,monthly scrap record,
+2025-03-18,Bottle line,PET bottle 500 ml,Downtime,25,0,CIP fter PET bottle 500 ml,Changeover
+2025-07-27,Bottle line,PET bottle 1.5 L,Downtime,48,0,jam at infeed,Breakdown
+2025-08-04,Bottle line,PET bottle 500 ml,Downtime,40,0,motor failure conveyor 2,Breakdown
+2025-07-28,Bottle line,PET bottle 500 ml,Downtime,6,0,cleaning between products,Changeover
+2025-02-20,Bottle line,PET bottle 500 ml,Downtime,33,0,PLC error,Breakdown
+2025-04-07,Bottle line,Custom jar 250 ml,Downtime,20,0,החלפת מוצר,Changeover
+2025-12-24,Bottle line,PET bottle 500 ml,Downtime,27,0,mterial not released by QC,Waiting for material
+2025-05-04,Bottle line,Custom jar 250 ml,Downtime,14,0,pump down,Breakdown
+2025-02-07,Bottle line,Custom jar 250 ml,Downtime,8,0,אין חומר - מחסן,Waiting for material
+2025-08-07,Bottle line,PET bottle 1.5 L,Downtime,26,0,תקלה חשמלית,Breakdown
+2025-08-12,Bottle line,PET bottle 500 ml,Downtime,34,0,QC hold - smple,Quality hold
+2025-03-14,Bottle line,Custom jar 250 ml,Downtime,21,0,תקלה חשמלית,Breakdown
+2025-09-16,Bottle line,PET bottle 1.5 L,Downtime,34,0,"sensor fult, waiting technician",Breakdown
+2025-01-09,Bottle line,Custom jar 250 ml,Downtime,63,0,format change,Changeover
+2025-08-28,Bottle line,PET bottle 1.5 L,Downtime,32,0,קרע ברצועה,Breakdown
+2025-10-07,Bottle line,PET bottle 1.5 L,Downtime,44,0,material not released by QC,Waiting for material
+2025-07-24,Bottle line,PET bottle 1.5 L,Downtime,30,0,CIP fter PET bottle 500 ml,Changeover
+2025-10-02,Bottle line,Custom jar 250 ml,Downtime,18,0,"sensor fault, waiting technician",Breakdown
+2025-09-09,Bottle line,PET bottle 500 ml,Downtime,28,0,bearing noise - stopped,Breakdown
+2025-11-24,Bottle line,Custom jar 250 ml,Downtime,10,0,משקל לא תקין,Quality hold
+2025-10-24,Bottle line,Custom jar 250 ml,Downtime,10,0,תקלה במנוע,Breakdown
+2025-10-03,Bottle line,Custom jar 250 ml,Downtime,78,0,כיול,Planned maintenance
+2025-10-07,Bottle line,PET bottle 500 ml,Downtime,20,0,PLC error,Breakdown
+2025-09-04,Bottle line,PET bottle 500 ml,Downtime,25,0,CIP after Custom jar 250 ml,Changeover
+2025-03-23,Bottle line,Custom jar 250 ml,Downtime,23,0,תקלה במנוע,Breakdown
+2025-04-22,Bottle line,PET bottle 1.5 L,Downtime,57,0,metal detector alarm,Quality hold
+2025-04-03,Bottle line,Custom jar 250 ml,Downtime,32,0,waiting for raw mat from warehouse,Waiting for material
+2025-04-06,Bottle line,PET bottle 1.5 L,Downtime,28,0,motor failure conveyor 2,Breakdown
+2025-12-29,Bottle line,PET bottle 1.5 L,Downtime,34,0,החלפת תבנית,Changeover
+2025-04-22,Bottle line,PET bottle 1.5 L,Downtime,13,0,belt torn,Breakdown
+2025-01-31,Bottle line,PET bottle 500 ml,Downtime,14,0,short staff,No operator
+2025-10-20,Bottle line,PET bottle 500 ml,Downtime,35,0,clening between products,Changeover
+2025-02-14,Bottle line,PET bottle 500 ml,Downtime,23,0,formt change,Changeover
+2025-07-30,Bottle line,PET bottle 500 ml,Downtime,14,0,קרע ברצועה,Breakdown
+2025-06-17,Bottle line,PET bottle 1.5 L,Downtime,17,0,chngeover to new SKU,Changeover
+2025-08-04,Bottle line,PET bottle 1.5 L,Downtime,63,0,motor failure conveyor 2,Breakdown
+2025-10-10,Bottle line,PET bottle 500 ml,Downtime,79,0,filter change,Planned maintenance
+2025-09-01,Bottle line,Custom jar 250 ml,Downtime,18,0,belt torn,Breakdown
+2025-04-25,Bottle line,PET bottle 500 ml,Downtime,14,0,קרע ברצועה,Breakdown
+2025-06-23,Bottle line,PET bottle 1.5 L,Downtime,17,0,motor failure conveyor 2,Breakdown
+2025-10-03,Bottle line,PET bottle 500 ml,Downtime,30,0,bering noise - stopped,Breakdown
+2025-11-28,Bottle line,Custom jar 250 ml,Downtime,23,0,belt torn,Breakdown
+2025-09-07,Bottle line,PET bottle 1.5 L,Downtime,53,0,jm at infeed,Breakdown
+2025-10-30,Bottle line,PET bottle 500 ml,Downtime,66,0,break overlap,No operator
+2025-02-17,Bottle line,Custom jar 250 ml,Downtime,65,0,החלפת תבנית,Changeover
+2025-07-06,Bottle line,PET bottle 500 ml,Downtime,63,0,"sensor fault, waiting technician",Breakdown
+2025-03-25,Bottle line,PET bottle 1.5 L,Downtime,59,0,תקלה במנוע,Breakdown
+2025-03-25,Bottle line,PET bottle 500 ml,Downtime,37,0,CHANGEOVER TO NEW SKU,Changeover
+2025-09-17,Bottle line,Custom jar 250 ml,Downtime,61,0,CIP after PET bottle 1.5 L,Changeover
+2025-10-09,Bottle line,PET bottle 1.5 L,Downtime,30,0,עצירה בדיקת איכות,Quality hold
+2025-10-10,Bottle line,Custom jar 250 ml,Downtime,46,0,filter change,Planned maintenance
+2025-03-06,Bottle line,PET bottle 1.5 L,Downtime,23,0,קרע ברצועה,Breakdown
+2025-04-30,Bottle line,PET bottle 1.5 L,Downtime,16,0,תקלה במנוע,Breakdown
+2025-04-23,Bottle line,Custom jar 250 ml,Downtime,25,0,bearing noise - stopped,Breakdown
+2025-08-29,Bottle line,Custom jar 250 ml,Downtime,60,0,no film rolls,Waiting for material
+2025-02-13,Bottle line,PET bottle 1.5 L,Downtime,25,0,bering noise - stopped,Breakdown
+2025-09-19,Bottle line,Custom jar 250 ml,Downtime,27,0,pump down,Breakdown
+2025-07-28,Bottle line,Custom jar 250 ml,Downtime,32,0,bearing noise - stopped,Breakdown
+2025-03-23,Bottle line,PET bottle 500 ml,Downtime,15,0,BELT TORN,Breakdown
+2025-06-30,Bottle line,Custom jar 250 ml,Downtime,19,0,bearing noise - stopped,Breakdown
+2025-05-16,Bottle line,PET bottle 500 ml,Downtime,102,0,סט-אפ קו,Changeover
+2025-03-13,Bottle line,PET bottle 1.5 L,Downtime,28,0,PLC error,Breakdown
+2025-02-13,Bottle line,Custom jar 250 ml,Downtime,11,0,no film rolls,Waiting for material
+2025-06-09,Bottle line,PET bottle 1.5 L,Downtime,31,0,"sensor fault, waiting technician",Breakdown
+2025-01-21,Bottle line,PET bottle 1.5 L,Downtime,40,0,תקלה חשמלית,Breakdown
+2025-03-28,Bottle line,PET bottle 1.5 L,Downtime,28,0,bearing noise - stopped,Breakdown
+2025-08-29,Bottle line,PET bottle 1.5 L,Downtime,52,0,pump down,Breakdown
+2025-09-23,Bottle line,PET bottle 500 ml,Downtime,20,0,motor failure conveyor 2,Breakdown
+2025-09-18,Bottle line,PET bottle 1.5 L,Downtime,46,0,METAL DETECTOR ALARM,Quality hold
+2025-06-06,Bottle line,Custom jar 250 ml,Downtime,50,0,witing for raw mat from warehouse,Waiting for material
+2025-06-12,Bottle line,Custom jar 250 ml,Downtime,21,0,jam at infeed,Breakdown
+2025-02-11,Bottle line,PET bottle 500 ml,Downtime,22,0,תקלה חשמלית,Breakdown
+2025-02-21,Bottle line,PET bottle 500 ml,Downtime,29,0,pump down,Breakdown
+2025-10-10,Bottle line,PET bottle 500 ml,Downtime,57,0,operator sick,No operator
+2025-10-26,Bottle line,PET bottle 1.5 L,Downtime,15,0,waiting forklift,Waiting for material
+2025-10-21,Bottle line,PET bottle 500 ml,Downtime,53,0,כיול,Planned maintenance
+2025-05-01,Bottle line,PET bottle 500 ml,Downtime,56,0,jm at infeed,Breakdown
+2025-12-24,Bottle line,PET bottle 1.5 L,Downtime,4,0,belt torn,Breakdown
+2025-06-24,Bottle line,Custom jar 250 ml,Downtime,41,0,תקלה חשמלית,Breakdown
+2025-08-28,Bottle line,PET bottle 1.5 L,Downtime,38,0,pallet late,Waiting for material
+2025-01-21,Bottle line,PET bottle 1.5 L,Downtime,16,0,"sensor fult, waiting technician",Breakdown
+2025-09-02,Bottle line,PET bottle 1.5 L,Downtime,153,0,קרע ברצועה,Breakdown
+2025-02-14,Bottle line,Custom jar 250 ml,Downtime,116,0,jam at infeed,Breakdown
+2025-05-04,Bottle line,PET bottle 500 ml,Downtime,27,0,tool change,Changeover
+2025-03-03,Bottle line,Custom jar 250 ml,Downtime,15,0,CIP fter Custom jar 250 ml,Changeover
+2025-07-22,Bottle line,Custom jar 250 ml,Downtime,70,0,LUBRICATION STOP,Planned maintenance
+2025-05-19,Bottle line,PET bottle 500 ml,Downtime,15,0,ממתינים לחומר גלם,Waiting for material
+2025-04-25,Bottle line,PET bottle 500 ml,Downtime,21,0,משקל לא תקין,Quality hold
+2025-09-10,Bottle line,Custom jar 250 ml,Downtime,15,0,קרע ברצועה,Breakdown
+2025-10-02,Bottle line,PET bottle 500 ml,Downtime,15,0,CIP after Custom jar 250 ml,Changeover
+2025-05-15,Bottle line,PET bottle 1.5 L,Downtime,112,0,PUMP DOWN,Breakdown
+2025-05-04,Bottle line,PET bottle 500 ml,Downtime,21,0,קרע ברצועה,Breakdown
+2025-02-17,Bottle line,Custom jar 250 ml,Downtime,7,0,waiting for raw mat from warehouse,Waiting for material
+2025-05-11,Bottle line,Custom jar 250 ml,Downtime,25,0,CIP AFTER PET BOTTLE 1.5 L,Changeover
+2025-04-14,Bottle line,PET bottle 500 ml,Downtime,51,0,pump down,Breakdown
+2025-03-31,Bottle line,Custom jar 250 ml,Downtime,24,0,pump down,Breakdown
+2025-01-15,Bottle line,PET bottle 500 ml,Downtime,26,0,bering noise - stopped,Breakdown
+2025-02-06,Bottle line,Custom jar 250 ml,Downtime,15,0,קרע ברצועה,Breakdown
+2025-12-19,Bottle line,PET bottle 1.5 L,Downtime,76,0,motor failure conveyor 2,Breakdown
+2025-10-19,Bottle line,Custom jar 250 ml,Downtime,25,0,תקלה חשמלית,Breakdown
+2025-08-07,Bottle line,PET bottle 500 ml,Downtime,43,0,motor failure conveyor 2,Breakdown
+2025-10-07,Bottle line,PET bottle 500 ml,Downtime,19,0,no film rolls,Waiting for material
+2025-12-23,Bottle line,Custom jar 250 ml,Downtime,17,0,"SENSOR FAULT, WAITING TECHNICIAN",Breakdown
+2025-07-03,Bottle line,PET bottle 1.5 L,Downtime,16,0,תקלה חשמלית,Breakdown
+2025-12-31,Bottle line,Custom jar 250 ml,Downtime,51,0,re-inspection,Quality hold
+2025-03-07,Bottle line,PET bottle 1.5 L,Downtime,31,0,PLC error,Breakdown
+2025-05-28,Bottle line,Custom jar 250 ml,Downtime,33,0,"SENSOR FAULT, WAITING TECHNICIAN",Breakdown
+2025-04-14,Bottle line,PET bottle 1.5 L,Downtime,32,0,תקלה חשמלית,Breakdown
+2025-09-10,Bottle line,PET bottle 500 ml,Downtime,59,0,lubrication stop,Planned maintenance
+2025-11-12,Bottle line,Custom jar 250 ml,Downtime,26,0,changeover to new SKU,Changeover
+2025-03-07,Bottle line,PET bottle 500 ml,Downtime,20,0,bearing noise - stopped,Breakdown
+2025-07-24,Bottle line,Custom jar 250 ml,Downtime,81,0,החלפת מוצר,Changeover
+2025-03-18,Bottle line,PET bottle 1.5 L,Downtime,13,0,משקל לא תקין,Quality hold
+2025-02-17,Bottle line,Custom jar 250 ml,Downtime,52,0,"sensor fault, waiting technician",Breakdown
+2025-08-12,Bottle line,Custom jar 250 ml,Downtime,23,0,תקלה במנוע,Breakdown
+2025-08-07,Bottle line,PET bottle 500 ml,Downtime,33,0,setup PET bottle 1.5 L,Changeover
+2025-05-05,Bottle line,Custom jar 250 ml,Downtime,19,0,jam at infeed,Breakdown
+2025-02-26,Bottle line,PET bottle 500 ml,Downtime,41,0,pump down,Breakdown
+2025-08-01,Bottle line,PET bottle 500 ml,Downtime,70,0,תקלה חשמלית,Breakdown
+2025-07-16,Bottle line,PET bottle 1.5 L,Downtime,11,0,changeover to new SKU,Changeover
+2025-08-15,Bottle line,Custom jar 250 ml,Downtime,24,0,short staff,No operator
+2025-08-20,Bottle line,Custom jar 250 ml,Downtime,22,0,jam at infeed,Breakdown
+2025-02-06,Bottle line,PET bottle 500 ml,Downtime,76,0,lubrication stop,Planned maintenance
+2025-04-15,Bottle line,Custom jar 250 ml,Downtime,48,0,CIP after PET bottle 500 ml,Changeover
+2025-11-30,Bottle line,Custom jar 250 ml,Downtime,50,0,belt torn,Breakdown
+2025-10-09,Bottle line,PET bottle 1.5 L,Downtime,78,0,טיפול מונע,Planned maintenance
+2025-07-07,Bottle line,PET bottle 1.5 L,Downtime,103,0,קרע ברצועה,Breakdown
+2025-05-01,Bottle line,Custom jar 250 ml,Downtime,41,0,belt torn,Breakdown
+2025-03-27,Bottle line,Custom jar 250 ml,Downtime,7,0,clening between products,Changeover
+2025-04-07,Bottle line,PET bottle 1.5 L,Downtime,68,0,changeover to new SKU,Changeover
+2025-09-29,Bottle line,Custom jar 250 ml,Downtime,32,0,תקלה במנוע,Breakdown
+2025-09-01,Bottle line,Custom jar 250 ml,Downtime,14,0,belt torn,Breakdown
+2025-06-05,Bottle line,PET bottle 500 ml,Downtime,71,0,קרע ברצועה,Breakdown
+2025-02-23,Bottle line,PET bottle 1.5 L,Downtime,13,0,"sensor fault, waiting technician",Breakdown
+2025-08-15,Bottle line,PET bottle 1.5 L,Downtime,36,0,metal detector alarm,Quality hold
+2025-12-30,Bottle line,PET bottle 1.5 L,Downtime,7,0,tool change,Changeover
+2025-04-30,Bottle line,Custom jar 250 ml,Downtime,36,0,waiting for raw mat from warehouse,Waiting for material
+2025-10-07,Bottle line,Custom jar 250 ml,Downtime,31,0,no operator shift B,No operator
+2025-03-04,Bottle line,PET bottle 1.5 L,Downtime,31,0,label mismatch,Quality hold
+2025-08-26,Bottle line,PET bottle 500 ml,Downtime,15,0,format change,Changeover
+2025-06-17,Bottle line,PET bottle 1.5 L,Downtime,31,0,no operator shift B,No operator
+2025-01-21,Bottle line,Custom jar 250 ml,Downtime,8,0,קרע ברצועה,Breakdown
+2025-11-16,Bottle line,Custom jar 250 ml,Downtime,16,0,re-inspection,Quality hold
+2025-12-15,Bottle line,PET bottle 1.5 L,Downtime,71,0,תקלה חשמלית,Breakdown
+2025-02-18,Bottle line,PET bottle 500 ml,Downtime,181,0,קרע ברצועה,Breakdown
+2025-11-04,Bottle line,Custom jar 250 ml,Downtime,28,0,תקלה חשמלית,Breakdown
+2025-03-23,Bottle line,PET bottle 1.5 L,Downtime,41,0,החלפת מוצר,Changeover
+2025-12-02,Bottle line,Custom jar 250 ml,Downtime,68,0,תקלה במנוע,Breakdown
+2025-05-26,Bottle line,PET bottle 500 ml,Downtime,85,0,תחזוקה מתוכננת,Planned maintenance
+2025-09-14,Bottle line,PET bottle 500 ml,Downtime,165,0,motor failure conveyor 2,Breakdown
+2025-11-18,Bottle line,PET bottle 1.5 L,Downtime,27,0,חסר עובד,No operator
+2025-06-25,Bottle line,Custom jar 250 ml,Downtime,11,0,PLC error,Breakdown
+2025-03-21,Bottle line,Custom jar 250 ml,Downtime,27,0,החלפת מוצר,Changeover
+2025-02-14,Bottle line,Custom jar 250 ml,Downtime,28,0,motor filure conveyor 2,Breakdown
+2025-10-15,Bottle line,Custom jar 250 ml,Downtime,60,0,חריגה בטמפרטורה,Quality hold
+2025-01-08,Bottle line,PET bottle 500 ml,Scrap,0,1400,monthly scrap record,
+2025-02-23,Bottle line,PET bottle 500 ml,Scrap,0,1087,monthly scrap record,
+2025-03-20,Bottle line,PET bottle 500 ml,Scrap,0,1310,monthly scrap record,
+2025-04-11,Bottle line,PET bottle 500 ml,Scrap,0,1121,monthly scrap record,
+2025-05-16,Bottle line,PET bottle 500 ml,Scrap,0,1098,monthly scrap record,
+2025-06-04,Bottle line,PET bottle 500 ml,Scrap,0,1513,monthly scrap record,
+2025-07-14,Bottle line,PET bottle 500 ml,Scrap,0,1357,monthly scrap record,
+2025-08-03,Bottle line,PET bottle 500 ml,Scrap,0,3910,monthly scrap record,
+2025-09-04,Bottle line,PET bottle 500 ml,Scrap,0,4523,monthly scrap record,
+2025-10-24,Bottle line,PET bottle 500 ml,Scrap,0,1493,monthly scrap record,
+2025-11-06,Bottle line,PET bottle 500 ml,Scrap,0,1068,monthly scrap record,
+2025-12-02,Bottle line,PET bottle 500 ml,Scrap,0,1678,monthly scrap record,
+2025-01-06,Bottle line,PET bottle 1.5 L,Scrap,0,1077,monthly scrap record,
+2025-02-22,Bottle line,PET bottle 1.5 L,Scrap,0,1109,monthly scrap record,
+2025-03-14,Bottle line,PET bottle 1.5 L,Scrap,0,993,monthly scrap record,
+2025-04-05,Bottle line,PET bottle 1.5 L,Scrap,0,872,monthly scrap record,
+2025-05-19,Bottle line,PET bottle 1.5 L,Scrap,0,1410,monthly scrap record,
+2025-06-10,Bottle line,PET bottle 1.5 L,Scrap,0,1465,monthly scrap record,
+2025-07-17,Bottle line,PET bottle 1.5 L,Scrap,0,1228,monthly scrap record,
+2025-08-21,Bottle line,PET bottle 1.5 L,Scrap,0,1556,monthly scrap record,
+2025-09-14,Bottle line,PET bottle 1.5 L,Scrap,0,1015,monthly scrap record,
+2025-10-13,Bottle line,PET bottle 1.5 L,Scrap,0,1184,monthly scrap record,
+2025-11-08,Bottle line,PET bottle 1.5 L,Scrap,0,947,monthly scrap record,
+2025-12-07,Bottle line,PET bottle 1.5 L,Scrap,0,1538,monthly scrap record,
+2025-01-07,Bottle line,Custom jar 250 ml,Scrap,0,62,monthly scrap record,
+2025-02-04,Bottle line,Custom jar 250 ml,Scrap,0,69,monthly scrap record,
+2025-03-05,Bottle line,Custom jar 250 ml,Scrap,0,85,monthly scrap record,
+2025-04-16,Bottle line,Custom jar 250 ml,Scrap,0,67,monthly scrap record,
+2025-05-14,Bottle line,Custom jar 250 ml,Scrap,0,62,monthly scrap record,
+2025-06-18,Bottle line,Custom jar 250 ml,Scrap,0,91,monthly scrap record,
+2025-07-22,Bottle line,Custom jar 250 ml,Scrap,0,85,monthly scrap record,
+2025-08-20,Bottle line,Custom jar 250 ml,Scrap,0,71,monthly scrap record,
+2025-09-07,Bottle line,Custom jar 250 ml,Scrap,0,54,monthly scrap record,
+2025-10-03,Bottle line,Custom jar 250 ml,Scrap,0,49,monthly scrap record,
+2025-11-04,Bottle line,Custom jar 250 ml,Scrap,0,79,monthly scrap record,
+2025-12-12,Bottle line,Custom jar 250 ml,Scrap,0,70,monthly scrap record,

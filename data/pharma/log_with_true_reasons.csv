@@ -1,0 +1,566 @@
+date,line,product,event,minutes,scrap_kg,note,reason
+2025-08-28,Tablet line,Vitamin tablets x 60,Downtime,25,0,pump down,Breakdown
+2025-02-04,Tablet line,Pain relief tablets 500 mg x 20,Downtime,22,0,bearing noise - stopped,Breakdown
+2025-06-25,Tablet line,Vitamin tablets x 60,Downtime,36,0,changeover to new SKU,Changeover
+2025-09-17,Tablet line,Vitamin tablets x 60,Downtime,17,0,no cartons,Waiting for material
+2025-11-11,Tablet line,Vitamin tablets x 60,Downtime,78,0,חסר אריזות,Waiting for material
+2025-09-16,Tablet line,Pain relief tablets 500 mg x 20,Downtime,16,0,waiting forklift,Waiting for material
+2025-07-30,Tablet line,Vitamin tablets x 60,Downtime,80,0,operator sick,No operator
+2025-07-24,Tablet line,Pain relief tablets 500 mg x 20,Downtime,35,0,החלפת מוצר,Changeover
+2025-11-10,Tablet line,Allergy tablets 10 mg x 30,Downtime,11,0,no film rolls,Waiting for material
+2025-09-29,Tablet line,Vitamin tablets x 60,Downtime,23,0,waiting for raw mat from warehouse,Waiting for material
+2025-10-21,Tablet line,Allergy tablets 10 mg x 30,Downtime,57,0,witing forklift,Waiting for material
+2025-05-27,Tablet line,Vitamin tablets x 60,Downtime,28,0,belt torn,Breakdown
+2025-12-17,Tablet line,Vitamin tablets x 60,Downtime,10,0,TOOL CHANGE,Changeover
+2025-02-17,Tablet line,Pain relief tablets 500 mg x 20,Downtime,26,0,label mismatch,Quality hold
+2025-08-12,Tablet line,Allergy tablets 10 mg x 30,Downtime,23,0,material not released by QC,Waiting for material
+2025-07-09,Tablet line,Allergy tablets 10 mg x 30,Downtime,62,0,pallet late,Waiting for material
+2025-09-23,Tablet line,Allergy tablets 10 mg x 30,Downtime,15,0,foreign body check,Quality hold
+2025-06-15,Tablet line,Vitamin tablets x 60,Downtime,33,0,ממתינים לחומר גלם,Waiting for material
+2025-02-04,Tablet line,Pain relief tablets 500 mg x 20,Downtime,57,0,אין חומר - מחסן,Waiting for material
+2025-01-12,Tablet line,Vitamin tablets x 60,Downtime,23,0,mterial not released by QC,Waiting for material
+2025-05-02,Tablet line,Pain relief tablets 500 mg x 20,Downtime,20,0,no film rolls,Waiting for material
+2025-08-05,Tablet line,Pain relief tablets 500 mg x 20,Downtime,48,0,waiting for raw mat from warehouse,Waiting for material
+2025-01-08,Tablet line,Vitamin tablets x 60,Downtime,24,0,ממתינים לחומר גלם,Waiting for material
+2025-09-26,Tablet line,Allergy tablets 10 mg x 30,Downtime,43,0,"sensor fault, waiting technician",Breakdown
+2025-04-08,Tablet line,Pain relief tablets 500 mg x 20,Downtime,11,0,mterial not released by QC,Waiting for material
+2025-09-23,Tablet line,Vitamin tablets x 60,Downtime,18,0,WAITING FORKLIFT,Waiting for material
+2025-12-04,Tablet line,Vitamin tablets x 60,Downtime,53,0,no cartons,Waiting for material
+2025-10-10,Tablet line,Pain relief tablets 500 mg x 20,Downtime,70,0,כיול,Planned maintenance
+2025-07-11,Tablet line,Vitamin tablets x 60,Downtime,81,0,no operator shift B,No operator
+2025-01-08,Tablet line,Vitamin tablets x 60,Downtime,23,0,pallet late,Waiting for material
+2025-11-05,Tablet line,Allergy tablets 10 mg x 30,Downtime,42,0,no cartons,Waiting for material
+2025-12-15,Tablet line,Allergy tablets 10 mg x 30,Downtime,86,0,חסר אריזות,Waiting for material
+2025-12-07,Tablet line,Allergy tablets 10 mg x 30,Downtime,44,0,tool change,Changeover
+2025-06-30,Tablet line,Pain relief tablets 500 mg x 20,Downtime,39,0,motor failure conveyor 2,Breakdown
+2025-01-10,Tablet line,Vitamin tablets x 60,Downtime,79,0,calibration,Planned maintenance
+2025-02-04,Tablet line,Vitamin tablets x 60,Downtime,22,0,pallet late,Waiting for material
+2025-12-04,Tablet line,Vitamin tablets x 60,Downtime,38,0,tool change,Changeover
+2025-06-19,Tablet line,Vitamin tablets x 60,Downtime,27,0,תקלה חשמלית,Breakdown
+2025-03-07,Tablet line,Pain relief tablets 500 mg x 20,Downtime,36,0,short staff,No operator
+2025-10-28,Tablet line,Pain relief tablets 500 mg x 20,Downtime,61,0,waiting forklift,Waiting for material
+2025-02-23,Tablet line,Allergy tablets 10 mg x 30,Downtime,19,0,no film rolls,Waiting for material
+2025-11-12,Tablet line,Pain relief tablets 500 mg x 20,Downtime,43,0,no cartons,Waiting for material
+2025-02-11,Tablet line,Allergy tablets 10 mg x 30,Downtime,27,0,תקלה חשמלית,Breakdown
+2025-01-24,Tablet line,Pain relief tablets 500 mg x 20,Downtime,67,0,CALIBRATION,Planned maintenance
+2025-08-18,Tablet line,Pain relief tablets 500 mg x 20,Downtime,42,0,waiting for raw mat from warehouse,Waiting for material
+2025-01-12,Tablet line,Vitamin tablets x 60,Downtime,19,0,label mismatch,Quality hold
+2025-01-06,Tablet line,Pain relief tablets 500 mg x 20,Downtime,17,0,waiting forklift,Waiting for material
+2025-08-21,Tablet line,Allergy tablets 10 mg x 30,Downtime,24,0,תקלה במנוע,Breakdown
+2025-05-23,Tablet line,Allergy tablets 10 mg x 30,Downtime,46,0,format change,Changeover
+2025-01-20,Tablet line,Allergy tablets 10 mg x 30,Downtime,17,0,witing forklift,Waiting for material
+2025-08-01,Tablet line,Vitamin tablets x 60,Downtime,12,0,material not released by QC,Waiting for material
+2025-04-14,Tablet line,Vitamin tablets x 60,Downtime,28,0,אין חומר - מחסן,Waiting for material
+2025-07-15,Tablet line,Pain relief tablets 500 mg x 20,Downtime,63,0,filter change,Planned maintenance
+2025-02-19,Tablet line,Vitamin tablets x 60,Downtime,36,0,waiting for raw mat from warehouse,Waiting for material
+2025-10-10,Tablet line,Vitamin tablets x 60,Downtime,53,0,lubriction stop,Planned maintenance
+2025-11-21,Tablet line,Vitamin tablets x 60,Downtime,34,0,MOTOR FAILURE CONVEYOR 2,Breakdown
+2025-12-26,Tablet line,Allergy tablets 10 mg x 30,Downtime,50,0,motor failure conveyor 2,Breakdown
+2025-09-17,Tablet line,Vitamin tablets x 60,Downtime,14,0,pump down,Breakdown
+2025-04-14,Tablet line,Vitamin tablets x 60,Downtime,27,0,out of spec weight,Quality hold
+2025-10-02,Tablet line,Allergy tablets 10 mg x 30,Downtime,44,0,out of spec weight,Quality hold
+2025-04-02,Tablet line,Pain relief tablets 500 mg x 20,Downtime,79,0,calibration,Planned maintenance
+2025-02-28,Tablet line,Allergy tablets 10 mg x 30,Downtime,19,0,no cartons,Waiting for material
+2025-12-10,Tablet line,Vitamin tablets x 60,Downtime,48,0,חסר אריזות,Waiting for material
+2025-05-06,Tablet line,Pain relief tablets 500 mg x 20,Downtime,35,0,ממתינים לחומר גלם,Waiting for material
+2025-08-25,Tablet line,Pain relief tablets 500 mg x 20,Downtime,36,0,NO FILM ROLLS,Waiting for material
+2025-07-20,Tablet line,Vitamin tablets x 60,Downtime,36,0,format change,Changeover
+2025-04-24,Tablet line,Pain relief tablets 500 mg x 20,Downtime,24,0,מחסור בכוח אדם,No operator
+2025-11-11,Tablet line,Pain relief tablets 500 mg x 20,Downtime,31,0,no cartons,Waiting for material
+2025-04-08,Tablet line,Vitamin tablets x 60,Downtime,44,0,WAITING FOR RAW MAT FROM WAREHOUSE,Waiting for material
+2025-10-12,Tablet line,Vitamin tablets x 60,Downtime,10,0,waiting for raw mat from warehouse,Waiting for material
+2025-02-21,Tablet line,Pain relief tablets 500 mg x 20,Downtime,55,0,ממתינים לחומר גלם,Waiting for material
+2025-02-03,Tablet line,Pain relief tablets 500 mg x 20,Downtime,62,0,אין חומר - מחסן,Waiting for material
+2025-11-06,Tablet line,Allergy tablets 10 mg x 30,Downtime,65,0,waiting for raw mat from warehouse,Waiting for material
+2025-05-11,Tablet line,Allergy tablets 10 mg x 30,Downtime,11,0,no film rolls,Waiting for material
+2025-11-27,Tablet line,Vitamin tablets x 60,Downtime,40,0,witing forklift,Waiting for material
+2025-08-25,Tablet line,Vitamin tablets x 60,Downtime,54,0,PUMP DOWN,Breakdown
+2025-08-05,Tablet line,Pain relief tablets 500 mg x 20,Downtime,86,0,filter change,Planned maintenance
+2025-05-09,Tablet line,Allergy tablets 10 mg x 30,Downtime,23,0,witing forklift,Waiting for material
+2025-09-29,Tablet line,Vitamin tablets x 60,Downtime,66,0,סט-אפ קו,Changeover
+2025-09-12,Tablet line,Pain relief tablets 500 mg x 20,Downtime,13,0,foreign body check,Quality hold
+2025-12-04,Tablet line,Pain relief tablets 500 mg x 20,Downtime,38,0,אין חומר - מחסן,Waiting for material
+2025-05-26,Tablet line,Pain relief tablets 500 mg x 20,Downtime,18,0,CIP after Pain relief tablets 500 mg x 20,Changeover
+2025-03-30,Tablet line,Vitamin tablets x 60,Downtime,13,0,pallet late,Waiting for material
+2025-09-18,Tablet line,Pain relief tablets 500 mg x 20,Downtime,25,0,setup Allergy tablets 10 mg x 30,Changeover
+2025-02-06,Tablet line,Allergy tablets 10 mg x 30,Downtime,27,0,ממתינים לחומר גלם,Waiting for material
+2025-02-27,Tablet line,Vitamin tablets x 60,Downtime,57,0,pallet late,Waiting for material
+2025-12-18,Tablet line,Vitamin tablets x 60,Downtime,42,0,no film rolls,Waiting for material
+2025-09-16,Tablet line,Allergy tablets 10 mg x 30,Downtime,40,0,אין חומר - מחסן,Waiting for material
+2025-06-25,Tablet line,Allergy tablets 10 mg x 30,Downtime,20,0,setup Allergy tablets 10 mg x 30,Changeover
+2025-12-07,Tablet line,Allergy tablets 10 mg x 30,Downtime,22,0,changeover to new SKU,Changeover
+2025-12-07,Tablet line,Pain relief tablets 500 mg x 20,Downtime,24,0,foreign body check,Quality hold
+2025-01-12,Tablet line,Vitamin tablets x 60,Downtime,22,0,חסר אריזות,Waiting for material
+2025-02-28,Tablet line,Pain relief tablets 500 mg x 20,Downtime,119,0,חסר אריזות,Waiting for material
+2025-01-27,Tablet line,Vitamin tablets x 60,Downtime,31,0,החלפת מוצר,Changeover
+2025-06-23,Tablet line,Allergy tablets 10 mg x 30,Downtime,43,0,tool change,Changeover
+2025-12-02,Tablet line,Vitamin tablets x 60,Downtime,27,0,קרע ברצועה,Breakdown
+2025-12-26,Tablet line,Pain relief tablets 500 mg x 20,Downtime,43,0,clening between products,Changeover
+2025-05-12,Tablet line,Pain relief tablets 500 mg x 20,Downtime,22,0,pallet late,Waiting for material
+2025-02-28,Tablet line,Pain relief tablets 500 mg x 20,Downtime,16,0,ממתינים לחומר גלם,Waiting for material
+2025-04-17,Tablet line,Allergy tablets 10 mg x 30,Downtime,21,0,waiting forklift,Waiting for material
+2025-01-30,Tablet line,Allergy tablets 10 mg x 30,Downtime,47,0,witing for raw mat from warehouse,Waiting for material
+2025-04-07,Tablet line,Vitamin tablets x 60,Downtime,23,0,TOOL CHANGE,Changeover
+2025-07-30,Tablet line,Pain relief tablets 500 mg x 20,Downtime,28,0,setup Pain relief tablets 500 mg x 20,Changeover
+2025-08-31,Tablet line,Pain relief tablets 500 mg x 20,Downtime,6,0,QC hold - sample,Quality hold
+2025-12-26,Tablet line,Vitamin tablets x 60,Downtime,16,0,pallet late,Waiting for material
+2025-03-20,Tablet line,Pain relief tablets 500 mg x 20,Downtime,7,0,material not released by QC,Waiting for material
+2025-06-29,Tablet line,Vitamin tablets x 60,Downtime,70,0,material not released by QC,Waiting for material
+2025-07-27,Tablet line,Vitamin tablets x 60,Downtime,22,0,no cartons,Waiting for material
+2025-08-27,Tablet line,Allergy tablets 10 mg x 30,Downtime,30,0,no film rolls,Waiting for material
+2025-04-21,Tablet line,Allergy tablets 10 mg x 30,Downtime,20,0,pallet late,Waiting for material
+2025-10-12,Tablet line,Vitamin tablets x 60,Downtime,47,0,אין חומר - מחסן,Waiting for material
+2025-06-19,Tablet line,Vitamin tablets x 60,Downtime,27,0,material not released by QC,Waiting for material
+2025-05-08,Tablet line,Allergy tablets 10 mg x 30,Downtime,18,0,WAITING FORKLIFT,Waiting for material
+2025-05-06,Tablet line,Pain relief tablets 500 mg x 20,Downtime,28,0,setup Vitamin tablets x 60,Changeover
+2025-11-13,Tablet line,Vitamin tablets x 60,Downtime,32,0,material not released by QC,Waiting for material
+2025-07-28,Tablet line,Vitamin tablets x 60,Downtime,12,0,mterial not released by QC,Waiting for material
+2025-02-11,Tablet line,Allergy tablets 10 mg x 30,Downtime,18,0,ממתינים לחומר גלם,Waiting for material
+2025-06-26,Tablet line,Allergy tablets 10 mg x 30,Downtime,31,0,אין חומר - מחסן,Waiting for material
+2025-12-30,Tablet line,Pain relief tablets 500 mg x 20,Downtime,23,0,mterial not released by QC,Waiting for material
+2025-01-16,Tablet line,Vitamin tablets x 60,Downtime,25,0,חסר אריזות,Waiting for material
+2025-05-27,Tablet line,Vitamin tablets x 60,Downtime,35,0,ממתינים לחומר גלם,Waiting for material
+2025-06-13,Tablet line,Allergy tablets 10 mg x 30,Downtime,34,0,short staff,No operator
+2025-09-23,Tablet line,Vitamin tablets x 60,Downtime,15,0,waiting forklift,Waiting for material
+2025-01-24,Tablet line,Pain relief tablets 500 mg x 20,Downtime,21,0,jam at infeed,Breakdown
+2025-08-21,Tablet line,Allergy tablets 10 mg x 30,Downtime,86,0,ניקוי בין מוצרים,Changeover
+2025-04-20,Tablet line,Pain relief tablets 500 mg x 20,Downtime,45,0,filter change,Planned maintenance
+2025-08-08,Tablet line,Allergy tablets 10 mg x 30,Downtime,26,0,tool change,Changeover
+2025-05-29,Tablet line,Pain relief tablets 500 mg x 20,Downtime,48,0,filter change,Planned maintenance
+2025-12-26,Tablet line,Vitamin tablets x 60,Downtime,29,0,עצירה בדיקת איכות,Quality hold
+2025-01-03,Tablet line,Pain relief tablets 500 mg x 20,Downtime,35,0,חסר אריזות,Waiting for material
+2025-07-28,Tablet line,Pain relief tablets 500 mg x 20,Downtime,71,0,planned maintenance,Planned maintenance
+2025-01-30,Tablet line,Allergy tablets 10 mg x 30,Downtime,17,0,waiting forklift,Waiting for material
+2025-04-13,Tablet line,Pain relief tablets 500 mg x 20,Downtime,108,0,changeover to new SKU,Changeover
+2025-09-30,Tablet line,Allergy tablets 10 mg x 30,Downtime,54,0,ממתינים לחומר גלם,Waiting for material
+2025-12-11,Tablet line,Allergy tablets 10 mg x 30,Downtime,7,0,no cartons,Waiting for material
+2025-09-04,Tablet line,Allergy tablets 10 mg x 30,Downtime,33,0,סט-אפ קו,Changeover
+2025-06-02,Tablet line,Vitamin tablets x 60,Downtime,13,0,אין חומר - מחסן,Waiting for material
+2025-04-16,Tablet line,Vitamin tablets x 60,Downtime,75,0,pallet late,Waiting for material
+2025-04-27,Tablet line,Pain relief tablets 500 mg x 20,Downtime,76,0,no film rolls,Waiting for material
+2025-08-24,Tablet line,Pain relief tablets 500 mg x 20,Downtime,16,0,אין חומר - מחסן,Waiting for material
+2025-12-16,Tablet line,Vitamin tablets x 60,Downtime,21,0,mterial not released by QC,Waiting for material
+2025-02-14,Tablet line,Pain relief tablets 500 mg x 20,Downtime,12,0,ממתינים לחומר גלם,Waiting for material
+2025-10-21,Tablet line,Pain relief tablets 500 mg x 20,Downtime,39,0,קרע ברצועה,Breakdown
+2025-08-15,Tablet line,Pain relief tablets 500 mg x 20,Downtime,71,0,תחזוקה מתוכננת,Planned maintenance
+2025-06-12,Tablet line,Allergy tablets 10 mg x 30,Downtime,12,0,חסר אריזות,Waiting for material
+2025-02-21,Tablet line,Allergy tablets 10 mg x 30,Downtime,32,0,waiting forklift,Waiting for material
+2025-10-20,Tablet line,Vitamin tablets x 60,Downtime,13,0,ממתינים לחומר גלם,Waiting for material
+2025-07-29,Tablet line,Pain relief tablets 500 mg x 20,Downtime,11,0,mterial not released by QC,Waiting for material
+2025-05-30,Tablet line,Pain relief tablets 500 mg x 20,Downtime,17,0,no cartons,Waiting for material
+2025-03-28,Tablet line,Pain relief tablets 500 mg x 20,Downtime,56,0,waiting forklift,Waiting for material
+2025-09-10,Tablet line,Pain relief tablets 500 mg x 20,Downtime,17,0,pallet late,Waiting for material
+2025-12-14,Tablet line,Pain relief tablets 500 mg x 20,Downtime,48,0,אין חומר - מחסן,Waiting for material
+2025-01-14,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,114,monthly scrap record,
+2025-02-20,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,98,monthly scrap record,
+2025-03-14,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,131,monthly scrap record,
+2025-04-07,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,117,monthly scrap record,
+2025-05-07,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,167,monthly scrap record,
+2025-06-11,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,166,monthly scrap record,
+2025-07-08,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,116,monthly scrap record,
+2025-08-27,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,122,monthly scrap record,
+2025-09-15,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,135,monthly scrap record,
+2025-10-18,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,132,monthly scrap record,
+2025-11-22,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,106,monthly scrap record,
+2025-12-17,Tablet line,Pain relief tablets 500 mg x 20,Scrap,0,125,monthly scrap record,
+2025-01-06,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,2,monthly scrap record,
+2025-02-20,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,3,monthly scrap record,
+2025-03-16,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,2,monthly scrap record,
+2025-04-08,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,2,monthly scrap record,
+2025-05-25,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,3,monthly scrap record,
+2025-06-07,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,2,monthly scrap record,
+2025-07-14,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,2,monthly scrap record,
+2025-08-25,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,9,monthly scrap record,
+2025-09-20,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,6,monthly scrap record,
+2025-10-14,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,2,monthly scrap record,
+2025-11-13,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,2,monthly scrap record,
+2025-12-04,Tablet line,Allergy tablets 10 mg x 30,Scrap,0,3,monthly scrap record,
+2025-01-26,Tablet line,Vitamin tablets x 60,Scrap,0,234,monthly scrap record,
+2025-02-02,Tablet line,Vitamin tablets x 60,Scrap,0,181,monthly scrap record,
+2025-03-10,Tablet line,Vitamin tablets x 60,Scrap,0,188,monthly scrap record,
+2025-04-24,Tablet line,Vitamin tablets x 60,Scrap,0,185,monthly scrap record,
+2025-05-14,Tablet line,Vitamin tablets x 60,Scrap,0,214,monthly scrap record,
+2025-06-18,Tablet line,Vitamin tablets x 60,Scrap,0,241,monthly scrap record,
+2025-07-06,Tablet line,Vitamin tablets x 60,Scrap,0,249,monthly scrap record,
+2025-08-25,Tablet line,Vitamin tablets x 60,Scrap,0,314,monthly scrap record,
+2025-09-04,Tablet line,Vitamin tablets x 60,Scrap,0,194,monthly scrap record,
+2025-10-15,Tablet line,Vitamin tablets x 60,Scrap,0,220,monthly scrap record,
+2025-11-24,Tablet line,Vitamin tablets x 60,Scrap,0,264,monthly scrap record,
+2025-12-18,Tablet line,Vitamin tablets x 60,Scrap,0,239,monthly scrap record,
+2025-06-23,Liquids line,Paediatric drops 20 ml,Downtime,29,0,משקל לא תקין,Quality hold
+2025-10-24,Liquids line,Cough syrup 120 ml,Downtime,20,0,תקלה חשמלית,Breakdown
+2025-02-19,Liquids line,Paediatric drops 20 ml,Downtime,10,0,תקלה חשמלית,Breakdown
+2025-12-21,Liquids line,Paediatric drops 20 ml,Downtime,51,0,כיול,Planned maintenance
+2025-07-20,Liquids line,Paediatric drops 20 ml,Downtime,9,0,ניקוי בין מוצרים,Changeover
+2025-12-19,Liquids line,Paediatric drops 20 ml,Downtime,25,0,אין חומר - מחסן,Waiting for material
+2025-08-25,Liquids line,Paediatric drops 20 ml,Downtime,56,0,תחזוקה מתוכננת,Planned maintenance
+2025-09-02,Liquids line,Cough syrup 120 ml,Downtime,33,0,CIP after Paediatric drops 20 ml,Changeover
+2025-07-03,Liquids line,Cough syrup 120 ml,Downtime,22,0,חסר אריזות,Waiting for material
+2025-06-15,Liquids line,Paediatric drops 20 ml,Downtime,31,0,החלפת תבנית,Changeover
+2025-05-16,Liquids line,Paediatric drops 20 ml,Downtime,4,0,מחסור בכוח אדם,No operator
+2025-10-29,Liquids line,Paediatric drops 20 ml,Downtime,22,0,WAITING FORKLIFT,Waiting for material
+2025-08-10,Liquids line,Cough syrup 120 ml,Downtime,30,0,jam at infeed,Breakdown
+2025-07-31,Liquids line,Cough syrup 120 ml,Downtime,23,0,תקלה חשמלית,Breakdown
+2025-03-30,Liquids line,Paediatric drops 20 ml,Downtime,19,0,chngeover to new SKU,Changeover
+2025-08-15,Liquids line,Cough syrup 120 ml,Downtime,62,0,תקלה במנוע,Breakdown
+2025-07-04,Liquids line,Paediatric drops 20 ml,Downtime,67,0,"sensor fault, waiting technician",Breakdown
+2025-05-22,Liquids line,Cough syrup 120 ml,Downtime,34,0,חריגה בטמפרטורה,Quality hold
+2025-11-27,Liquids line,Paediatric drops 20 ml,Downtime,13,0,"sensor fault, waiting technician",Breakdown
+2025-01-12,Liquids line,Paediatric drops 20 ml,Downtime,47,0,חריגה בטמפרטורה,Quality hold
+2025-08-31,Liquids line,Cough syrup 120 ml,Downtime,53,0,pump down,Breakdown
+2025-07-16,Liquids line,Paediatric drops 20 ml,Downtime,9,0,PLC error,Breakdown
+2025-10-29,Liquids line,Cough syrup 120 ml,Downtime,41,0,cleaning between products,Changeover
+2025-08-01,Liquids line,Cough syrup 120 ml,Downtime,44,0,lbel mismatch,Quality hold
+2025-07-18,Liquids line,Cough syrup 120 ml,Downtime,32,0,changeover to new SKU,Changeover
+2025-10-05,Liquids line,Paediatric drops 20 ml,Downtime,27,0,chngeover to new SKU,Changeover
+2025-03-27,Liquids line,Paediatric drops 20 ml,Downtime,39,0,אין חומר - מחסן,Waiting for material
+2025-11-30,Liquids line,Cough syrup 120 ml,Downtime,26,0,setup Paediatric drops 20 ml,Changeover
+2025-03-21,Liquids line,Paediatric drops 20 ml,Downtime,64,0,חסר אריזות,Waiting for material
+2025-04-27,Liquids line,Paediatric drops 20 ml,Downtime,9,0,pallet late,Waiting for material
+2025-11-06,Liquids line,Cough syrup 120 ml,Downtime,29,0,ממתינים לחומר גלם,Waiting for material
+2025-01-17,Liquids line,Cough syrup 120 ml,Downtime,16,0,no cartons,Waiting for material
+2025-09-04,Liquids line,Cough syrup 120 ml,Downtime,53,0,lubrication stop,Planned maintenance
+2025-05-14,Liquids line,Cough syrup 120 ml,Downtime,33,0,brek overlap,No operator
+2025-08-26,Liquids line,Cough syrup 120 ml,Downtime,73,0,תחזוקה מתוכננת,Planned maintenance
+2025-10-08,Liquids line,Paediatric drops 20 ml,Downtime,27,0,קרע ברצועה,Breakdown
+2025-03-12,Liquids line,Cough syrup 120 ml,Downtime,21,0,קרע ברצועה,Breakdown
+2025-05-06,Liquids line,Paediatric drops 20 ml,Downtime,22,0,MOTOR FAILURE CONVEYOR 2,Breakdown
+2025-07-03,Liquids line,Paediatric drops 20 ml,Downtime,12,0,lbel mismatch,Quality hold
+2025-03-24,Liquids line,Cough syrup 120 ml,Downtime,69,0,changeover to new SKU,Changeover
+2025-08-03,Liquids line,Cough syrup 120 ml,Downtime,30,0,cleaning between products,Changeover
+2025-02-07,Liquids line,Paediatric drops 20 ml,Downtime,46,0,כיול,Planned maintenance
+2025-08-10,Liquids line,Paediatric drops 20 ml,Downtime,28,0,OUT OF SPEC WEIGHT,Quality hold
+2025-02-07,Liquids line,Cough syrup 120 ml,Downtime,50,0,brek overlap,No operator
+2025-02-16,Liquids line,Cough syrup 120 ml,Downtime,17,0,changeover to new SKU,Changeover
+2025-04-01,Liquids line,Paediatric drops 20 ml,Downtime,9,0,ממתינים לחומר גלם,Waiting for material
+2025-09-12,Liquids line,Paediatric drops 20 ml,Downtime,20,0,out of spec weight,Quality hold
+2025-03-04,Liquids line,Cough syrup 120 ml,Downtime,26,0,tool change,Changeover
+2025-01-10,Liquids line,Paediatric drops 20 ml,Downtime,38,0,re-inspection,Quality hold
+2025-05-28,Liquids line,Cough syrup 120 ml,Downtime,183,0,no film rolls,Waiting for material
+2025-01-20,Liquids line,Cough syrup 120 ml,Downtime,79,0,planned maintenance,Planned maintenance
+2025-05-25,Liquids line,Paediatric drops 20 ml,Downtime,46,0,החלפת תבנית,Changeover
+2025-07-17,Liquids line,Cough syrup 120 ml,Downtime,20,0,belt torn,Breakdown
+2025-05-30,Liquids line,Cough syrup 120 ml,Downtime,85,0,PM weekly,Planned maintenance
+2025-02-04,Liquids line,Paediatric drops 20 ml,Downtime,22,0,waiting forklift,Waiting for material
+2025-01-05,Liquids line,Paediatric drops 20 ml,Downtime,22,0,החלפת מוצר,Changeover
+2025-02-12,Liquids line,Cough syrup 120 ml,Downtime,79,0,תחזוקה מתוכננת,Planned maintenance
+2025-08-24,Liquids line,Paediatric drops 20 ml,Downtime,28,0,PLC error,Breakdown
+2025-02-20,Liquids line,Cough syrup 120 ml,Downtime,61,0,tool change,Changeover
+2025-01-26,Liquids line,Cough syrup 120 ml,Downtime,60,0,witing for raw mat from warehouse,Waiting for material
+2025-03-21,Liquids line,Paediatric drops 20 ml,Downtime,31,0,חסר אריזות,Waiting for material
+2025-04-04,Liquids line,Cough syrup 120 ml,Downtime,14,0,CIP after Cough syrup 120 ml,Changeover
+2025-06-11,Liquids line,Paediatric drops 20 ml,Downtime,17,0,אין חומר - מחסן,Waiting for material
+2025-05-27,Liquids line,Paediatric drops 20 ml,Downtime,52,0,משקל לא תקין,Quality hold
+2025-09-10,Liquids line,Paediatric drops 20 ml,Downtime,12,0,changeover to new SKU,Changeover
+2025-03-02,Liquids line,Cough syrup 120 ml,Downtime,16,0,belt torn,Breakdown
+2025-12-18,Liquids line,Paediatric drops 20 ml,Downtime,22,0,תקלה חשמלית,Breakdown
+2025-08-21,Liquids line,Paediatric drops 20 ml,Downtime,42,0,material not released by QC,Waiting for material
+2025-09-26,Liquids line,Paediatric drops 20 ml,Downtime,53,0,תחזוקה מתוכננת,Planned maintenance
+2025-04-27,Liquids line,Paediatric drops 20 ml,Downtime,39,0,foreign body check,Quality hold
+2025-10-10,Liquids line,Cough syrup 120 ml,Downtime,67,0,lubriction stop,Planned maintenance
+2025-03-21,Liquids line,Paediatric drops 20 ml,Downtime,17,0,CIP after Paediatric drops 20 ml,Changeover
+2025-07-17,Liquids line,Paediatric drops 20 ml,Downtime,32,0,pallet late,Waiting for material
+2025-03-16,Liquids line,Paediatric drops 20 ml,Downtime,26,0,tool change,Changeover
+2025-07-16,Liquids line,Cough syrup 120 ml,Downtime,21,0,formt change,Changeover
+2025-01-29,Liquids line,Cough syrup 120 ml,Downtime,40,0,changeover to new SKU,Changeover
+2025-02-13,Liquids line,Paediatric drops 20 ml,Downtime,40,0,pump down,Breakdown
+2025-12-15,Liquids line,Cough syrup 120 ml,Downtime,20,0,QC hold - sample,Quality hold
+2025-01-05,Liquids line,Cough syrup 120 ml,Downtime,16,0,waiting for raw mat from warehouse,Waiting for material
+2025-05-14,Liquids line,Cough syrup 120 ml,Downtime,18,0,changeover to new SKU,Changeover
+2025-04-30,Liquids line,Paediatric drops 20 ml,Downtime,40,0,belt torn,Breakdown
+2025-03-16,Liquids line,Cough syrup 120 ml,Downtime,27,0,format change,Changeover
+2025-05-14,Liquids line,Cough syrup 120 ml,Downtime,76,0,cleaning between products,Changeover
+2025-05-23,Liquids line,Paediatric drops 20 ml,Downtime,21,0,re-inspection,Quality hold
+2025-06-08,Liquids line,Paediatric drops 20 ml,Downtime,15,0,no cartons,Waiting for material
+2025-08-20,Liquids line,Cough syrup 120 ml,Downtime,40,0,bearing noise - stopped,Breakdown
+2025-12-28,Liquids line,Paediatric drops 20 ml,Downtime,40,0,tool change,Changeover
+2025-10-27,Liquids line,Paediatric drops 20 ml,Downtime,22,0,operator sick,No operator
+2025-09-04,Liquids line,Paediatric drops 20 ml,Downtime,25,0,PALLET LATE,Waiting for material
+2025-08-03,Liquids line,Cough syrup 120 ml,Downtime,39,0,ממתינים לחומר גלם,Waiting for material
+2025-06-22,Liquids line,Paediatric drops 20 ml,Downtime,60,0,סט-אפ קו,Changeover
+2025-05-05,Liquids line,Paediatric drops 20 ml,Downtime,41,0,pallet late,Waiting for material
+2025-07-21,Liquids line,Cough syrup 120 ml,Downtime,92,0,CIP fter Cough syrup 120 ml,Changeover
+2025-12-12,Liquids line,Paediatric drops 20 ml,Downtime,30,0,תקלה חשמלית,Breakdown
+2025-05-04,Liquids line,Paediatric drops 20 ml,Downtime,14,0,operator sick,No operator
+2025-06-24,Liquids line,Cough syrup 120 ml,Downtime,26,0,ניקוי בין מוצרים,Changeover
+2025-08-21,Liquids line,Paediatric drops 20 ml,Downtime,35,0,WAITING FOR RAW MAT FROM WAREHOUSE,Waiting for material
+2025-05-26,Liquids line,Paediatric drops 20 ml,Downtime,31,0,mterial not released by QC,Waiting for material
+2025-01-14,Liquids line,Paediatric drops 20 ml,Downtime,49,0,QC hold - sample,Quality hold
+2025-11-10,Liquids line,Paediatric drops 20 ml,Downtime,14,0,label mismatch,Quality hold
+2025-06-11,Liquids line,Cough syrup 120 ml,Downtime,55,0,belt torn,Breakdown
+2025-08-17,Liquids line,Paediatric drops 20 ml,Downtime,44,0,מחסור בכוח אדם,No operator
+2025-07-09,Liquids line,Cough syrup 120 ml,Downtime,46,0,"sensor fault, waiting technician",Breakdown
+2025-06-01,Liquids line,Cough syrup 120 ml,Downtime,14,0,CIP after Cough syrup 120 ml,Changeover
+2025-02-26,Liquids line,Paediatric drops 20 ml,Downtime,65,0,תחזוקה מתוכננת,Planned maintenance
+2025-09-14,Liquids line,Paediatric drops 20 ml,Downtime,29,0,עצירה בדיקת איכות,Quality hold
+2025-08-03,Liquids line,Paediatric drops 20 ml,Downtime,48,0,CIP after Cough syrup 120 ml,Changeover
+2025-09-28,Liquids line,Cough syrup 120 ml,Downtime,38,0,waiting for raw mat from warehouse,Waiting for material
+2025-01-27,Liquids line,Paediatric drops 20 ml,Downtime,33,0,החלפת תבנית,Changeover
+2025-01-12,Liquids line,Paediatric drops 20 ml,Downtime,20,0,foreign body check,Quality hold
+2025-11-28,Liquids line,Cough syrup 120 ml,Downtime,89,0,PM weekly,Planned maintenance
+2025-09-17,Liquids line,Cough syrup 120 ml,Downtime,38,0,changeover to new SKU,Changeover
+2025-11-09,Liquids line,Cough syrup 120 ml,Downtime,105,0,אין חומר - מחסן,Waiting for material
+2025-12-04,Liquids line,Paediatric drops 20 ml,Downtime,110,0,סט-אפ קו,Changeover
+2025-01-03,Liquids line,Cough syrup 120 ml,Downtime,41,0,setup Pediatric drops 20 ml,Changeover
+2025-04-07,Liquids line,Paediatric drops 20 ml,Downtime,85,0,ניקוי בין מוצרים,Changeover
+2025-03-14,Liquids line,Cough syrup 120 ml,Downtime,89,0,PM weekly,Planned maintenance
+2025-01-27,Liquids line,Paediatric drops 20 ml,Downtime,25,0,החלפת מוצר,Changeover
+2025-12-24,Liquids line,Cough syrup 120 ml,Downtime,28,0,short staff,No operator
+2025-10-12,Liquids line,Paediatric drops 20 ml,Downtime,65,0,cleaning between products,Changeover
+2025-06-22,Liquids line,Paediatric drops 20 ml,Downtime,23,0,החלפת תבנית,Changeover
+2025-10-08,Liquids line,Paediatric drops 20 ml,Downtime,60,0,pallet late,Waiting for material
+2025-04-03,Liquids line,Cough syrup 120 ml,Downtime,13,0,סט-אפ קו,Changeover
+2025-07-15,Liquids line,Cough syrup 120 ml,Downtime,14,0,tool change,Changeover
+2025-12-04,Liquids line,Paediatric drops 20 ml,Downtime,42,0,format change,Changeover
+2025-09-18,Liquids line,Paediatric drops 20 ml,Downtime,66,0,filter change,Planned maintenance
+2025-09-19,Liquids line,Paediatric drops 20 ml,Downtime,86,0,טיפול מונע,Planned maintenance
+2025-05-07,Liquids line,Paediatric drops 20 ml,Downtime,33,0,NO CARTONS,Waiting for material
+2025-12-03,Liquids line,Cough syrup 120 ml,Downtime,17,0,משקל לא תקין,Quality hold
+2025-06-20,Liquids line,Paediatric drops 20 ml,Downtime,11,0,סט-אפ קו,Changeover
+2025-05-18,Liquids line,Paediatric drops 20 ml,Downtime,20,0,החלפת תבנית,Changeover
+2025-06-02,Liquids line,Cough syrup 120 ml,Downtime,45,0,changeover to new SKU,Changeover
+2025-01-29,Liquids line,Cough syrup 120 ml,Downtime,50,0,no film rolls,Waiting for material
+2025-01-02,Liquids line,Cough syrup 120 ml,Downtime,33,0,short staff,No operator
+2025-11-19,Liquids line,Paediatric drops 20 ml,Downtime,13,0,החלפת מוצר,Changeover
+2025-07-04,Liquids line,Cough syrup 120 ml,Downtime,11,0,CIP fter Cough syrup 120 ml,Changeover
+2025-10-07,Liquids line,Paediatric drops 20 ml,Downtime,52,0,החלפת תבנית,Changeover
+2025-10-06,Liquids line,Cough syrup 120 ml,Downtime,29,0,"sensor fault, waiting technician",Breakdown
+2025-05-12,Liquids line,Cough syrup 120 ml,Downtime,26,0,belt torn,Breakdown
+2025-06-29,Liquids line,Cough syrup 120 ml,Downtime,18,0,החלפת מוצר,Changeover
+2025-04-11,Liquids line,Paediatric drops 20 ml,Downtime,30,0,CIP fter Paediatric drops 20 ml,Changeover
+2025-11-25,Liquids line,Cough syrup 120 ml,Downtime,28,0,foreign body check,Quality hold
+2025-08-01,Liquids line,Paediatric drops 20 ml,Downtime,66,0,lubriction stop,Planned maintenance
+2025-03-10,Liquids line,Cough syrup 120 ml,Downtime,35,0,operator sick,No operator
+2025-06-09,Liquids line,Cough syrup 120 ml,Downtime,45,0,תחזוקה מתוכננת,Planned maintenance
+2025-04-20,Liquids line,Paediatric drops 20 ml,Downtime,11,0,ניקוי בין מוצרים,Changeover
+2025-08-17,Liquids line,Cough syrup 120 ml,Downtime,34,0,changeover to new SKU,Changeover
+2025-01-23,Liquids line,Cough syrup 120 ml,Downtime,21,0,תקלה במנוע,Breakdown
+2025-07-14,Liquids line,Cough syrup 120 ml,Downtime,44,0,setup Cough syrup 120 ml,Changeover
+2025-06-03,Liquids line,Paediatric drops 20 ml,Downtime,28,0,witing for raw mat from warehouse,Waiting for material
+2025-04-16,Liquids line,Paediatric drops 20 ml,Downtime,14,0,jam at infeed,Breakdown
+2025-04-11,Liquids line,Paediatric drops 20 ml,Downtime,55,0,filter chnge,Planned maintenance
+2025-10-12,Liquids line,Paediatric drops 20 ml,Downtime,64,0,no cartons,Waiting for material
+2025-12-15,Liquids line,Paediatric drops 20 ml,Downtime,41,0,סט-אפ קו,Changeover
+2025-12-12,Liquids line,Cough syrup 120 ml,Downtime,25,0,ניקוי בין מוצרים,Changeover
+2025-03-02,Liquids line,Paediatric drops 20 ml,Downtime,13,0,clening between products,Changeover
+2025-09-01,Liquids line,Cough syrup 120 ml,Downtime,21,0,תקלה חשמלית,Breakdown
+2025-04-29,Liquids line,Cough syrup 120 ml,Downtime,46,0,formt change,Changeover
+2025-07-31,Liquids line,Paediatric drops 20 ml,Downtime,24,0,motor failure conveyor 2,Breakdown
+2025-06-15,Liquids line,Paediatric drops 20 ml,Downtime,24,0,setup Cough syrup 120 ml,Changeover
+2025-01-10,Liquids line,Cough syrup 120 ml,Scrap,0,499,monthly scrap record,
+2025-02-20,Liquids line,Cough syrup 120 ml,Scrap,0,429,monthly scrap record,
+2025-03-05,Liquids line,Cough syrup 120 ml,Scrap,0,323,monthly scrap record,
+2025-04-23,Liquids line,Cough syrup 120 ml,Scrap,0,347,monthly scrap record,
+2025-05-07,Liquids line,Cough syrup 120 ml,Scrap,0,357,monthly scrap record,
+2025-06-14,Liquids line,Cough syrup 120 ml,Scrap,0,333,monthly scrap record,
+2025-07-02,Liquids line,Cough syrup 120 ml,Scrap,0,346,monthly scrap record,
+2025-08-02,Liquids line,Cough syrup 120 ml,Scrap,0,403,monthly scrap record,
+2025-09-08,Liquids line,Cough syrup 120 ml,Scrap,0,396,monthly scrap record,
+2025-10-19,Liquids line,Cough syrup 120 ml,Scrap,0,272,monthly scrap record,
+2025-11-25,Liquids line,Cough syrup 120 ml,Scrap,0,290,monthly scrap record,
+2025-12-19,Liquids line,Cough syrup 120 ml,Scrap,0,320,monthly scrap record,
+2025-01-20,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-02-04,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-03-10,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-04-15,Liquids line,Paediatric drops 20 ml,Scrap,0,1,monthly scrap record,
+2025-05-24,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-06-15,Liquids line,Paediatric drops 20 ml,Scrap,0,1,monthly scrap record,
+2025-07-25,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-08-19,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-09-25,Liquids line,Paediatric drops 20 ml,Scrap,0,1,monthly scrap record,
+2025-10-09,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-11-21,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-12-26,Liquids line,Paediatric drops 20 ml,Scrap,0,2,monthly scrap record,
+2025-08-08,Creams line,Antiseptic cream 30 g,Downtime,14,0,תקלה חשמלית,Breakdown
+2025-05-23,Creams line,Antiseptic cream 30 g,Downtime,42,0,החלפת תבנית,Changeover
+2025-07-24,Creams line,Antiseptic cream 30 g,Downtime,71,0,PM weekly,Planned maintenance
+2025-05-22,Creams line,Moisturiser medical 100 g,Downtime,28,0,תקלה חשמלית,Breakdown
+2025-06-12,Creams line,Antiseptic cream 30 g,Downtime,41,0,משקל לא תקין,Quality hold
+2025-09-29,Creams line,Sterile ointment 15 g,Downtime,88,0,planned maintenance,Planned maintenance
+2025-01-31,Creams line,Moisturiser medical 100 g,Downtime,48,0,PLC error,Breakdown
+2025-01-19,Creams line,Antiseptic cream 30 g,Downtime,81,0,CIP after Antiseptic cream 30 g,Changeover
+2025-02-27,Creams line,Moisturiser medical 100 g,Downtime,56,0,lubriction stop,Planned maintenance
+2025-08-08,Creams line,Antiseptic cream 30 g,Downtime,28,0,belt torn,Breakdown
+2025-09-05,Creams line,Antiseptic cream 30 g,Downtime,22,0,מחסור בכוח אדם,No operator
+2025-10-08,Creams line,Moisturiser medical 100 g,Downtime,30,0,belt torn,Breakdown
+2025-11-26,Creams line,Antiseptic cream 30 g,Downtime,72,0,calibration,Planned maintenance
+2025-12-18,Creams line,Moisturiser medical 100 g,Downtime,18,0,החלפת תבנית,Changeover
+2025-04-16,Creams line,Sterile ointment 15 g,Downtime,21,0,no cartons,Waiting for material
+2025-10-23,Creams line,Moisturiser medical 100 g,Downtime,12,0,תקלה חשמלית,Breakdown
+2025-07-31,Creams line,Antiseptic cream 30 g,Downtime,30,0,החלפת תבנית,Changeover
+2025-02-06,Creams line,Moisturiser medical 100 g,Downtime,18,0,setup Moisturiser medical 100 g,Changeover
+2025-10-07,Creams line,Moisturiser medical 100 g,Downtime,16,0,CIP after Sterile ointment 15 g,Changeover
+2025-03-07,Creams line,Sterile ointment 15 g,Downtime,29,0,changeover to new SKU,Changeover
+2025-04-30,Creams line,Antiseptic cream 30 g,Downtime,83,0,מחסור בכוח אדם,No operator
+2025-03-09,Creams line,Sterile ointment 15 g,Downtime,15,0,אין חומר - מחסן,Waiting for material
+2025-07-28,Creams line,Moisturiser medical 100 g,Downtime,53,0,tool change,Changeover
+2025-05-22,Creams line,Antiseptic cream 30 g,Downtime,26,0,CIP AFTER STERILE OINTMENT 15 G,Changeover
+2025-05-19,Creams line,Antiseptic cream 30 g,Downtime,19,0,PLC error,Breakdown
+2025-05-19,Creams line,Moisturiser medical 100 g,Downtime,62,0,calibration,Planned maintenance
+2025-06-02,Creams line,Moisturiser medical 100 g,Downtime,14,0,waiting forklift,Waiting for material
+2025-12-03,Creams line,Moisturiser medical 100 g,Downtime,22,0,קרע ברצועה,Breakdown
+2025-08-31,Creams line,Antiseptic cream 30 g,Downtime,34,0,re-inspection,Quality hold
+2025-01-26,Creams line,Antiseptic cream 30 g,Downtime,46,0,operator sick,No operator
+2025-11-20,Creams line,Sterile ointment 15 g,Downtime,101,0,break overlap,No operator
+2025-05-11,Creams line,Antiseptic cream 30 g,Downtime,8,0,ממתינים לחומר גלם,Waiting for material
+2025-01-31,Creams line,Moisturiser medical 100 g,Downtime,56,0,lubriction stop,Planned maintenance
+2025-11-04,Creams line,Antiseptic cream 30 g,Downtime,24,0,סט-אפ קו,Changeover
+2025-03-13,Creams line,Moisturiser medical 100 g,Downtime,29,0,"sensor fault, waiting technician",Breakdown
+2025-10-31,Creams line,Sterile ointment 15 g,Downtime,28,0,ניקוי בין מוצרים,Changeover
+2025-06-10,Creams line,Antiseptic cream 30 g,Downtime,13,0,label mismatch,Quality hold
+2025-11-04,Creams line,Moisturiser medical 100 g,Downtime,48,0,waiting forklift,Waiting for material
+2025-10-02,Creams line,Moisturiser medical 100 g,Downtime,21,0,changeover to new SKU,Changeover
+2025-03-24,Creams line,Sterile ointment 15 g,Downtime,10,0,ניקוי בין מוצרים,Changeover
+2025-11-18,Creams line,Sterile ointment 15 g,Downtime,71,0,planned maintenance,Planned maintenance
+2025-01-31,Creams line,Sterile ointment 15 g,Downtime,40,0,operator sick,No operator
+2025-09-12,Creams line,Antiseptic cream 30 g,Downtime,19,0,עצירה בדיקת איכות,Quality hold
+2025-08-31,Creams line,Moisturiser medical 100 g,Downtime,54,0,lubrication stop,Planned maintenance
+2025-06-15,Creams line,Sterile ointment 15 g,Downtime,109,0,pallet late,Waiting for material
+2025-10-01,Creams line,Sterile ointment 15 g,Downtime,44,0,QC hold - smple,Quality hold
+2025-11-19,Creams line,Antiseptic cream 30 g,Downtime,25,0,ממתינים לחומר גלם,Waiting for material
+2025-11-11,Creams line,Antiseptic cream 30 g,Downtime,15,0,belt torn,Breakdown
+2025-05-23,Creams line,Sterile ointment 15 g,Downtime,71,0,CALIBRATION,Planned maintenance
+2025-08-15,Creams line,Antiseptic cream 30 g,Downtime,13,0,חסר עובד,No operator
+2025-02-13,Creams line,Sterile ointment 15 g,Downtime,93,0,ממתינים לחומר גלם,Waiting for material
+2025-02-06,Creams line,Antiseptic cream 30 g,Downtime,30,0,אין חומר - מחסן,Waiting for material
+2025-01-30,Creams line,Antiseptic cream 30 g,Downtime,46,0,אין חומר - מחסן,Waiting for material
+2025-07-17,Creams line,Antiseptic cream 30 g,Downtime,54,0,filter change,Planned maintenance
+2025-01-12,Creams line,Sterile ointment 15 g,Downtime,46,0,belt torn,Breakdown
+2025-10-14,Creams line,Antiseptic cream 30 g,Downtime,21,0,"sensor fault, waiting technician",Breakdown
+2025-07-20,Creams line,Moisturiser medical 100 g,Downtime,11,0,label mismatch,Quality hold
+2025-08-14,Creams line,Sterile ointment 15 g,Downtime,43,0,format change,Changeover
+2025-09-17,Creams line,Moisturiser medical 100 g,Downtime,25,0,החלפת תבנית,Changeover
+2025-10-28,Creams line,Sterile ointment 15 g,Downtime,28,0,waiting forklift,Waiting for material
+2025-02-27,Creams line,Antiseptic cream 30 g,Downtime,36,0,metal detector alarm,Quality hold
+2025-12-04,Creams line,Antiseptic cream 30 g,Downtime,15,0,waiting for raw mat from warehouse,Waiting for material
+2025-10-05,Creams line,Sterile ointment 15 g,Downtime,37,0,קרע ברצועה,Breakdown
+2025-12-12,Creams line,Moisturiser medical 100 g,Downtime,89,0,filter chnge,Planned maintenance
+2025-08-17,Creams line,Moisturiser medical 100 g,Downtime,31,0,"sensor fault, waiting technician",Breakdown
+2025-02-13,Creams line,Sterile ointment 15 g,Downtime,25,0,סט-אפ קו,Changeover
+2025-10-06,Creams line,Sterile ointment 15 g,Downtime,14,0,no film rolls,Waiting for material
+2025-02-12,Creams line,Sterile ointment 15 g,Downtime,7,0,format change,Changeover
+2025-07-03,Creams line,Antiseptic cream 30 g,Downtime,60,0,תחזוקה מתוכננת,Planned maintenance
+2025-08-07,Creams line,Moisturiser medical 100 g,Downtime,46,0,setup Sterile ointment 15 g,Changeover
+2025-02-24,Creams line,Moisturiser medical 100 g,Downtime,58,0,טיפול מונע,Planned maintenance
+2025-06-10,Creams line,Sterile ointment 15 g,Downtime,28,0,pallet late,Waiting for material
+2025-08-04,Creams line,Moisturiser medical 100 g,Downtime,23,0,re-inspection,Quality hold
+2025-01-03,Creams line,Sterile ointment 15 g,Downtime,29,0,waiting for raw mat from warehouse,Waiting for material
+2025-09-16,Creams line,Sterile ointment 15 g,Downtime,26,0,חסר אריזות,Waiting for material
+2025-07-11,Creams line,Sterile ointment 15 g,Downtime,44,0,PLC error,Breakdown
+2025-11-28,Creams line,Moisturiser medical 100 g,Downtime,30,0,pump down,Breakdown
+2025-03-02,Creams line,Moisturiser medical 100 g,Downtime,22,0,תקלה במנוע,Breakdown
+2025-09-19,Creams line,Sterile ointment 15 g,Downtime,64,0,טיפול מונע,Planned maintenance
+2025-11-10,Creams line,Sterile ointment 15 g,Downtime,57,0,FILTER CHANGE,Planned maintenance
+2025-08-08,Creams line,Sterile ointment 15 g,Downtime,73,0,LUBRICATION STOP,Planned maintenance
+2025-07-18,Creams line,Moisturiser medical 100 g,Downtime,20,0,metal detector alarm,Quality hold
+2025-08-25,Creams line,Antiseptic cream 30 g,Downtime,90,0,החלפת מוצר,Changeover
+2025-06-30,Creams line,Moisturiser medical 100 g,Downtime,24,0,waiting forklift,Waiting for material
+2025-06-30,Creams line,Antiseptic cream 30 g,Downtime,46,0,cleaning between products,Changeover
+2025-03-28,Creams line,Antiseptic cream 30 g,Downtime,30,0,סט-אפ קו,Changeover
+2025-03-30,Creams line,Sterile ointment 15 g,Downtime,72,0,PM weekly,Planned maintenance
+2025-02-12,Creams line,Moisturiser medical 100 g,Downtime,47,0,קרע ברצועה,Breakdown
+2025-05-30,Creams line,Moisturiser medical 100 g,Downtime,67,0,no cartons,Waiting for material
+2025-06-25,Creams line,Sterile ointment 15 g,Downtime,18,0,NO CARTONS,Waiting for material
+2025-05-27,Creams line,Sterile ointment 15 g,Downtime,20,0,waiting forklift,Waiting for material
+2025-04-28,Creams line,Sterile ointment 15 g,Downtime,43,0,setup Antiseptic cream 30 g,Changeover
+2025-08-27,Creams line,Moisturiser medical 100 g,Downtime,40,0,חסר אריזות,Waiting for material
+2025-08-12,Creams line,Moisturiser medical 100 g,Downtime,10,0,CIP fter Antiseptic cream 30 g,Changeover
+2025-02-25,Creams line,Antiseptic cream 30 g,Downtime,26,0,החלפת מוצר,Changeover
+2025-04-18,Creams line,Sterile ointment 15 g,Downtime,20,0,חסר עובד,No operator
+2025-07-23,Creams line,Antiseptic cream 30 g,Downtime,55,0,planned maintenance,Planned maintenance
+2025-07-21,Creams line,Antiseptic cream 30 g,Downtime,21,0,QC hold - sample,Quality hold
+2025-03-14,Creams line,Sterile ointment 15 g,Downtime,38,0,ממתינים לחומר גלם,Waiting for material
+2025-01-02,Creams line,Sterile ointment 15 g,Downtime,21,0,setup Moisturiser medical 100 g,Changeover
+2025-05-13,Creams line,Antiseptic cream 30 g,Downtime,46,0,lubriction stop,Planned maintenance
+2025-11-07,Creams line,Antiseptic cream 30 g,Downtime,11,0,short staff,No operator
+2025-08-21,Creams line,Sterile ointment 15 g,Downtime,58,0,pallet late,Waiting for material
+2025-04-23,Creams line,Moisturiser medical 100 g,Downtime,22,0,ניקוי בין מוצרים,Changeover
+2025-10-26,Creams line,Sterile ointment 15 g,Downtime,48,0,BEARING NOISE - STOPPED,Breakdown
+2025-12-29,Creams line,Antiseptic cream 30 g,Downtime,18,0,metl detector alarm,Quality hold
+2025-01-24,Creams line,Sterile ointment 15 g,Downtime,19,0,סט-אפ קו,Changeover
+2025-11-03,Creams line,Moisturiser medical 100 g,Downtime,24,0,החלפת תבנית,Changeover
+2025-09-12,Creams line,Sterile ointment 15 g,Downtime,30,0,out of spec weight,Quality hold
+2025-05-04,Creams line,Antiseptic cream 30 g,Downtime,74,0,belt torn,Breakdown
+2025-08-13,Creams line,Sterile ointment 15 g,Downtime,19,0,belt torn,Breakdown
+2025-05-12,Creams line,Moisturiser medical 100 g,Downtime,11,0,no operator shift B,No operator
+2025-10-28,Creams line,Moisturiser medical 100 g,Downtime,24,0,משקל לא תקין,Quality hold
+2025-08-08,Creams line,Antiseptic cream 30 g,Downtime,38,0,format change,Changeover
+2025-02-17,Creams line,Antiseptic cream 30 g,Downtime,79,0,lubrication stop,Planned maintenance
+2025-09-30,Creams line,Antiseptic cream 30 g,Downtime,81,0,filter change,Planned maintenance
+2025-07-16,Creams line,Sterile ointment 15 g,Downtime,74,0,כיול,Planned maintenance
+2025-01-26,Creams line,Antiseptic cream 30 g,Downtime,24,0,no film rolls,Waiting for material
+2025-04-04,Creams line,Moisturiser medical 100 g,Downtime,22,0,metal detector alarm,Quality hold
+2025-09-21,Creams line,Sterile ointment 15 g,Downtime,40,0,קרע ברצועה,Breakdown
+2025-05-12,Creams line,Moisturiser medical 100 g,Downtime,32,0,brek overlap,No operator
+2025-08-17,Creams line,Antiseptic cream 30 g,Downtime,58,0,filter change,Planned maintenance
+2025-04-24,Creams line,Antiseptic cream 30 g,Downtime,9,0,out of spec weight,Quality hold
+2025-04-07,Creams line,Moisturiser medical 100 g,Downtime,40,0,החלפת מוצר,Changeover
+2025-02-05,Creams line,Antiseptic cream 30 g,Downtime,97,0,changeover to new SKU,Changeover
+2025-05-02,Creams line,Moisturiser medical 100 g,Downtime,16,0,חסר אריזות,Waiting for material
+2025-10-01,Creams line,Moisturiser medical 100 g,Downtime,58,0,setup Antiseptic cream 30 g,Changeover
+2025-10-02,Creams line,Sterile ointment 15 g,Downtime,20,0,תקלה חשמלית,Breakdown
+2025-10-03,Creams line,Moisturiser medical 100 g,Downtime,55,0,setup Sterile ointment 15 g,Changeover
+2025-10-28,Creams line,Moisturiser medical 100 g,Downtime,48,0,calibration,Planned maintenance
+2025-12-10,Creams line,Moisturiser medical 100 g,Downtime,59,0,CIP after Moisturiser medical 100 g,Changeover
+2025-12-01,Creams line,Sterile ointment 15 g,Downtime,36,0,ממתינים לחומר גלם,Waiting for material
+2025-07-23,Creams line,Moisturiser medical 100 g,Downtime,22,0,cleaning between products,Changeover
+2025-08-22,Creams line,Antiseptic cream 30 g,Downtime,13,0,changeover to new SKU,Changeover
+2025-02-21,Creams line,Antiseptic cream 30 g,Downtime,38,0,tool change,Changeover
+2025-02-23,Creams line,Antiseptic cream 30 g,Downtime,123,0,החלפת תבנית,Changeover
+2025-01-30,Creams line,Antiseptic cream 30 g,Downtime,56,0,lubrication stop,Planned maintenance
+2025-12-19,Creams line,Sterile ointment 15 g,Downtime,39,0,formt change,Changeover
+2025-12-01,Creams line,Antiseptic cream 30 g,Downtime,31,0,החלפת תבנית,Changeover
+2025-05-23,Creams line,Antiseptic cream 30 g,Downtime,23,0,break overlap,No operator
+2025-12-25,Creams line,Antiseptic cream 30 g,Downtime,59,0,PM weekly,Planned maintenance
+2025-06-26,Creams line,Sterile ointment 15 g,Downtime,13,0,חריגה בטמפרטורה,Quality hold
+2025-12-03,Creams line,Sterile ointment 15 g,Downtime,15,0,out of spec weight,Quality hold
+2025-11-27,Creams line,Sterile ointment 15 g,Downtime,45,0,label mismatch,Quality hold
+2025-11-18,Creams line,Moisturiser medical 100 g,Downtime,21,0,waiting forklift,Waiting for material
+2025-02-06,Creams line,Antiseptic cream 30 g,Downtime,18,0,עצירה בדיקת איכות,Quality hold
+2025-05-05,Creams line,Sterile ointment 15 g,Downtime,35,0,changeover to new SKU,Changeover
+2025-04-15,Creams line,Antiseptic cream 30 g,Downtime,33,0,החלפת מוצר,Changeover
+2025-03-24,Creams line,Moisturiser medical 100 g,Downtime,36,0,משקל לא תקין,Quality hold
+2025-11-16,Creams line,Antiseptic cream 30 g,Downtime,79,0,כיול,Planned maintenance
+2025-12-03,Creams line,Moisturiser medical 100 g,Downtime,29,0,MATERIAL NOT RELEASED BY QC,Waiting for material
+2025-08-07,Creams line,Antiseptic cream 30 g,Downtime,17,0,משקל לא תקין,Quality hold
+2025-06-06,Creams line,Moisturiser medical 100 g,Downtime,48,0,calibration,Planned maintenance
+2025-05-11,Creams line,Sterile ointment 15 g,Downtime,17,0,belt torn,Breakdown
+2025-09-14,Creams line,Moisturiser medical 100 g,Downtime,61,0,planned maintenance,Planned maintenance
+2025-07-22,Creams line,Sterile ointment 15 g,Downtime,32,0,תקלה במנוע,Breakdown
+2025-11-05,Creams line,Sterile ointment 15 g,Downtime,23,0,setup Sterile ointment 15 g,Changeover
+2025-01-08,Creams line,Antiseptic cream 30 g,Scrap,0,60,monthly scrap record,
+2025-02-04,Creams line,Antiseptic cream 30 g,Scrap,0,74,monthly scrap record,
+2025-03-02,Creams line,Antiseptic cream 30 g,Scrap,0,89,monthly scrap record,
+2025-04-01,Creams line,Antiseptic cream 30 g,Scrap,0,71,monthly scrap record,
+2025-05-12,Creams line,Antiseptic cream 30 g,Scrap,0,112,monthly scrap record,
+2025-06-13,Creams line,Antiseptic cream 30 g,Scrap,0,87,monthly scrap record,
+2025-07-02,Creams line,Antiseptic cream 30 g,Scrap,0,80,monthly scrap record,
+2025-08-11,Creams line,Antiseptic cream 30 g,Scrap,0,99,monthly scrap record,
+2025-09-11,Creams line,Antiseptic cream 30 g,Scrap,0,86,monthly scrap record,
+2025-10-26,Creams line,Antiseptic cream 30 g,Scrap,0,85,monthly scrap record,
+2025-11-01,Creams line,Antiseptic cream 30 g,Scrap,0,65,monthly scrap record,
+2025-12-07,Creams line,Antiseptic cream 30 g,Scrap,0,75,monthly scrap record,
+2025-01-02,Creams line,Moisturiser medical 100 g,Scrap,0,168,monthly scrap record,
+2025-02-23,Creams line,Moisturiser medical 100 g,Scrap,0,143,monthly scrap record,
+2025-03-03,Creams line,Moisturiser medical 100 g,Scrap,0,228,monthly scrap record,
+2025-04-01,Creams line,Moisturiser medical 100 g,Scrap,0,196,monthly scrap record,
+2025-05-01,Creams line,Moisturiser medical 100 g,Scrap,0,148,monthly scrap record,
+2025-06-19,Creams line,Moisturiser medical 100 g,Scrap,0,251,monthly scrap record,
+2025-07-03,Creams line,Moisturiser medical 100 g,Scrap,0,220,monthly scrap record,
+2025-08-23,Creams line,Moisturiser medical 100 g,Scrap,0,224,monthly scrap record,
+2025-09-11,Creams line,Moisturiser medical 100 g,Scrap,0,174,monthly scrap record,
+2025-10-11,Creams line,Moisturiser medical 100 g,Scrap,0,156,monthly scrap record,
+2025-11-07,Creams line,Moisturiser medical 100 g,Scrap,0,130,monthly scrap record,
+2025-12-02,Creams line,Moisturiser medical 100 g,Scrap,0,128,monthly scrap record,
+2025-01-05,Creams line,Sterile ointment 15 g,Scrap,0,8,monthly scrap record,
+2025-02-17,Creams line,Sterile ointment 15 g,Scrap,0,7,monthly scrap record,
+2025-03-18,Creams line,Sterile ointment 15 g,Scrap,0,8,monthly scrap record,
+2025-04-13,Creams line,Sterile ointment 15 g,Scrap,0,9,monthly scrap record,
+2025-05-01,Creams line,Sterile ointment 15 g,Scrap,0,9,monthly scrap record,
+2025-06-09,Creams line,Sterile ointment 15 g,Scrap,0,7,monthly scrap record,
+2025-07-03,Creams line,Sterile ointment 15 g,Scrap,0,8,monthly scrap record,
+2025-08-01,Creams line,Sterile ointment 15 g,Scrap,0,8,monthly scrap record,
+2025-09-21,Creams line,Sterile ointment 15 g,Scrap,0,10,monthly scrap record,
+2025-10-27,Creams line,Sterile ointment 15 g,Scrap,0,7,monthly scrap record,
+2025-11-04,Creams line,Sterile ointment 15 g,Scrap,0,9,monthly scrap record,
+2025-12-11,Creams line,Sterile ointment 15 g,Scrap,0,6,monthly scrap record,

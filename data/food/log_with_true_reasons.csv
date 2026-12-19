@@ -1,0 +1,564 @@
+date,line,product,event,minutes,scrap_kg,note,reason
+2025-08-08,Freezing line,Frozen vegetable mix 1 kg,Downtime,39,0,סט-אפ קו,Changeover
+2025-07-11,Freezing line,Frozen corn 1 kg,Downtime,83,0,filter chnge,Planned maintenance
+2025-09-23,Freezing line,Frozen vegetable mix 1 kg,Downtime,28,0,material not released by QC,Waiting for material
+2025-01-12,Freezing line,Frozen peas 800 g,Downtime,21,0,pump down,Breakdown
+2025-02-07,Freezing line,Frozen peas 800 g,Downtime,48,0,lbel mismatch,Quality hold
+2025-10-01,Freezing line,Frozen vegetable mix 1 kg,Downtime,24,0,break overlap,No operator
+2025-07-30,Freezing line,Frozen peas 800 g,Downtime,16,0,החלפת מוצר,Changeover
+2025-02-14,Freezing line,Frozen peas 800 g,Downtime,23,0,foreign body check,Quality hold
+2025-06-24,Freezing line,Frozen corn 1 kg,Downtime,33,0,חריגה בטמפרטורה,Quality hold
+2025-12-15,Freezing line,Frozen corn 1 kg,Downtime,38,0,setup Frozen vegetable mix 1 kg,Changeover
+2025-10-26,Freezing line,Frozen peas 800 g,Downtime,7,0,foreign body check,Quality hold
+2025-09-30,Freezing line,Frozen peas 800 g,Downtime,56,0,טיפול מונע,Planned maintenance
+2025-07-15,Freezing line,Frozen corn 1 kg,Downtime,16,0,NO FILM ROLLS,Waiting for material
+2025-05-08,Freezing line,Frozen vegetable mix 1 kg,Downtime,24,0,תקלה במנוע,Breakdown
+2025-02-06,Freezing line,Frozen corn 1 kg,Downtime,31,0,waiting for raw mat from warehouse,Waiting for material
+2025-10-13,Freezing line,Frozen peas 800 g,Downtime,7,0,cleaning between products,Changeover
+2025-04-02,Freezing line,Frozen peas 800 g,Downtime,29,0,lbel mismatch,Quality hold
+2025-10-07,Freezing line,Frozen corn 1 kg,Downtime,29,0,belt torn,Breakdown
+2025-09-07,Freezing line,Frozen peas 800 g,Downtime,41,0,waiting for raw mat from warehouse,Waiting for material
+2025-12-22,Freezing line,Frozen corn 1 kg,Downtime,9,0,החלפת תבנית,Changeover
+2025-07-07,Freezing line,Frozen peas 800 g,Downtime,16,0,חסר אריזות,Waiting for material
+2025-04-20,Freezing line,Frozen corn 1 kg,Downtime,28,0,WAITING FORKLIFT,Waiting for material
+2025-08-08,Freezing line,Frozen peas 800 g,Downtime,36,0,out of spec weight,Quality hold
+2025-07-02,Freezing line,Frozen peas 800 g,Downtime,78,0,תחזוקה מתוכננת,Planned maintenance
+2025-03-28,Freezing line,Frozen peas 800 g,Downtime,48,0,no film rolls,Waiting for material
+2025-11-02,Freezing line,Frozen peas 800 g,Downtime,28,0,out of spec weight,Quality hold
+2025-11-19,Freezing line,Frozen peas 800 g,Downtime,45,0,planned maintenance,Planned maintenance
+2025-05-16,Freezing line,Frozen corn 1 kg,Downtime,63,0,lubrication stop,Planned maintenance
+2025-07-24,Freezing line,Frozen corn 1 kg,Downtime,30,0,חסר אריזות,Waiting for material
+2025-09-03,Freezing line,Frozen vegetable mix 1 kg,Downtime,28,0,קרע ברצועה,Breakdown
+2025-02-16,Freezing line,Frozen corn 1 kg,Downtime,75,0,קרע ברצועה,Breakdown
+2025-03-04,Freezing line,Frozen corn 1 kg,Downtime,55,0,format change,Changeover
+2025-12-12,Freezing line,Frozen peas 800 g,Downtime,124,0,חסר אריזות,Waiting for material
+2025-01-01,Freezing line,Frozen peas 800 g,Downtime,25,0,TOOL CHANGE,Changeover
+2025-08-10,Freezing line,Frozen peas 800 g,Downtime,59,0,re-inspection,Quality hold
+2025-07-03,Freezing line,Frozen vegetable mix 1 kg,Downtime,25,0,no film rolls,Waiting for material
+2025-09-14,Freezing line,Frozen corn 1 kg,Downtime,68,0,חסר עובד,No operator
+2025-08-24,Freezing line,Frozen vegetable mix 1 kg,Downtime,29,0,cleaning between products,Changeover
+2025-04-29,Freezing line,Frozen corn 1 kg,Downtime,39,0,motor filure conveyor 2,Breakdown
+2025-05-02,Freezing line,Frozen vegetable mix 1 kg,Downtime,17,0,foreign body check,Quality hold
+2025-10-08,Freezing line,Frozen peas 800 g,Downtime,35,0,חסר עובד,No operator
+2025-02-10,Freezing line,Frozen corn 1 kg,Downtime,18,0,משקל לא תקין,Quality hold
+2025-09-26,Freezing line,Frozen peas 800 g,Downtime,40,0,bearing noise - stopped,Breakdown
+2025-11-13,Freezing line,Frozen vegetable mix 1 kg,Downtime,84,0,lubrication stop,Planned maintenance
+2025-08-18,Freezing line,Frozen corn 1 kg,Downtime,9,0,opertor sick,No operator
+2025-11-30,Freezing line,Frozen corn 1 kg,Downtime,47,0,no operator shift B,No operator
+2025-12-21,Freezing line,Frozen vegetable mix 1 kg,Downtime,46,0,סט-אפ קו,Changeover
+2025-06-23,Freezing line,Frozen vegetable mix 1 kg,Downtime,13,0,החלפת מוצר,Changeover
+2025-08-08,Freezing line,Frozen corn 1 kg,Downtime,28,0,חסר עובד,No operator
+2025-11-14,Freezing line,Frozen vegetable mix 1 kg,Downtime,81,0,סט-אפ קו,Changeover
+2025-07-01,Freezing line,Frozen corn 1 kg,Downtime,24,0,"sensor fault, waiting technician",Breakdown
+2025-12-11,Freezing line,Frozen peas 800 g,Downtime,31,0,מחסור בכוח אדם,No operator
+2025-07-11,Freezing line,Frozen peas 800 g,Downtime,45,0,PM weekly,Planned maintenance
+2025-06-05,Freezing line,Frozen peas 800 g,Downtime,53,0,תחזוקה מתוכננת,Planned maintenance
+2025-01-08,Freezing line,Frozen corn 1 kg,Downtime,24,0,belt torn,Breakdown
+2025-12-30,Freezing line,Frozen corn 1 kg,Downtime,33,0,motor filure conveyor 2,Breakdown
+2025-09-22,Freezing line,Frozen vegetable mix 1 kg,Downtime,57,0,no film rolls,Waiting for material
+2025-06-01,Freezing line,Frozen corn 1 kg,Downtime,49,0,planned maintenance,Planned maintenance
+2025-09-30,Freezing line,Frozen vegetable mix 1 kg,Downtime,37,0,ניקוי בין מוצרים,Changeover
+2025-08-25,Freezing line,Frozen vegetable mix 1 kg,Downtime,28,0,pallet late,Waiting for material
+2025-11-11,Freezing line,Frozen peas 800 g,Downtime,24,0,material not released by QC,Waiting for material
+2025-08-15,Freezing line,Frozen peas 800 g,Downtime,27,0,motor failure conveyor 2,Breakdown
+2025-11-18,Freezing line,Frozen vegetable mix 1 kg,Downtime,16,0,witing forklift,Waiting for material
+2025-02-11,Freezing line,Frozen corn 1 kg,Downtime,30,0,אין חומר - מחסן,Waiting for material
+2025-07-20,Freezing line,Frozen peas 800 g,Downtime,21,0,חריגה בטמפרטורה,Quality hold
+2025-04-28,Freezing line,Frozen corn 1 kg,Downtime,28,0,cleaning between products,Changeover
+2025-06-27,Freezing line,Frozen peas 800 g,Downtime,19,0,תקלה במנוע,Breakdown
+2025-10-20,Freezing line,Frozen peas 800 g,Downtime,28,0,תקלה במנוע,Breakdown
+2025-09-17,Freezing line,Frozen vegetable mix 1 kg,Downtime,39,0,ניקוי בין מוצרים,Changeover
+2025-08-04,Freezing line,Frozen peas 800 g,Downtime,14,0,material not released by QC,Waiting for material
+2025-09-01,Freezing line,Frozen peas 800 g,Downtime,18,0,תקלה חשמלית,Breakdown
+2025-04-10,Freezing line,Frozen peas 800 g,Downtime,14,0,no operator shift B,No operator
+2025-11-30,Freezing line,Frozen peas 800 g,Downtime,54,0,metal detector alarm,Quality hold
+2025-02-06,Freezing line,Frozen peas 800 g,Downtime,83,0,תחזוקה מתוכננת,Planned maintenance
+2025-08-01,Freezing line,Frozen peas 800 g,Downtime,65,0,filter change,Planned maintenance
+2025-11-03,Freezing line,Frozen vegetable mix 1 kg,Downtime,18,0,PLC error,Breakdown
+2025-07-23,Freezing line,Frozen vegetable mix 1 kg,Downtime,25,0,bearing noise - stopped,Breakdown
+2025-10-12,Freezing line,Frozen vegetable mix 1 kg,Downtime,20,0,setup Frozen corn 1 kg,Changeover
+2025-02-06,Freezing line,Frozen corn 1 kg,Downtime,37,0,no film rolls,Waiting for material
+2025-08-24,Freezing line,Frozen vegetable mix 1 kg,Downtime,29,0,עצירה בדיקת איכות,Quality hold
+2025-09-23,Freezing line,Frozen corn 1 kg,Downtime,41,0,clening between products,Changeover
+2025-01-17,Freezing line,Frozen peas 800 g,Downtime,20,0,motor failure conveyor 2,Breakdown
+2025-04-24,Freezing line,Frozen peas 800 g,Downtime,46,0,jam at infeed,Breakdown
+2025-03-23,Freezing line,Frozen corn 1 kg,Downtime,13,0,החלפת תבנית,Changeover
+2025-05-21,Freezing line,Frozen vegetable mix 1 kg,Downtime,68,0,bearing noise - stopped,Breakdown
+2025-12-22,Freezing line,Frozen peas 800 g,Downtime,45,0,motor failure conveyor 2,Breakdown
+2025-05-22,Freezing line,Frozen peas 800 g,Downtime,35,0,bering noise - stopped,Breakdown
+2025-10-16,Freezing line,Frozen peas 800 g,Downtime,41,0,CIP after Frozen peas 800 g,Changeover
+2025-09-18,Freezing line,Frozen corn 1 kg,Downtime,73,0,pump down,Breakdown
+2025-05-02,Freezing line,Frozen peas 800 g,Downtime,84,0,PM weekly,Planned maintenance
+2025-11-07,Freezing line,Frozen peas 800 g,Downtime,27,0,"sensor fault, waiting technician",Breakdown
+2025-11-26,Freezing line,Frozen corn 1 kg,Downtime,57,0,break overlap,No operator
+2025-05-11,Freezing line,Frozen corn 1 kg,Downtime,17,0,lbel mismatch,Quality hold
+2025-04-09,Freezing line,Frozen corn 1 kg,Downtime,14,0,motor failure conveyor 2,Breakdown
+2025-04-29,Freezing line,Frozen peas 800 g,Downtime,8,0,"SENSOR FAULT, WAITING TECHNICIAN",Breakdown
+2025-08-22,Freezing line,Frozen vegetable mix 1 kg,Downtime,48,0,טיפול מונע,Planned maintenance
+2025-03-28,Freezing line,Frozen peas 800 g,Downtime,10,0,mterial not released by QC,Waiting for material
+2025-07-25,Freezing line,Frozen corn 1 kg,Downtime,41,0,format change,Changeover
+2025-07-04,Freezing line,Frozen vegetable mix 1 kg,Downtime,33,0,ממתינים לחומר גלם,Waiting for material
+2025-05-07,Freezing line,Frozen vegetable mix 1 kg,Downtime,46,0,waiting for raw mat from warehouse,Waiting for material
+2025-06-18,Freezing line,Frozen peas 800 g,Downtime,17,0,CIP after Frozen peas 800 g,Changeover
+2025-01-28,Freezing line,Frozen corn 1 kg,Downtime,22,0,foreign body check,Quality hold
+2025-04-22,Freezing line,Frozen peas 800 g,Downtime,16,0,opertor sick,No operator
+2025-07-10,Freezing line,Frozen peas 800 g,Downtime,86,0,filter change,Planned maintenance
+2025-01-09,Freezing line,Frozen corn 1 kg,Downtime,111,0,waiting for raw mat from warehouse,Waiting for material
+2025-01-13,Freezing line,Frozen vegetable mix 1 kg,Downtime,81,0,כיול,Planned maintenance
+2025-03-28,Freezing line,Frozen vegetable mix 1 kg,Downtime,56,0,planned maintenance,Planned maintenance
+2025-02-27,Freezing line,Frozen corn 1 kg,Downtime,79,0,PLC ERROR,Breakdown
+2025-10-15,Freezing line,Frozen corn 1 kg,Downtime,98,0,חסר אריזות,Waiting for material
+2025-07-31,Freezing line,Frozen vegetable mix 1 kg,Downtime,52,0,החלפת מוצר,Changeover
+2025-01-29,Freezing line,Frozen corn 1 kg,Downtime,25,0,ניקוי בין מוצרים,Changeover
+2025-11-14,Freezing line,Frozen vegetable mix 1 kg,Downtime,36,0,format change,Changeover
+2025-01-07,Freezing line,Frozen peas 800 g,Downtime,23,0,pump down,Breakdown
+2025-05-14,Freezing line,Frozen peas 800 g,Downtime,13,0,WAITING FORKLIFT,Waiting for material
+2025-07-13,Freezing line,Frozen corn 1 kg,Downtime,20,0,witing forklift,Waiting for material
+2025-01-13,Freezing line,Frozen corn 1 kg,Downtime,22,0,material not released by QC,Waiting for material
+2025-05-18,Freezing line,Frozen vegetable mix 1 kg,Downtime,25,0,CIP after Frozen corn 1 kg,Changeover
+2025-04-20,Freezing line,Frozen corn 1 kg,Downtime,30,0,setup Frozen peas 800 g,Changeover
+2025-11-13,Freezing line,Frozen corn 1 kg,Downtime,13,0,BEARING NOISE - STOPPED,Breakdown
+2025-03-19,Freezing line,Frozen peas 800 g,Downtime,295,0,witing forklift,Waiting for material
+2025-05-23,Freezing line,Frozen vegetable mix 1 kg,Downtime,14,0,chngeover to new SKU,Changeover
+2025-01-19,Freezing line,Frozen corn 1 kg,Downtime,22,0,תקלה חשמלית,Breakdown
+2025-09-23,Freezing line,Frozen corn 1 kg,Downtime,42,0,no film rolls,Waiting for material
+2025-07-07,Freezing line,Frozen corn 1 kg,Downtime,32,0,SHORT STAFF,No operator
+2025-05-22,Freezing line,Frozen peas 800 g,Downtime,8,0,tool change,Changeover
+2025-11-10,Freezing line,Frozen corn 1 kg,Downtime,25,0,cleaning between products,Changeover
+2025-02-10,Freezing line,Frozen corn 1 kg,Downtime,25,0,material not released by QC,Waiting for material
+2025-02-16,Freezing line,Frozen corn 1 kg,Downtime,32,0,MATERIAL NOT RELEASED BY QC,Waiting for material
+2025-02-21,Freezing line,Frozen corn 1 kg,Downtime,73,0,PM weekly,Planned maintenance
+2025-07-16,Freezing line,Frozen corn 1 kg,Downtime,15,0,CIP after Frozen corn 1 kg,Changeover
+2025-09-11,Freezing line,Frozen corn 1 kg,Downtime,47,0,משקל לא תקין,Quality hold
+2025-03-07,Freezing line,Frozen peas 800 g,Downtime,45,0,clening between products,Changeover
+2025-03-25,Freezing line,Frozen vegetable mix 1 kg,Downtime,24,0,QC hold - sample,Quality hold
+2025-11-26,Freezing line,Frozen corn 1 kg,Downtime,30,0,no cartons,Waiting for material
+2025-04-28,Freezing line,Frozen peas 800 g,Downtime,13,0,חסר אריזות,Waiting for material
+2025-07-28,Freezing line,Frozen peas 800 g,Downtime,21,0,motor failure conveyor 2,Breakdown
+2025-10-30,Freezing line,Frozen peas 800 g,Downtime,57,0,תחזוקה מתוכננת,Planned maintenance
+2025-08-13,Freezing line,Frozen corn 1 kg,Downtime,23,0,חריגה בטמפרטורה,Quality hold
+2025-09-25,Freezing line,Frozen corn 1 kg,Downtime,70,0,תחזוקה מתוכננת,Planned maintenance
+2025-08-31,Freezing line,Frozen corn 1 kg,Downtime,53,0,waiting for raw mat from warehouse,Waiting for material
+2025-08-03,Freezing line,Frozen vegetable mix 1 kg,Downtime,55,0,"sensor fault, waiting technician",Breakdown
+2025-01-28,Freezing line,Frozen corn 1 kg,Downtime,13,0,no film rolls,Waiting for material
+2025-07-30,Freezing line,Frozen corn 1 kg,Downtime,31,0,setup Frozen vegetble mix 1 kg,Changeover
+2025-09-23,Freezing line,Frozen peas 800 g,Downtime,61,0,planned maintenance,Planned maintenance
+2025-11-18,Freezing line,Frozen peas 800 g,Downtime,39,0,אין חומר - מחסן,Waiting for material
+2025-08-28,Freezing line,Frozen corn 1 kg,Downtime,58,0,lubrication stop,Planned maintenance
+2025-04-10,Freezing line,Frozen peas 800 g,Downtime,18,0,CIP after Frozen vegetable mix 1 kg,Changeover
+2025-05-08,Freezing line,Frozen peas 800 g,Downtime,17,0,חריגה בטמפרטורה,Quality hold
+2025-01-24,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,3814,monthly scrap record,
+2025-02-15,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,6114,monthly scrap record,
+2025-03-08,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,7060,monthly scrap record,
+2025-04-08,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,4027,monthly scrap record,
+2025-05-05,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,4644,monthly scrap record,
+2025-06-13,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,6398,monthly scrap record,
+2025-07-12,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,4891,monthly scrap record,
+2025-08-01,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,6511,monthly scrap record,
+2025-09-14,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,4654,monthly scrap record,
+2025-10-17,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,4825,monthly scrap record,
+2025-11-01,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,4362,monthly scrap record,
+2025-12-03,Freezing line,Frozen vegetable mix 1 kg,Scrap,0,6787,monthly scrap record,
+2025-01-01,Freezing line,Frozen peas 800 g,Scrap,0,4430,monthly scrap record,
+2025-02-27,Freezing line,Frozen peas 800 g,Scrap,0,3963,monthly scrap record,
+2025-03-16,Freezing line,Frozen peas 800 g,Scrap,0,4082,monthly scrap record,
+2025-04-16,Freezing line,Frozen peas 800 g,Scrap,0,4758,monthly scrap record,
+2025-05-19,Freezing line,Frozen peas 800 g,Scrap,0,3294,monthly scrap record,
+2025-06-13,Freezing line,Frozen peas 800 g,Scrap,0,3500,monthly scrap record,
+2025-07-11,Freezing line,Frozen peas 800 g,Scrap,0,3971,monthly scrap record,
+2025-08-05,Freezing line,Frozen peas 800 g,Scrap,0,3076,monthly scrap record,
+2025-09-15,Freezing line,Frozen peas 800 g,Scrap,0,3715,monthly scrap record,
+2025-10-16,Freezing line,Frozen peas 800 g,Scrap,0,3739,monthly scrap record,
+2025-11-20,Freezing line,Frozen peas 800 g,Scrap,0,5064,monthly scrap record,
+2025-12-08,Freezing line,Frozen peas 800 g,Scrap,0,5047,monthly scrap record,
+2025-01-04,Freezing line,Frozen corn 1 kg,Scrap,0,3676,monthly scrap record,
+2025-02-27,Freezing line,Frozen corn 1 kg,Scrap,0,2078,monthly scrap record,
+2025-03-16,Freezing line,Frozen corn 1 kg,Scrap,0,2488,monthly scrap record,
+2025-04-19,Freezing line,Frozen corn 1 kg,Scrap,0,3466,monthly scrap record,
+2025-05-09,Freezing line,Frozen corn 1 kg,Scrap,0,2293,monthly scrap record,
+2025-06-13,Freezing line,Frozen corn 1 kg,Scrap,0,2170,monthly scrap record,
+2025-07-22,Freezing line,Frozen corn 1 kg,Scrap,0,3706,monthly scrap record,
+2025-08-12,Freezing line,Frozen corn 1 kg,Scrap,0,3792,monthly scrap record,
+2025-09-23,Freezing line,Frozen corn 1 kg,Scrap,0,3508,monthly scrap record,
+2025-10-25,Freezing line,Frozen corn 1 kg,Scrap,0,3057,monthly scrap record,
+2025-11-09,Freezing line,Frozen corn 1 kg,Scrap,0,2008,monthly scrap record,
+2025-12-10,Freezing line,Frozen corn 1 kg,Scrap,0,3736,monthly scrap record,
+2025-04-03,Sauce line,Tomato sauce 500 g,Downtime,19,0,חסר אריזות,Waiting for material
+2025-08-21,Sauce line,Pasta sauce premium 350 g,Downtime,20,0,material not released by QC,Waiting for material
+2025-06-15,Sauce line,Pasta sauce premium 350 g,Downtime,15,0,PALLET LATE,Waiting for material
+2025-09-15,Sauce line,Tomato sauce 500 g,Downtime,57,0,pallet late,Waiting for material
+2025-11-17,Sauce line,Pasta sauce premium 350 g,Downtime,10,0,no cartons,Waiting for material
+2025-01-28,Sauce line,Tomato sauce 500 g,Downtime,18,0,mterial not released by QC,Waiting for material
+2025-01-08,Sauce line,Pasta sauce premium 350 g,Downtime,52,0,אין חומר - מחסן,Waiting for material
+2025-11-30,Sauce line,Tomato sauce 500 g,Downtime,22,0,no cartons,Waiting for material
+2025-02-25,Sauce line,Pasta sauce premium 350 g,Downtime,66,0,החלפת מוצר,Changeover
+2025-04-11,Sauce line,Pasta sauce premium 350 g,Downtime,18,0,waiting for raw mat from warehouse,Waiting for material
+2025-05-29,Sauce line,Pasta sauce premium 350 g,Downtime,78,0,תקלה חשמלית,Breakdown
+2025-11-06,Sauce line,Pasta sauce premium 350 g,Downtime,30,0,waiting forklift,Waiting for material
+2025-11-12,Sauce line,Tomato sauce 500 g,Downtime,23,0,no cartons,Waiting for material
+2025-01-19,Sauce line,Tomato sauce 500 g,Downtime,72,0,תחזוקה מתוכננת,Planned maintenance
+2025-05-11,Sauce line,Tomato sauce 500 g,Downtime,46,0,אין חומר - מחסן,Waiting for material
+2025-09-30,Sauce line,Pasta sauce premium 350 g,Downtime,51,0,no film rolls,Waiting for material
+2025-06-27,Sauce line,Pasta sauce premium 350 g,Downtime,8,0,bearing noise - stopped,Breakdown
+2025-01-08,Sauce line,Tomato sauce 500 g,Downtime,13,0,PLC error,Breakdown
+2025-05-29,Sauce line,Tomato sauce 500 g,Downtime,21,0,break overlap,No operator
+2025-07-28,Sauce line,Pasta sauce premium 350 g,Downtime,86,0,WAITING FOR RAW MAT FROM WAREHOUSE,Waiting for material
+2025-11-03,Sauce line,Tomato sauce 500 g,Downtime,31,0,MATERIAL NOT RELEASED BY QC,Waiting for material
+2025-05-14,Sauce line,Tomato sauce 500 g,Downtime,27,0,תקלה במנוע,Breakdown
+2025-03-11,Sauce line,Tomato sauce 500 g,Downtime,26,0,ממתינים לחומר גלם,Waiting for material
+2025-05-29,Sauce line,Pasta sauce premium 350 g,Downtime,33,0,חריגה בטמפרטורה,Quality hold
+2025-10-17,Sauce line,Pasta sauce premium 350 g,Downtime,17,0,waiting for raw mat from warehouse,Waiting for material
+2025-01-05,Sauce line,Pasta sauce premium 350 g,Downtime,24,0,witing forklift,Waiting for material
+2025-09-26,Sauce line,Pasta sauce premium 350 g,Downtime,17,0,אין חומר - מחסן,Waiting for material
+2025-02-27,Sauce line,Pasta sauce premium 350 g,Downtime,34,0,pallet late,Waiting for material
+2025-08-03,Sauce line,Tomato sauce 500 g,Downtime,15,0,jam at infeed,Breakdown
+2025-03-13,Sauce line,Pasta sauce premium 350 g,Downtime,77,0,filter change,Planned maintenance
+2025-01-02,Sauce line,Pasta sauce premium 350 g,Downtime,21,0,עצירה בדיקת איכות,Quality hold
+2025-12-10,Sauce line,Pasta sauce premium 350 g,Downtime,59,0,material not released by QC,Waiting for material
+2025-01-03,Sauce line,Tomato sauce 500 g,Downtime,17,0,סט-אפ קו,Changeover
+2025-01-28,Sauce line,Tomato sauce 500 g,Downtime,17,0,no cartons,Waiting for material
+2025-09-14,Sauce line,Tomato sauce 500 g,Downtime,33,0,out of spec weight,Quality hold
+2025-05-27,Sauce line,Pasta sauce premium 350 g,Downtime,21,0,JAM AT INFEED,Breakdown
+2025-07-09,Sauce line,Pasta sauce premium 350 g,Downtime,38,0,metal detector alarm,Quality hold
+2025-07-28,Sauce line,Pasta sauce premium 350 g,Downtime,17,0,ניקוי בין מוצרים,Changeover
+2025-11-23,Sauce line,Pasta sauce premium 350 g,Downtime,19,0,waiting forklift,Waiting for material
+2025-10-28,Sauce line,Pasta sauce premium 350 g,Downtime,23,0,PLC error,Breakdown
+2025-07-16,Sauce line,Tomato sauce 500 g,Downtime,57,0,witing forklift,Waiting for material
+2025-06-05,Sauce line,Tomato sauce 500 g,Downtime,54,0,תחזוקה מתוכננת,Planned maintenance
+2025-02-28,Sauce line,Tomato sauce 500 g,Downtime,16,0,אין חומר - מחסן,Waiting for material
+2025-04-10,Sauce line,Tomato sauce 500 g,Downtime,42,0,תקלה במנוע,Breakdown
+2025-08-27,Sauce line,Pasta sauce premium 350 g,Downtime,11,0,pallet late,Waiting for material
+2025-04-16,Sauce line,Pasta sauce premium 350 g,Downtime,28,0,no cartons,Waiting for material
+2025-09-28,Sauce line,Pasta sauce premium 350 g,Downtime,24,0,אין חומר - מחסן,Waiting for material
+2025-01-01,Sauce line,Pasta sauce premium 350 g,Downtime,33,0,חסר אריזות,Waiting for material
+2025-09-09,Sauce line,Tomato sauce 500 g,Downtime,21,0,משקל לא תקין,Quality hold
+2025-06-23,Sauce line,Pasta sauce premium 350 g,Downtime,16,0,ממתינים לחומר גלם,Waiting for material
+2025-02-25,Sauce line,Tomato sauce 500 g,Downtime,18,0,ניקוי בין מוצרים,Changeover
+2025-04-15,Sauce line,Pasta sauce premium 350 g,Downtime,48,0,bearing noise - stopped,Breakdown
+2025-12-18,Sauce line,Tomato sauce 500 g,Downtime,42,0,ממתינים לחומר גלם,Waiting for material
+2025-03-17,Sauce line,Tomato sauce 500 g,Downtime,27,0,חסר אריזות,Waiting for material
+2025-08-21,Sauce line,Pasta sauce premium 350 g,Downtime,49,0,no film rolls,Waiting for material
+2025-06-24,Sauce line,Tomato sauce 500 g,Downtime,59,0,metal detector alarm,Quality hold
+2025-10-14,Sauce line,Pasta sauce premium 350 g,Downtime,22,0,jam at infeed,Breakdown
+2025-09-30,Sauce line,Pasta sauce premium 350 g,Downtime,19,0,witing forklift,Waiting for material
+2025-12-05,Sauce line,Pasta sauce premium 350 g,Downtime,35,0,no cartons,Waiting for material
+2025-12-07,Sauce line,Pasta sauce premium 350 g,Downtime,32,0,out of spec weight,Quality hold
+2025-11-03,Sauce line,Pasta sauce premium 350 g,Downtime,44,0,pallet late,Waiting for material
+2025-08-06,Sauce line,Tomato sauce 500 g,Downtime,29,0,no film rolls,Waiting for material
+2025-07-17,Sauce line,Pasta sauce premium 350 g,Downtime,21,0,PALLET LATE,Waiting for material
+2025-04-29,Sauce line,Tomato sauce 500 g,Downtime,34,0,מחסור בכוח אדם,No operator
+2025-04-24,Sauce line,Tomato sauce 500 g,Downtime,27,0,waiting forklift,Waiting for material
+2025-05-28,Sauce line,Tomato sauce 500 g,Downtime,30,0,אין חומר - מחסן,Waiting for material
+2025-03-05,Sauce line,Tomato sauce 500 g,Downtime,53,0,calibration,Planned maintenance
+2025-03-09,Sauce line,Tomato sauce 500 g,Downtime,21,0,no cartons,Waiting for material
+2025-10-02,Sauce line,Tomato sauce 500 g,Downtime,86,0,filter change,Planned maintenance
+2025-02-04,Sauce line,Tomato sauce 500 g,Downtime,29,0,CIP after Tomato sauce 500 g,Changeover
+2025-05-26,Sauce line,Pasta sauce premium 350 g,Downtime,27,0,WAITING FOR RAW MAT FROM WAREHOUSE,Waiting for material
+2025-01-12,Sauce line,Pasta sauce premium 350 g,Downtime,73,0,החלפת מוצר,Changeover
+2025-02-05,Sauce line,Pasta sauce premium 350 g,Downtime,100,0,עצירה בדיקת איכות,Quality hold
+2025-08-03,Sauce line,Tomato sauce 500 g,Downtime,47,0,cleaning between products,Changeover
+2025-08-06,Sauce line,Pasta sauce premium 350 g,Downtime,32,0,mterial not released by QC,Waiting for material
+2025-03-30,Sauce line,Pasta sauce premium 350 g,Downtime,25,0,חסר אריזות,Waiting for material
+2025-03-28,Sauce line,Tomato sauce 500 g,Downtime,18,0,material not released by QC,Waiting for material
+2025-10-06,Sauce line,Tomato sauce 500 g,Downtime,79,0,filter change,Planned maintenance
+2025-05-02,Sauce line,Tomato sauce 500 g,Downtime,59,0,MOTOR FAILURE CONVEYOR 2,Breakdown
+2025-06-29,Sauce line,Tomato sauce 500 g,Downtime,45,0,משקל לא תקין,Quality hold
+2025-12-16,Sauce line,Tomato sauce 500 g,Downtime,12,0,no cartons,Waiting for material
+2025-09-30,Sauce line,Tomato sauce 500 g,Downtime,37,0,cleaning between products,Changeover
+2025-08-12,Sauce line,Tomato sauce 500 g,Downtime,94,0,סט-אפ קו,Changeover
+2025-02-11,Sauce line,Tomato sauce 500 g,Downtime,55,0,אין חומר - מחסן,Waiting for material
+2025-12-29,Sauce line,Tomato sauce 500 g,Downtime,45,0,ממתינים לחומר גלם,Waiting for material
+2025-11-07,Sauce line,Pasta sauce premium 350 g,Downtime,88,0,calibration,Planned maintenance
+2025-02-28,Sauce line,Tomato sauce 500 g,Downtime,24,0,קרע ברצועה,Breakdown
+2025-07-04,Sauce line,Tomato sauce 500 g,Downtime,41,0,no film rolls,Waiting for material
+2025-06-09,Sauce line,Pasta sauce premium 350 g,Downtime,54,0,label mismatch,Quality hold
+2025-04-04,Sauce line,Tomato sauce 500 g,Downtime,9,0,waiting for raw mat from warehouse,Waiting for material
+2025-05-05,Sauce line,Pasta sauce premium 350 g,Downtime,62,0,ממתינים לחומר גלם,Waiting for material
+2025-01-03,Sauce line,Tomato sauce 500 g,Downtime,65,0,NO CARTONS,Waiting for material
+2025-06-17,Sauce line,Pasta sauce premium 350 g,Downtime,51,0,ממתינים לחומר גלם,Waiting for material
+2025-06-04,Sauce line,Pasta sauce premium 350 g,Downtime,48,0,קרע ברצועה,Breakdown
+2025-06-22,Sauce line,Pasta sauce premium 350 g,Downtime,34,0,סט-אפ קו,Changeover
+2025-02-25,Sauce line,Pasta sauce premium 350 g,Downtime,20,0,PLC error,Breakdown
+2025-04-25,Sauce line,Pasta sauce premium 350 g,Downtime,44,0,אין חומר - מחסן,Waiting for material
+2025-06-27,Sauce line,Pasta sauce premium 350 g,Downtime,7,0,אין חומר - מחסן,Waiting for material
+2025-04-03,Sauce line,Tomato sauce 500 g,Downtime,37,0,ממתינים לחומר גלם,Waiting for material
+2025-01-20,Sauce line,Pasta sauce premium 350 g,Downtime,25,0,mterial not released by QC,Waiting for material
+2025-04-06,Sauce line,Pasta sauce premium 350 g,Downtime,37,0,motor failure conveyor 2,Breakdown
+2025-09-14,Sauce line,Tomato sauce 500 g,Downtime,25,0,FORMAT CHANGE,Changeover
+2025-02-23,Sauce line,Pasta sauce premium 350 g,Downtime,35,0,pump down,Breakdown
+2025-06-05,Sauce line,Tomato sauce 500 g,Downtime,57,0,no cartons,Waiting for material
+2025-04-11,Sauce line,Pasta sauce premium 350 g,Downtime,9,0,pallet late,Waiting for material
+2025-09-24,Sauce line,Pasta sauce premium 350 g,Downtime,20,0,אין חומר - מחסן,Waiting for material
+2025-08-27,Sauce line,Pasta sauce premium 350 g,Downtime,25,0,CIP fter Tomato sauce 500 g,Changeover
+2025-01-19,Sauce line,Pasta sauce premium 350 g,Downtime,66,0,no cartons,Waiting for material
+2025-10-17,Sauce line,Pasta sauce premium 350 g,Downtime,26,0,PLC error,Breakdown
+2025-06-15,Sauce line,Pasta sauce premium 350 g,Downtime,15,0,חסר אריזות,Waiting for material
+2025-05-16,Sauce line,Tomato sauce 500 g,Downtime,77,0,תחזוקה מתוכננת,Planned maintenance
+2025-11-30,Sauce line,Pasta sauce premium 350 g,Downtime,16,0,operator sick,No operator
+2025-06-25,Sauce line,Pasta sauce premium 350 g,Downtime,49,0,material not released by QC,Waiting for material
+2025-07-14,Sauce line,Tomato sauce 500 g,Downtime,44,0,החלפת תבנית,Changeover
+2025-09-03,Sauce line,Tomato sauce 500 g,Downtime,28,0,חסר אריזות,Waiting for material
+2025-07-09,Sauce line,Pasta sauce premium 350 g,Downtime,12,0,cleaning between products,Changeover
+2025-08-29,Sauce line,Tomato sauce 500 g,Downtime,18,0,חסר עובד,No operator
+2025-06-30,Sauce line,Pasta sauce premium 350 g,Downtime,46,0,PM weekly,Planned maintenance
+2025-10-24,Sauce line,Tomato sauce 500 g,Downtime,28,0,ממתינים לחומר גלם,Waiting for material
+2025-06-04,Sauce line,Tomato sauce 500 g,Downtime,74,0,תחזוקה מתוכננת,Planned maintenance
+2025-10-20,Sauce line,Tomato sauce 500 g,Downtime,111,0,ניקוי בין מוצרים,Changeover
+2025-10-22,Sauce line,Pasta sauce premium 350 g,Downtime,27,0,waiting for raw mat from warehouse,Waiting for material
+2025-06-05,Sauce line,Tomato sauce 500 g,Downtime,48,0,ממתינים לחומר גלם,Waiting for material
+2025-10-23,Sauce line,Tomato sauce 500 g,Downtime,11,0,ממתינים לחומר גלם,Waiting for material
+2025-01-05,Sauce line,Tomato sauce 500 g,Downtime,24,0,pump down,Breakdown
+2025-12-09,Sauce line,Tomato sauce 500 g,Downtime,15,0,משקל לא תקין,Quality hold
+2025-05-22,Sauce line,Pasta sauce premium 350 g,Downtime,58,0,pallet late,Waiting for material
+2025-12-10,Sauce line,Tomato sauce 500 g,Downtime,54,0,mterial not released by QC,Waiting for material
+2025-01-15,Sauce line,Pasta sauce premium 350 g,Downtime,18,0,החלפת מוצר,Changeover
+2025-12-14,Sauce line,Tomato sauce 500 g,Downtime,29,0,bering noise - stopped,Breakdown
+2025-06-04,Sauce line,Pasta sauce premium 350 g,Downtime,18,0,קרע ברצועה,Breakdown
+2025-11-02,Sauce line,Tomato sauce 500 g,Downtime,60,0,no film rolls,Waiting for material
+2025-07-18,Sauce line,Tomato sauce 500 g,Downtime,110,0,material not released by QC,Waiting for material
+2025-09-19,Sauce line,Pasta sauce premium 350 g,Downtime,9,0,waiting for raw mat from warehouse,Waiting for material
+2025-05-08,Sauce line,Tomato sauce 500 g,Downtime,47,0,waiting forklift,Waiting for material
+2025-07-18,Sauce line,Pasta sauce premium 350 g,Downtime,38,0,ממתינים לחומר גלם,Waiting for material
+2025-11-06,Sauce line,Tomato sauce 500 g,Downtime,22,0,waiting for raw mat from warehouse,Waiting for material
+2025-09-01,Sauce line,Tomato sauce 500 g,Downtime,40,0,ממתינים לחומר גלם,Waiting for material
+2025-05-06,Sauce line,Pasta sauce premium 350 g,Downtime,32,0,חסר אריזות,Waiting for material
+2025-11-04,Sauce line,Tomato sauce 500 g,Downtime,82,0,טיפול מונע,Planned maintenance
+2025-10-14,Sauce line,Pasta sauce premium 350 g,Downtime,24,0,cleaning between products,Changeover
+2025-03-09,Sauce line,Pasta sauce premium 350 g,Downtime,20,0,חסר אריזות,Waiting for material
+2025-09-28,Sauce line,Pasta sauce premium 350 g,Downtime,60,0,no film rolls,Waiting for material
+2025-09-18,Sauce line,Pasta sauce premium 350 g,Downtime,17,0,no cartons,Waiting for material
+2025-08-14,Sauce line,Tomato sauce 500 g,Downtime,39,0,waiting for raw mat from warehouse,Waiting for material
+2025-10-28,Sauce line,Pasta sauce premium 350 g,Downtime,12,0,WAITING FORKLIFT,Waiting for material
+2025-05-13,Sauce line,Pasta sauce premium 350 g,Downtime,74,0,טיפול מונע,Planned maintenance
+2025-06-08,Sauce line,Pasta sauce premium 350 g,Downtime,19,0,no cartons,Waiting for material
+2025-07-31,Sauce line,Pasta sauce premium 350 g,Downtime,14,0,label mismatch,Quality hold
+2025-06-19,Sauce line,Pasta sauce premium 350 g,Downtime,24,0,חסר אריזות,Waiting for material
+2025-12-01,Sauce line,Tomato sauce 500 g,Downtime,39,0,foreign body check,Quality hold
+2025-02-14,Sauce line,Tomato sauce 500 g,Downtime,22,0,mterial not released by QC,Waiting for material
+2025-10-17,Sauce line,Pasta sauce premium 350 g,Downtime,99,0,NO FILM ROLLS,Waiting for material
+2025-06-29,Sauce line,Pasta sauce premium 350 g,Downtime,16,0,עצירה בדיקת איכות,Quality hold
+2025-04-11,Sauce line,Pasta sauce premium 350 g,Downtime,36,0,material not released by QC,Waiting for material
+2025-04-10,Sauce line,Pasta sauce premium 350 g,Downtime,36,0,תקלה במנוע,Breakdown
+2025-01-10,Sauce line,Tomato sauce 500 g,Downtime,51,0,סט-אפ קו,Changeover
+2025-11-28,Sauce line,Pasta sauce premium 350 g,Downtime,31,0,no film rolls,Waiting for material
+2025-01-27,Sauce line,Tomato sauce 500 g,Downtime,30,0,"sensor fault, waiting technician",Breakdown
+2025-02-04,Sauce line,Pasta sauce premium 350 g,Downtime,29,0,jam at infeed,Breakdown
+2025-04-01,Sauce line,Tomato sauce 500 g,Downtime,29,0,ממתינים לחומר גלם,Waiting for material
+2025-01-20,Sauce line,Tomato sauce 500 g,Scrap,0,1729,monthly scrap record,
+2025-02-26,Sauce line,Tomato sauce 500 g,Scrap,0,2505,monthly scrap record,
+2025-03-21,Sauce line,Tomato sauce 500 g,Scrap,0,2932,monthly scrap record,
+2025-04-26,Sauce line,Tomato sauce 500 g,Scrap,0,2163,monthly scrap record,
+2025-05-20,Sauce line,Tomato sauce 500 g,Scrap,0,2243,monthly scrap record,
+2025-06-16,Sauce line,Tomato sauce 500 g,Scrap,0,2128,monthly scrap record,
+2025-07-05,Sauce line,Tomato sauce 500 g,Scrap,0,2906,monthly scrap record,
+2025-08-01,Sauce line,Tomato sauce 500 g,Scrap,0,7786,monthly scrap record,
+2025-09-09,Sauce line,Tomato sauce 500 g,Scrap,0,5312,monthly scrap record,
+2025-10-13,Sauce line,Tomato sauce 500 g,Scrap,0,2688,monthly scrap record,
+2025-11-21,Sauce line,Tomato sauce 500 g,Scrap,0,1714,monthly scrap record,
+2025-12-05,Sauce line,Tomato sauce 500 g,Scrap,0,1640,monthly scrap record,
+2025-01-03,Sauce line,Pasta sauce premium 350 g,Scrap,0,368,monthly scrap record,
+2025-02-06,Sauce line,Pasta sauce premium 350 g,Scrap,0,333,monthly scrap record,
+2025-03-22,Sauce line,Pasta sauce premium 350 g,Scrap,0,389,monthly scrap record,
+2025-04-27,Sauce line,Pasta sauce premium 350 g,Scrap,0,381,monthly scrap record,
+2025-05-18,Sauce line,Pasta sauce premium 350 g,Scrap,0,425,monthly scrap record,
+2025-06-13,Sauce line,Pasta sauce premium 350 g,Scrap,0,345,monthly scrap record,
+2025-07-23,Sauce line,Pasta sauce premium 350 g,Scrap,0,376,monthly scrap record,
+2025-08-05,Sauce line,Pasta sauce premium 350 g,Scrap,0,259,monthly scrap record,
+2025-09-26,Sauce line,Pasta sauce premium 350 g,Scrap,0,305,monthly scrap record,
+2025-10-23,Sauce line,Pasta sauce premium 350 g,Scrap,0,257,monthly scrap record,
+2025-11-16,Sauce line,Pasta sauce premium 350 g,Scrap,0,279,monthly scrap record,
+2025-12-20,Sauce line,Pasta sauce premium 350 g,Scrap,0,403,monthly scrap record,
+2025-11-17,Snack line,Corn snack 150 g,Downtime,34,0,motor failure conveyor 2,Breakdown
+2025-09-25,Snack line,Fried snack 120 g,Downtime,21,0,break overlap,No operator
+2025-02-25,Snack line,Fried snack 120 g,Downtime,49,0,PM weekly,Planned maintenance
+2025-12-08,Snack line,Wheat crackers 200 g,Downtime,32,0,format change,Changeover
+2025-02-09,Snack line,Wheat crackers 200 g,Downtime,40,0,motor failure conveyor 2,Breakdown
+2025-08-29,Snack line,Fried snack 120 g,Downtime,27,0,pump down,Breakdown
+2025-09-09,Snack line,Fried snack 120 g,Downtime,51,0,filter change,Planned maintenance
+2025-04-11,Snack line,Corn snack 150 g,Downtime,62,0,CALIBRATION,Planned maintenance
+2025-01-14,Snack line,Fried snack 120 g,Downtime,25,0,חסר אריזות,Waiting for material
+2025-09-17,Snack line,Fried snack 120 g,Downtime,40,0,משקל לא תקין,Quality hold
+2025-12-04,Snack line,Fried snack 120 g,Downtime,63,0,lubrication stop,Planned maintenance
+2025-01-13,Snack line,Wheat crackers 200 g,Downtime,65,0,ניקוי בין מוצרים,Changeover
+2025-01-22,Snack line,Corn snack 150 g,Downtime,24,0,חסר עובד,No operator
+2025-06-18,Snack line,Corn snack 150 g,Downtime,51,0,חריגה בטמפרטורה,Quality hold
+2025-09-02,Snack line,Wheat crackers 200 g,Downtime,24,0,waiting for raw mat from warehouse,Waiting for material
+2025-12-08,Snack line,Wheat crackers 200 g,Downtime,15,0,chngeover to new SKU,Changeover
+2025-11-09,Snack line,Wheat crackers 200 g,Downtime,35,0,ניקוי בין מוצרים,Changeover
+2025-03-20,Snack line,Fried snack 120 g,Downtime,88,0,כיול,Planned maintenance
+2025-09-12,Snack line,Corn snack 150 g,Downtime,20,0,METAL DETECTOR ALARM,Quality hold
+2025-05-01,Snack line,Corn snack 150 g,Downtime,34,0,משקל לא תקין,Quality hold
+2025-04-01,Snack line,Wheat crackers 200 g,Downtime,49,0,short staff,No operator
+2025-01-02,Snack line,Fried snack 120 g,Downtime,18,0,חסר אריזות,Waiting for material
+2025-12-28,Snack line,Fried snack 120 g,Downtime,25,0,אין חומר - מחסן,Waiting for material
+2025-10-19,Snack line,Corn snack 150 g,Downtime,81,0,חסר אריזות,Waiting for material
+2025-10-07,Snack line,Fried snack 120 g,Downtime,50,0,CIP after Wheat crackers 200 g,Changeover
+2025-08-06,Snack line,Corn snack 150 g,Downtime,50,0,PM weekly,Planned maintenance
+2025-01-17,Snack line,Fried snack 120 g,Downtime,67,0,planned maintenance,Planned maintenance
+2025-12-12,Snack line,Wheat crackers 200 g,Downtime,45,0,אין חומר - מחסן,Waiting for material
+2025-01-03,Snack line,Wheat crackers 200 g,Downtime,23,0,ניקוי בין מוצרים,Changeover
+2025-07-31,Snack line,Wheat crackers 200 g,Downtime,22,0,סט-אפ קו,Changeover
+2025-05-09,Snack line,Wheat crackers 200 g,Downtime,128,0,ממתינים לחומר גלם,Waiting for material
+2025-12-12,Snack line,Wheat crackers 200 g,Downtime,24,0,clening between products,Changeover
+2025-03-20,Snack line,Wheat crackers 200 g,Downtime,9,0,belt torn,Breakdown
+2025-09-04,Snack line,Fried snack 120 g,Downtime,68,0,calibration,Planned maintenance
+2025-01-03,Snack line,Fried snack 120 g,Downtime,77,0,טיפול מונע,Planned maintenance
+2025-11-24,Snack line,Fried snack 120 g,Downtime,175,0,jam at infeed,Breakdown
+2025-06-16,Snack line,Wheat crackers 200 g,Downtime,53,0,lubrication stop,Planned maintenance
+2025-10-31,Snack line,Corn snack 150 g,Downtime,19,0,short staff,No operator
+2025-03-05,Snack line,Wheat crackers 200 g,Downtime,16,0,motor failure conveyor 2,Breakdown
+2025-05-22,Snack line,Corn snack 150 g,Downtime,45,0,טיפול מונע,Planned maintenance
+2025-07-07,Snack line,Corn snack 150 g,Downtime,5,0,belt torn,Breakdown
+2025-05-23,Snack line,Corn snack 150 g,Downtime,74,0,CIP after Wheat crackers 200 g,Changeover
+2025-08-05,Snack line,Corn snack 150 g,Downtime,19,0,RE-INSPECTION,Quality hold
+2025-04-22,Snack line,Fried snack 120 g,Downtime,23,0,no film rolls,Waiting for material
+2025-03-28,Snack line,Wheat crackers 200 g,Downtime,30,0,מחסור בכוח אדם,No operator
+2025-04-21,Snack line,Wheat crackers 200 g,Downtime,26,0,changeover to new SKU,Changeover
+2025-06-16,Snack line,Wheat crackers 200 g,Downtime,7,0,ממתינים לחומר גלם,Waiting for material
+2025-10-19,Snack line,Fried snack 120 g,Downtime,101,0,CHANGEOVER TO NEW SKU,Changeover
+2025-05-04,Snack line,Wheat crackers 200 g,Downtime,57,0,filter change,Planned maintenance
+2025-02-27,Snack line,Corn snack 150 g,Downtime,66,0,כיול,Planned maintenance
+2025-04-04,Snack line,Corn snack 150 g,Downtime,45,0,PM weekly,Planned maintenance
+2025-11-28,Snack line,Wheat crackers 200 g,Downtime,46,0,כיול,Planned maintenance
+2025-09-11,Snack line,Fried snack 120 g,Downtime,26,0,no film rolls,Waiting for material
+2025-02-28,Snack line,Fried snack 120 g,Downtime,32,0,metl detector alarm,Quality hold
+2025-06-01,Snack line,Fried snack 120 g,Downtime,37,0,סט-אפ קו,Changeover
+2025-03-31,Snack line,Fried snack 120 g,Downtime,18,0,out of spec weight,Quality hold
+2025-06-01,Snack line,Corn snack 150 g,Downtime,25,0,החלפת מוצר,Changeover
+2025-02-13,Snack line,Wheat crackers 200 g,Downtime,53,0,סט-אפ קו,Changeover
+2025-12-17,Snack line,Corn snack 150 g,Downtime,22,0,changeover to new SKU,Changeover
+2025-09-21,Snack line,Fried snack 120 g,Downtime,70,0,re-inspection,Quality hold
+2025-04-06,Snack line,Fried snack 120 g,Downtime,19,0,CIP fter Corn snack 150 g,Changeover
+2025-04-13,Snack line,Wheat crackers 200 g,Downtime,36,0,cleaning between products,Changeover
+2025-10-26,Snack line,Wheat crackers 200 g,Downtime,35,0,CIP after Corn snack 150 g,Changeover
+2025-09-15,Snack line,Corn snack 150 g,Downtime,10,0,CIP AFTER FRIED SNACK 120 G,Changeover
+2025-12-08,Snack line,Corn snack 150 g,Downtime,22,0,pallet late,Waiting for material
+2025-01-26,Snack line,Corn snack 150 g,Downtime,24,0,out of spec weight,Quality hold
+2025-08-31,Snack line,Corn snack 150 g,Downtime,26,0,tool change,Changeover
+2025-10-06,Snack line,Corn snack 150 g,Downtime,40,0,tool change,Changeover
+2025-08-22,Snack line,Corn snack 150 g,Downtime,59,0,motor failure conveyor 2,Breakdown
+2025-03-19,Snack line,Fried snack 120 g,Downtime,39,0,bearing noise - stopped,Breakdown
+2025-10-17,Snack line,Fried snack 120 g,Downtime,25,0,short staff,No operator
+2025-05-26,Snack line,Fried snack 120 g,Downtime,61,0,החלפת מוצר,Changeover
+2025-12-26,Snack line,Corn snack 150 g,Downtime,22,0,format change,Changeover
+2025-05-29,Snack line,Wheat crackers 200 g,Downtime,38,0,חריגה בטמפרטורה,Quality hold
+2025-06-18,Snack line,Corn snack 150 g,Downtime,104,0,מחסור בכוח אדם,No operator
+2025-11-21,Snack line,Wheat crackers 200 g,Downtime,63,0,תקלה במנוע,Breakdown
+2025-05-16,Snack line,Wheat crackers 200 g,Downtime,31,0,operator sick,No operator
+2025-05-25,Snack line,Wheat crackers 200 g,Downtime,52,0,format change,Changeover
+2025-04-02,Snack line,Corn snack 150 g,Downtime,56,0,changeover to new SKU,Changeover
+2025-04-20,Snack line,Wheat crackers 200 g,Downtime,22,0,format change,Changeover
+2025-04-15,Snack line,Wheat crackers 200 g,Downtime,9,0,tool change,Changeover
+2025-11-12,Snack line,Corn snack 150 g,Downtime,38,0,format change,Changeover
+2025-03-30,Snack line,Corn snack 150 g,Downtime,15,0,short staff,No operator
+2025-07-29,Snack line,Wheat crackers 200 g,Downtime,19,0,סט-אפ קו,Changeover
+2025-05-14,Snack line,Fried snack 120 g,Downtime,37,0,no operator shift B,No operator
+2025-08-10,Snack line,Corn snack 150 g,Downtime,23,0,CHANGEOVER TO NEW SKU,Changeover
+2025-10-15,Snack line,Corn snack 150 g,Downtime,27,0,short staff,No operator
+2025-01-19,Snack line,Fried snack 120 g,Downtime,60,0,ניקוי בין מוצרים,Changeover
+2025-01-15,Snack line,Corn snack 150 g,Downtime,72,0,tool change,Changeover
+2025-06-15,Snack line,Wheat crackers 200 g,Downtime,13,0,bering noise - stopped,Breakdown
+2025-01-24,Snack line,Fried snack 120 g,Downtime,60,0,סט-אפ קו,Changeover
+2025-11-16,Snack line,Wheat crackers 200 g,Downtime,50,0,bearing noise - stopped,Breakdown
+2025-08-13,Snack line,Wheat crackers 200 g,Downtime,23,0,משקל לא תקין,Quality hold
+2025-05-01,Snack line,Corn snack 150 g,Downtime,30,0,"sensor fault, waiting technician",Breakdown
+2025-02-06,Snack line,Fried snack 120 g,Downtime,40,0,תקלה במנוע,Breakdown
+2025-01-21,Snack line,Fried snack 120 g,Downtime,31,0,re-inspection,Quality hold
+2025-08-26,Snack line,Wheat crackers 200 g,Downtime,65,0,תקלה חשמלית,Breakdown
+2025-12-03,Snack line,Fried snack 120 g,Downtime,17,0,format change,Changeover
+2025-08-14,Snack line,Fried snack 120 g,Downtime,7,0,operator sick,No operator
+2025-02-07,Snack line,Fried snack 120 g,Downtime,75,0,lubrication stop,Planned maintenance
+2025-05-12,Snack line,Fried snack 120 g,Downtime,24,0,format change,Changeover
+2025-09-19,Snack line,Fried snack 120 g,Downtime,51,0,CLEANING BETWEEN PRODUCTS,Changeover
+2025-05-15,Snack line,Wheat crackers 200 g,Downtime,50,0,PM weekly,Planned maintenance
+2025-03-11,Snack line,Corn snack 150 g,Downtime,17,0,jam at infeed,Breakdown
+2025-06-17,Snack line,Wheat crackers 200 g,Downtime,47,0,brek overlap,No operator
+2025-12-30,Snack line,Fried snack 120 g,Downtime,42,0,מחסור בכוח אדם,No operator
+2025-04-07,Snack line,Fried snack 120 g,Downtime,16,0,cleaning between products,Changeover
+2025-09-01,Snack line,Wheat crackers 200 g,Downtime,59,0,format change,Changeover
+2025-10-07,Snack line,Fried snack 120 g,Downtime,47,0,break overlap,No operator
+2025-07-31,Snack line,Wheat crackers 200 g,Downtime,45,0,motor filure conveyor 2,Breakdown
+2025-12-22,Snack line,Wheat crackers 200 g,Downtime,92,0,mterial not released by QC,Waiting for material
+2025-06-15,Snack line,Wheat crackers 200 g,Downtime,38,0,חסר עובד,No operator
+2025-12-28,Snack line,Fried snack 120 g,Downtime,22,0,jm at infeed,Breakdown
+2025-07-22,Snack line,Fried snack 120 g,Downtime,35,0,foreign body check,Quality hold
+2025-01-14,Snack line,Corn snack 150 g,Downtime,36,0,no film rolls,Waiting for material
+2025-11-20,Snack line,Fried snack 120 g,Downtime,60,0,cleaning between products,Changeover
+2025-01-22,Snack line,Wheat crackers 200 g,Downtime,33,0,אין חומר - מחסן,Waiting for material
+2025-12-19,Snack line,Wheat crackers 200 g,Downtime,11,0,MATERIAL NOT RELEASED BY QC,Waiting for material
+2025-04-01,Snack line,Wheat crackers 200 g,Downtime,19,0,chngeover to new SKU,Changeover
+2025-09-03,Snack line,Corn snack 150 g,Downtime,25,0,ממתינים לחומר גלם,Waiting for material
+2025-03-06,Snack line,Wheat crackers 200 g,Downtime,38,0,pallet late,Waiting for material
+2025-10-30,Snack line,Corn snack 150 g,Downtime,48,0,setup Fried snack 120 g,Changeover
+2025-12-01,Snack line,Wheat crackers 200 g,Downtime,13,0,operator sick,No operator
+2025-05-06,Snack line,Corn snack 150 g,Downtime,54,0,WAITING FORKLIFT,Waiting for material
+2025-10-09,Snack line,Fried snack 120 g,Downtime,30,0,mterial not released by QC,Waiting for material
+2025-01-06,Snack line,Fried snack 120 g,Downtime,23,0,bearing noise - stopped,Breakdown
+2025-08-07,Snack line,Fried snack 120 g,Downtime,55,0,format change,Changeover
+2025-03-17,Snack line,Fried snack 120 g,Downtime,12,0,pump down,Breakdown
+2025-07-31,Snack line,Corn snack 150 g,Downtime,46,0,CALIBRATION,Planned maintenance
+2025-06-10,Snack line,Fried snack 120 g,Downtime,32,0,חסר עובד,No operator
+2025-01-14,Snack line,Wheat crackers 200 g,Downtime,46,0,כיול,Planned maintenance
+2025-10-07,Snack line,Fried snack 120 g,Downtime,22,0,format change,Changeover
+2025-12-15,Snack line,Fried snack 120 g,Downtime,41,0,תקלה חשמלית,Breakdown
+2025-01-31,Snack line,Wheat crackers 200 g,Downtime,73,0,waiting forklift,Waiting for material
+2025-07-10,Snack line,Fried snack 120 g,Downtime,32,0,changeover to new SKU,Changeover
+2025-05-14,Snack line,Fried snack 120 g,Downtime,29,0,קרע ברצועה,Breakdown
+2025-04-28,Snack line,Fried snack 120 g,Downtime,27,0,waiting for raw mat from warehouse,Waiting for material
+2025-08-28,Snack line,Wheat crackers 200 g,Downtime,10,0,אין חומר - מחסן,Waiting for material
+2025-04-13,Snack line,Wheat crackers 200 g,Downtime,42,0,חריגה בטמפרטורה,Quality hold
+2025-03-25,Snack line,Corn snack 150 g,Downtime,12,0,סט-אפ קו,Changeover
+2025-02-06,Snack line,Wheat crackers 200 g,Downtime,22,0,"sensor fault, waiting technician",Breakdown
+2025-06-04,Snack line,Fried snack 120 g,Downtime,15,0,CIP after Corn snack 150 g,Changeover
+2025-06-19,Snack line,Fried snack 120 g,Downtime,31,0,CIP after Corn snack 150 g,Changeover
+2025-11-28,Snack line,Corn snack 150 g,Downtime,42,0,setup Wheat crackers 200 g,Changeover
+2025-07-08,Snack line,Fried snack 120 g,Downtime,35,0,label mismatch,Quality hold
+2025-12-26,Snack line,Wheat crackers 200 g,Downtime,33,0,QC hold - sample,Quality hold
+2025-01-01,Snack line,Fried snack 120 g,Downtime,39,0,סט-אפ קו,Changeover
+2025-03-07,Snack line,Corn snack 150 g,Downtime,22,0,חסר עובד,No operator
+2025-03-03,Snack line,Wheat crackers 200 g,Downtime,67,0,חסר אריזות,Waiting for material
+2025-10-15,Snack line,Corn snack 150 g,Downtime,22,0,ממתינים לחומר גלם,Waiting for material
+2025-06-22,Snack line,Corn snack 150 g,Downtime,71,0,no operator shift B,No operator
+2025-02-02,Snack line,Corn snack 150 g,Downtime,15,0,החלפת תבנית,Changeover
+2025-02-23,Snack line,Fried snack 120 g,Downtime,23,0,changeover to new SKU,Changeover
+2025-04-13,Snack line,Corn snack 150 g,Downtime,48,0,jam at infeed,Breakdown
+2025-10-14,Snack line,Fried snack 120 g,Downtime,37,0,ממתינים לחומר גלם,Waiting for material
+2025-08-26,Snack line,Fried snack 120 g,Downtime,115,0,bearing noise - stopped,Breakdown
+2025-11-25,Snack line,Fried snack 120 g,Downtime,20,0,תקלה במנוע,Breakdown
+2025-11-25,Snack line,Corn snack 150 g,Downtime,60,0,PM weekly,Planned maintenance
+2025-01-15,Snack line,Corn snack 150 g,Scrap,0,1063,monthly scrap record,
+2025-02-01,Snack line,Corn snack 150 g,Scrap,0,615,monthly scrap record,
+2025-03-03,Snack line,Corn snack 150 g,Scrap,0,563,monthly scrap record,
+2025-04-07,Snack line,Corn snack 150 g,Scrap,0,615,monthly scrap record,
+2025-05-25,Snack line,Corn snack 150 g,Scrap,0,817,monthly scrap record,
+2025-06-12,Snack line,Corn snack 150 g,Scrap,0,935,monthly scrap record,
+2025-07-09,Snack line,Corn snack 150 g,Scrap,0,851,monthly scrap record,
+2025-08-23,Snack line,Corn snack 150 g,Scrap,0,725,monthly scrap record,
+2025-09-27,Snack line,Corn snack 150 g,Scrap,0,777,monthly scrap record,
+2025-10-11,Snack line,Corn snack 150 g,Scrap,0,984,monthly scrap record,
+2025-11-14,Snack line,Corn snack 150 g,Scrap,0,974,monthly scrap record,
+2025-12-11,Snack line,Corn snack 150 g,Scrap,0,733,monthly scrap record,
+2025-01-21,Snack line,Wheat crackers 200 g,Scrap,0,393,monthly scrap record,
+2025-02-19,Snack line,Wheat crackers 200 g,Scrap,0,567,monthly scrap record,
+2025-03-07,Snack line,Wheat crackers 200 g,Scrap,0,315,monthly scrap record,
+2025-04-16,Snack line,Wheat crackers 200 g,Scrap,0,508,monthly scrap record,
+2025-05-20,Snack line,Wheat crackers 200 g,Scrap,0,511,monthly scrap record,
+2025-06-19,Snack line,Wheat crackers 200 g,Scrap,0,590,monthly scrap record,
+2025-07-15,Snack line,Wheat crackers 200 g,Scrap,0,376,monthly scrap record,
+2025-08-23,Snack line,Wheat crackers 200 g,Scrap,0,533,monthly scrap record,
+2025-09-15,Snack line,Wheat crackers 200 g,Scrap,0,562,monthly scrap record,
+2025-10-15,Snack line,Wheat crackers 200 g,Scrap,0,536,monthly scrap record,
+2025-11-14,Snack line,Wheat crackers 200 g,Scrap,0,358,monthly scrap record,
+2025-12-27,Snack line,Wheat crackers 200 g,Scrap,0,358,monthly scrap record,
+2025-01-14,Snack line,Fried snack 120 g,Scrap,0,114,monthly scrap record,
+2025-02-02,Snack line,Fried snack 120 g,Scrap,0,143,monthly scrap record,
+2025-03-13,Snack line,Fried snack 120 g,Scrap,0,81,monthly scrap record,
+2025-04-08,Snack line,Fried snack 120 g,Scrap,0,106,monthly scrap record,
+2025-05-03,Snack line,Fried snack 120 g,Scrap,0,102,monthly scrap record,
+2025-06-14,Snack line,Fried snack 120 g,Scrap,0,129,monthly scrap record,
+2025-07-25,Snack line,Fried snack 120 g,Scrap,0,124,monthly scrap record,
+2025-08-03,Snack line,Fried snack 120 g,Scrap,0,85,monthly scrap record,
+2025-09-20,Snack line,Fried snack 120 g,Scrap,0,101,monthly scrap record,
+2025-10-05,Snack line,Fried snack 120 g,Scrap,0,111,monthly scrap record,
+2025-11-24,Snack line,Fried snack 120 g,Scrap,0,110,monthly scrap record,
+2025-12-25,Snack line,Fried snack 120 g,Scrap,0,92,monthly scrap record,

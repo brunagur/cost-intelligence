@@ -1,0 +1,18 @@
+# Secrets: never commit
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+LINKEDIN_rascunho.md
+Comparison_light_vs_dark.png
+LINKEDIN_video.mp4
+
+# Local run logs and private notes
+app_*.log
+app_*.err
+evaluation/app_*
+evaluation/run*.log
+notas/

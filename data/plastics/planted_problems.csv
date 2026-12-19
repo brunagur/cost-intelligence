@@ -1,0 +1,11 @@
+check,problem,item,detail,amount_usd
+Purchases vs market,price did not follow the index down,PE resin,Crude oil,
+Purchases vs market,supplier above the others,PET resin,ResinHub,85175.0
+Cost vs standard,yield below standard,PET bottle 1.5 L,,
+Cost vs standard,energy per unit above standard,Food container 1 L,,
+Cost vs standard,labour hours per unit above standard,Stretch film 2 kg,,
+Energy by hour,flexible load running in peak hours,Compressed air,,
+Energy by hour,equipment drawing power with no production,Extruders,,
+Hidden-loss products,loses money once overhead follows activity,Custom jar 250 ml,,
+Downtime and scrap,one cause dominates the downtime of a line,Bottle line,Breakdown,
+Downtime and scrap,scrap far above the usual months,PET bottle 500 ml,Aug-Sep,
